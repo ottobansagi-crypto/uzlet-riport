@@ -33,7 +33,7 @@ def aktiv_nevek(data, honapvaltas=False, kivesz=()):
             if not (uj and u['nev'] in BEZART and BEZART[u['nev']] <= uj) and u['nev'] not in kivesz]
 
 
-def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=()):
+def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=()):
     hiba, figy, info, valtozott = [], [], [], []
     aktiv = aktiv_nevek(data, kivesz=kivesz) if aktiv is None else aktiv
     akt = {u['nev']: u for u in data['uzletek'] if u['nev'] in aktiv}
@@ -65,8 +65,12 @@ def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=()):
             continue
         kat = sum(b.get(k) or 0 for k in KATEGORIAK)
         if abs(kat - b['osszes']) > TURES:
-            hiba.append(f"{b['nev']}: az összes eltérés {ft(b['osszes'])}, a kategóriák összege {ft(kat)} "
-                        f"(különbség {'+' if kat > b['osszes'] else ''}{ft(kat - b['osszes'])}).")
+            sor = (f"{b['nev']}: az összes eltérés {ft(b['osszes'])}, a kategóriák összege {ft(kat)} "
+                   f"(különbség {'+' if kat > b['osszes'] else ''}{ft(kat - b['osszes'])})")
+            if b['nev'] in elfogad:        # Otto megerősítette: a forrás (V31) így adja
+                info.append(sor + ' — elfogadva, a forrás így adja.')
+            else:
+                hiba.append(sor + '.')
         p, o = b['leltar_pct'], b['osszes']
         if (p < 100 and o > 0) or (p > 100 and o < 0):
             figy.append(f"{b['nev']}: {p}% mellett {ft(o)} Ft — a százalék és a forint előjele ellentmond.")
@@ -115,6 +119,8 @@ def main():
     mod = ap.add_mutually_exclusive_group()
     mod.add_argument('--honapvaltas', action='store_true', help='az új hónap első beküldése')
     mod.add_argument('--javitas', action='store_true', help='javított tábla ugyanarra a napra')
+    ap.add_argument('--elfogad', action='append', default=[], metavar='NEV',
+                    help='az üzlet összeg-eltérése (összes != kategóriák) nem HIBA, mert Otto szerint a forrás így adja')
     ap.add_argument('--kivesz', action='append', default=[], metavar='NEV',
                     help='üzlet kivétele a folyó hónapból (pl. bezárt), Otto kérésére; többször is megadható')
     a = ap.parse_args()
@@ -123,7 +129,7 @@ def main():
     with io.open(os.path.join(a.root, 'data.json'), encoding='utf-8') as f:
         data = json.load(f)
     aktiv = aktiv_nevek(data, a.honapvaltas, a.kivesz)
-    hiba, figy, info = ellenoriz(parsed, data, aktiv, javitas=a.javitas, kivesz=a.kivesz)
+    hiba, figy, info = ellenoriz(parsed, data, aktiv, javitas=a.javitas, kivesz=a.kivesz, elfogad=a.elfogad)
     hu = [b for b in parsed['hu'] if b['nev'] in aktiv]
     print(f"Ellenőrizve: {len(hu)} üzlet, hálózati összeg {ft(sum(b.get('osszes') or 0 for b in hu))} Ft"
           f"{', SK is' if parsed.get('sk') else ''}.")
