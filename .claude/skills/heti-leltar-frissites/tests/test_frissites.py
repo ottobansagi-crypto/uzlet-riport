@@ -218,6 +218,10 @@ class TestSzovegCsere(Alap):
                          ('1 karton 0,5 Mentes víz', '1 karton 0,5 Mentes víz'),       # a 0,5-ös más termék
                          ('0,5l Mentes víz', '0,5l Mentes víz'),
                          ('3 karton 1,5 L mentes', '3 karton 1,5l Naturaqua mentes'),
+                         # 2026. november 30-i beküldés: "mentes" nélkül is ez (Otto)
+                         ('16db 1,5l víz', '16db 1,5l Naturaqua mentes'),
+                         ('24db 1,5 L víz', '24db 1,5l Naturaqua mentes'),
+                         ('8db 0,5 Mentes víz és 2-3 termék', '8db 0,5 Mentes víz és 2-3 termék'),
                          ('Mentes 0,5l', 'Mentes 0,5l'), ('0,5 Mentes', '0,5 Mentes')]:
             self.assertEqual(szoveg_csere(regi), uj)
 

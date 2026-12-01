@@ -19,6 +19,7 @@ SZOVEG = [
     # "mentes víz", elöl 1,5 / 1,5l / NA jelöléssel vagy anélkül; a "0,5 (l) Mentes víz" más termék, marad
     (r'(?<!0[,.]5\s)(?<!0[,.]5l\s)(?<!0[,.]5\sl\s)(?:(?:1[,.]5\s*l?|NA)\s*)?mentes víz', '1,5l Naturaqua mentes'),
     (r'\b1[,.]5\s*l?\s*(?:NA\s+)?mentes\b', '1,5l Naturaqua mentes'),      # "1,5 Mentes", "1,5l NA mentes"
+    (r'\b1[,.]5\s*l\s+v[ií]z\b', '1,5l Naturaqua mentes'),               # "1,5l víz" (Otto, 2026. dec.: ez is az)
 ]
 
 
