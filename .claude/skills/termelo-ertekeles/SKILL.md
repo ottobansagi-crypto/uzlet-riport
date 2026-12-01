@@ -44,10 +44,18 @@ A havi lap oszlopai (ellenőrizve 2026 szeptember/október):
 | J | nyitó leltár |
 | U | elvárt záró |
 | AG | tényleges záró |
+| AV | hiány — **ez az eltérés** |
 | BS | bevét |
 
-Ebből: `fogyás = J + BS − U`, `eltérés = AG − U`. Előjel: **mínusz = hiány, plusz = többlet**.
-Az adat a 3. sortól indul. A `mindentudó` lap ugyanezeket a termékeket tartalmazza,
+Ebből: `fogyás = J + BS − U`. Az **eltérés a havi lap AV („hiány”) oszlopa** — ugyanezt mutatja
+a mindentudó BX oszlopa (ellentétes előjellel) és ezt használja Otto a leveleiben. Általában
+megegyezik `AG − U`-val, de ha hó közben korrigáltak (2026 novemberben pl. Sonka Cotto: AV −0,78,
+AG − U −0,28), az AV a mérvadó. Előjel: **mínusz = hiány, plusz = többlet**.
+
+Az AR („aktuáliseltérés”) az utolsó hó közbeni számolás óta keletkezett eltérés, az AS–AU
+(MHH3–MHH1) a hó közbeni számolásoké; `AV = AR + AS + AT + AU`.
+Az adat a 3. sortól indul. A teljes lapot egyben érdemes lekérni (`'2026 11'!A1:BS545`): a válasz
+fájlba mentődik, és Pythonnal soronként feldolgozható, így a sorok nem csúszhatnak el. A `mindentudó` lap ugyanezeket a termékeket tartalmazza,
 de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 
 ## Ellenőrzés új hónap beolvasásakor
