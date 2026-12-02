@@ -713,6 +713,115 @@ function sorHtml(r) {
   </tr>`;
 }
 
+/* Nem élelmiszer: tisztítószer, eszköz, csomagolóanyag, irodaszer. Az összes eltérő tétel
+   benne van az összegekben; táblázatban a küszöb feletti Ft-eltérések látszanak. A fogyóeszköz
+   tételek nem eltérésként, hanem külön kártyán, felhasználásként jelennek meg. */
+function nemElelmiszerSzekcio() {
+  const a = alap(), i = alapAktualis(), ne = a && a.nem_elelmiszer;
+  if (!a || !i || !ne) return '<div class="card"><div class="kat-ures">Ehhez a szekcióhoz még nincs adat.</div></div>';
+  const fogyo = new Set(((a.fogyoeszkoz || {}).termekek) || []);
+  const kuszob = ne.kuszob_ft || 0;
+  const tipusNev = t => (ne.tipus_nev || {})[t] || t;
+  const atvalt = (t, v) => t.egyseg === 'gramm' ? [v / 1000, 'kg'] : t.egyseg === 'ml' ? [v / 1000, 'L'] : [v, t.egyseg || ''];
+  const sorok = i.termekek
+    .filter(t => ne.tipusok.indexOf(t.tipus) >= 0 && !fogyo.has(t.nev) && t.elteres)
+    .map(t => Object.assign({}, t, { ft: t.ar == null ? null : t.elteres * t.ar }));
+  const osszeg = L => L.reduce((s2, r) => s2 + (r.ft || 0), 0);
+  const hiany = sorok.filter(r => r.ft < 0), tobblet = sorok.filter(r => r.ft > 0);
+
+  const blokk = ne.tipusok.map(tip => {
+    const ks = sorok.filter(r => r.tipus === tip).sort((x, y) => (x.ft || 0) - (y.ft || 0));
+    if (!ks.length) return `<div class="kat-cim"><span>${esc(tipusNev(tip))}</span></div>
+      <div class="kat-ures">Ebben a csoportban nem volt eltérés.</div>`;
+    const nagy = ks.filter(r => r.ft != null && Math.abs(r.ft) >= kuszob);
+    const kicsi = ks.filter(r => !(r.ft != null && Math.abs(r.ft) >= kuszob));
+    return `
+      <div class="kat-cim">
+        <span>${esc(tipusNev(tip))}</span>
+        <span class="osszeg ${eltCls(osszeg(ks))}">${elt(Math.round(osszeg(ks)))} Ft · ${ks.length} tétel</span>
+      </div>
+      ${nagy.length ? `<div class="table-wrap"><table>
+        <thead><tr><th>Termék</th><th class="num">Eltérés</th><th class="num">Ft hatás</th></tr></thead>
+        <tbody>${nagy.map(r => { const [q, me] = atvalt(r, r.elteres); return `<tr>
+          <td>${esc(r.nev)}</td>
+          <td class="num ${eltCls(q)}">${elt(q)} ${esc(me)}</td>
+          <td class="num ${eltCls(r.ft)}">${elt(Math.round(r.ft))}</td></tr>`; }).join('')}</tbody>
+      </table></div>` : ''}
+      ${kicsi.length ? `<div class="kat-ures">További ${kicsi.length} tétel ${sz(kuszob)} Ft alatti eltéréssel, együtt ${elt(Math.round(osszeg(kicsi)))} Ft.</div>` : ''}`;
+  }).join('');
+
+  return `
+    <div class="card">
+      <div class="card-title">${esc(i.cimke)} – nem élelmiszer</div>
+      <div class="card-sub">Tisztítószerek, eszközök és egyéb anyagok, csomagolóanyag, irodaszer · bekerülési áron</div>
+      <div class="osszeg-sav">
+        <div>Ft hatás<b class="${eltCls(osszeg(sorok))}">${elt(Math.round(osszeg(sorok)))} Ft</b></div>
+        <div>Ebből hiány<b class="hiany">${elt(Math.round(osszeg(hiany)))} Ft</b></div>
+        <div>Ebből többlet<b class="tobblet">${elt(Math.round(osszeg(tobblet)))} Ft</b></div>
+        <div>Eltérő tétel<b>${sorok.length}</b></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Eltérések csoportonként</div>
+      <div class="card-sub">
+        A táblázatokban a ${sz(kuszob)} Ft feletti eltérések szerepelnek, a legnagyobb hiány elöl.
+        A csoportösszeg minden eltérő tételt tartalmaz.
+      </div>
+      ${blokk}
+    </div>
+
+    ${fogyoeszkozKartya(a, i)}
+
+    <div class="card">
+      <div class="card-title">Definíciók és adatforrás</div>
+      <div class="deflist">
+        <b>Eltérés:</b> ${esc(a.szamitas.elteres)} — ${esc(a.elojel)}, a hiány piros, a többlet zöld.<br>
+        <b>Ft hatás:</b> ${esc(a.ft_keplet)}<br>
+        <b>Csoportok:</b> a V31 saját besorolása (vételezés típus).<br>
+        ${a.fogyoeszkoz ? `<b>Termelő fogyóeszköz:</b> ${esc(a.fogyoeszkoz.magyarazat)}<br>` : ''}
+        <b>Forrás:</b> ${esc(a.forras)}
+      </div>
+    </div>`;
+}
+
+/* Termelő fogyóeszköz: biztosan felhasznált, de a V31-ben fogyásként nem könyvelt tételek.
+   A V31 ezeket hiányként mutatja; itt felhasználásként, pozitív számmal jelennek meg. */
+function fogyoeszkozKartya(a, i) {
+  const fe = a.fogyoeszkoz;
+  if (!fe || !(fe.termekek || []).length) return '';
+  const l = alapIdoszakok();
+  const k = l.findIndex(x => x.id === i.id);
+  const idoszakok = l.slice(Math.max(0, k - 2), k + 1);
+  const atvalt = (t, v) => t.egyseg === 'gramm' ? [v / 1000, 'kg'] : t.egyseg === 'ml' ? [v / 1000, 'L'] : [v, t.egyseg || ''];
+  const sorok = fe.termekek.map(nev => ({
+    nev,
+    cellak: idoszakok.map(p => {
+      const t = p.termekek.find(x => x.nev === nev);
+      if (!t || t.elteres == null) return null;
+      const fel = -t.elteres || 0;   // felhasználás = −eltérés; a −0 is 0
+      const [q, me] = atvalt(t, fel);
+      return { q, me, ft: t.ar == null ? null : (fel * t.ar || 0) };
+    })
+  }));
+  const ossz = idoszakok.map((_, j) => sorok.reduce((s2, r) => s2 + ((r.cellak[j] && r.cellak[j].ft) || 0), 0));
+  const honap = p => esc(String(p.cimke).split(' – ')[0]);
+  const cella = c => c == null ? '<td class="num muted">–</td>'
+    : `<td class="num">${szAuto(c.q)} ${esc(c.me)}<br><span class="muted">${c.ft == null ? 'nincs ár' : sz(Math.round(c.ft)) + ' Ft'}</span></td>`;
+  return `
+    <div class="card">
+      <div class="card-title">${esc(fe.cim || 'Termelő fogyóeszköz')} – havi felhasználás</div>
+      <div class="card-sub">${esc(fe.magyarazat || '')}</div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Termék</th>${idoszakok.map(p => `<th class="num">${honap(p)}</th>`).join('')}</tr></thead>
+        <tbody>
+          ${sorok.map(r => `<tr><td>${esc(r.nev)}</td>${r.cellak.map(cella).join('')}</tr>`).join('')}
+          <tr class="current"><td>Összesen</td>${ossz.map(v => `<td class="num">${sz(Math.round(v))} Ft</td>`).join('')}</tr>
+        </tbody>
+      </table></div>
+    </div>`;
+}
+
 function kategoriaBontas(a, sorok) {
   return a.kategoria_sorrend.map(kat => {
     const ks = sorok.filter(r => r.kategoria === kat)
@@ -771,11 +880,13 @@ function alapChartRajz() {
 
 /* ── összerakás ──────────────────────────────────────────────────────────── */
 function menuHtml() {
-  const g = szekcio === 'gomboc';
+  const gomb = (kod, cim) =>
+    `<button type="button" class="${szekcio === kod ? 'active' : ''}" onclick="setSzekcio('${kod}')">${cim}</button>`;
   return `
     <div class="menu">
-      <button type="button" class="${g ? 'active' : ''}" onclick="setSzekcio('gomboc')">Havi gombóc gyártás</button>
-      <button type="button" class="${g ? '' : 'active'}" onclick="setSzekcio('alapanyag')">Alapanyag eltérés</button>
+      ${gomb('gomboc', 'Havi gombóc gyártás')}
+      ${gomb('alapanyag', 'Alapanyag eltérés')}
+      ${gomb('nemelelmiszer', 'Nem élelmiszer')}
     </div>`;
 }
 
@@ -801,8 +912,12 @@ function rajzol() {
     const i = alapAktualis();
     document.getElementById('headerMeta').textContent =
       (i ? i.cimke : 'alapanyag eltérés') + ' · forrás frissítve: ' + DATA.meta.frissitve;
-    app.innerHTML = `${menuHtml()}${alapanyagSzekcio()}`;
-    alapChartRajz();
+    if (szekcio === 'nemelelmiszer') {
+      app.innerHTML = `${menuHtml()}${nemElelmiszerSzekcio()}`;
+    } else {
+      app.innerHTML = `${menuHtml()}${alapanyagSzekcio()}`;
+      alapChartRajz();
+    }
   }
 }
 

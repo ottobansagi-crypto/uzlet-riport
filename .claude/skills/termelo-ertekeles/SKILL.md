@@ -58,6 +58,18 @@ Az adat a 3. sortól indul. A teljes lapot egyben érdemes lekérni (`'2026 11'!
 fájlba mentődik, és Pythonnal soronként feldolgozható, így a sorok nem csúszhatnak el. A `mindentudó` lap ugyanezeket a termékeket tartalmazza,
 de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 
+## Nem élelmiszer fül és fogyóeszköz
+
+Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
+„Nem élelmiszer" fül az `alapanyag.nem_elelmiszer.tipusok` csoportjait mutatja (Tisztítószerek,
+Egyeb anyag, Csomagolóanyag, Irodaszerek), táblázatban a `kuszob_ft` (5000 Ft) feletti eltérésekkel.
+
+Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA
+mikroszálas törlőkendő, Deogen gépi mosogatószer) biztosan elfogynak, de a V31 nem könyveli
+őket fogyásként. Ezek nem eltérésként, hanem külön kártyán, felhasználásként (−eltérés)
+jelennek meg, az utolsó 3 hónappal. A listát Otto határozza meg: a mosogatószivacs,
+gumikesztyű és hasonlók szándékosan nincsenek benne, mert ott a hiány is valódi lehet.
+
 ## Ellenőrzés új hónap beolvasásakor
 
 A Sheets API formázott szöveget ad vissza, és egy elcsúszott sor csendben rossz
