@@ -713,7 +713,7 @@ function sorHtml(r) {
   </tr>`;
 }
 
-/* Nem alapanyag: a nem_alapanyag.termekek listában kijelölt tételek (tisztítószer, eszköz),
+/* Nem élelmiszer – kiemelt eltérések: a nem_alapanyag.termekek listában kijelölt tételek (tisztítószer, eszköz),
    V31 típus szerint csoportosítva. A fogyóeszköz tételek nem eltérésként, hanem külön
    kártyán, felhasználásként jelennek meg. */
 function nemAlapanyagSzekcio() {
@@ -749,8 +749,8 @@ function nemAlapanyagSzekcio() {
 
   return `
     <div class="card">
-      <div class="card-title">${esc(i.cimke)} – ${esc(na.cim)}</div>
-      <div class="card-sub">Csak a főbb tisztítószer- és eszközeltérések, nem az összes · bekerülési áron</div>
+      <div class="card-title">${esc(na.cim)}</div>
+      <div class="card-sub">${esc(i.cimke)} · Csak a kiemelt tisztítószer- és eszközeltérések, nem az összes · bekerülési áron</div>
       <div class="osszeg-sav">
         <div>Ft hatás<b class="${eltCls(osszeg(sorok))}">${elt(Math.round(osszeg(sorok)))} Ft</b></div>
         <div>Ebből hiány<b class="hiany">${elt(Math.round(osszeg(hiany)))} Ft</b></div>
@@ -760,7 +760,7 @@ function nemAlapanyagSzekcio() {
     </div>
 
     <div class="card">
-      <div class="card-title">Főbb eltérések csoportonként</div>
+      <div class="card-title">Kiemelt eltérések csoportonként</div>
       <div class="card-sub">${esc(na.magyarazat)} Csoporton belül a legnagyobb hiány elöl.</div>
       ${blokk}
     </div>
@@ -880,7 +880,7 @@ function menuHtml() {
     <div class="menu">
       ${gomb('gomboc', 'Havi gombóc gyártás')}
       ${gomb('alapanyag', 'Alapanyag eltérés')}
-      ${gomb('nemalapanyag', 'Nem alapanyag')}
+      ${gomb('nemalapanyag', 'Nem élelmiszer')}
     </div>`;
 }
 

@@ -58,10 +58,10 @@ Az adat a 3. sortól indul. A teljes lapot egyben érdemes lekérni (`'2026 11'!
 fájlba mentődik, és Pythonnal soronként feldolgozható, így a sorok nem csúszhatnak el. A `mindentudó` lap ugyanezeket a termékeket tartalmazza,
 de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 
-## Nem élelmiszer fül és fogyóeszköz
+## Nem élelmiszer fül (kiemelt eltérések) és fogyóeszköz
 
 Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
-„Nem alapanyag" fül csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
+„Nem élelmiszer" fül (cím: „Nem élelmiszer – kiemelt eltérések”) csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
 `csoportok` sorrendben (Tisztítószerek, Egyeb anyag), minden hónapban ugyanazt a listát: Otto
 2026. novemberi vezetői hiánylistájának tisztítószer és eszköz tételei (7 tisztítószer + Kv gép).
 Édesség és ital IDE NEM KELL (Otto), azok az Alapanyag eltérés fülön vannak.
