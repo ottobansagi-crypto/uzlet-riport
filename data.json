@@ -887,12 +887,12 @@
     },
     {
       "nev": "Szeged",
-      "leltar_pct": 100.1,
-      "osszes": 15200,
-      "gomboc": 20471,
+      "leltar_pct": 99.91,
+      "osszes": -5955,
+      "gomboc": -1784,
       "ital": 3920,
       "desseg": 8568,
-      "doboz": -3800,
+      "doboz": -2700,
       "snack": -6279,
       "ajandek": -7680,
       "selejt_pct": 7.2,
@@ -903,6 +903,9 @@
             "mennyiseg": 2
           }
         ]
+      },
+      "megjegyzesek": {
+        "desseg": "3db Gelato Nutella, 1 csokis mousse 1 profiterol"
       },
       "teruletvezeto": [
         "Anda Patrícia"
