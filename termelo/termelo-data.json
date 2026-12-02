@@ -14872,8 +14872,8 @@
       "kategoria": "Húsok",
       "nyito": 44000.0,
       "bevet": 80000.0,
-      "fogyas": 63000.0,
-      "zaro": 61000.0,
+      "fogyas": 64000.0,
+      "zaro": 60000.0,
       "elteres": 0.0
      },
      {
@@ -15388,9 +15388,9 @@
       "kategoria": null,
       "nyito": 59000.0,
       "bevet": 0.0,
-      "fogyas": 39000.0,
+      "fogyas": 40000.0,
       "zaro": 15000.0,
-      "elteres": -5000.0
+      "elteres": -4000.0
      },
      {
       "kod": "olivabogyo_87",
@@ -16000,9 +16000,9 @@
       "kategoria": "Édességek",
       "nyito": 144.0,
       "bevet": 4320.0,
-      "fogyas": 1548.0,
+      "fogyas": 1550.0,
       "zaro": 2886.0,
-      "elteres": -30.0
+      "elteres": -28.0
      },
      {
       "kod": "tengeri_so_140",
@@ -16634,11 +16634,11 @@
       "egyseg": "db",
       "ar": 45.0,
       "kategoria": null,
-      "nyito": 13600.0,
+      "nyito": 13300.0,
       "bevet": 43200.0,
       "fogyas": 19800.0,
-      "zaro": 36800.0,
-      "elteres": -200.0
+      "zaro": 36700.0,
+      "elteres": 0.0
      },
      {
       "kod": "pizza_tavtarto_500_193",
@@ -16766,11 +16766,11 @@
       "egyseg": "csomag",
       "ar": 236.0,
       "kategoria": null,
-      "nyito": 471.0,
+      "nyito": 450.0,
       "bevet": 200.0,
       "fogyas": 184.0,
       "zaro": 466.0,
-      "elteres": -21.0
+      "elteres": 0.0
      },
      {
       "kod": "wc_papir_204",
@@ -16778,11 +16778,11 @@
       "egyseg": "db",
       "ar": 289.5,
       "kategoria": null,
-      "nyito": 100.0,
+      "nyito": 82.0,
       "bevet": 240.0,
       "fogyas": 142.0,
       "zaro": 180.0,
-      "elteres": -18.0
+      "elteres": 0.0
      },
      {
       "kod": "papirszivoszal_205",
@@ -16901,8 +16901,8 @@
       "nyito": 7.0,
       "bevet": 0.0,
       "fogyas": 0.0,
-      "zaro": 0.0,
-      "elteres": -7.0
+      "zaro": 7.0,
+      "elteres": 0.0
      },
      {
       "kod": "szoszos_femtal_215",
@@ -17093,8 +17093,8 @@
       "nyito": 260.0,
       "bevet": 1750.0,
       "fogyas": 550.0,
-      "zaro": 1400.0,
-      "elteres": -60.0
+      "zaro": 1430.0,
+      "elteres": -30.0
      },
      {
       "kod": "lay_s_chips_60g_231",
@@ -17561,8 +17561,8 @@
       "nyito": 10.0,
       "bevet": 0.0,
       "fogyas": 1.0,
-      "zaro": 0.0,
-      "elteres": -9.0
+      "zaro": 9.0,
+      "elteres": 0.0
      },
      {
       "kod": "wc_papir_tarto_275",
@@ -17909,8 +17909,8 @@
       "nyito": 11.0,
       "bevet": 0.0,
       "fogyas": 0.0,
-      "zaro": 0.0,
-      "elteres": -11.0
+      "zaro": 11.0,
+      "elteres": 0.0
      },
      {
       "kod": "cellux_305",
@@ -18640,9 +18640,9 @@
       "kategoria": null,
       "nyito": 4.0,
       "bevet": 5.0,
-      "fogyas": 0.0,
+      "fogyas": 1.0,
       "zaro": 5.0,
-      "elteres": -4.0
+      "elteres": -3.0
      },
      {
       "kod": "mikrohullamu_suto_367",
@@ -18797,8 +18797,8 @@
       "nyito": 8.0,
       "bevet": 0.0,
       "fogyas": 0.0,
-      "zaro": 0.0,
-      "elteres": -8.0
+      "zaro": 5.0,
+      "elteres": -3.0
      },
      {
       "kod": "kobra_aluminium_falsin_500_mm_380",
@@ -18881,8 +18881,8 @@
       "nyito": 26.0,
       "bevet": 0.0,
       "fogyas": 7.0,
-      "zaro": 10.0,
-      "elteres": -9.0
+      "zaro": 15.0,
+      "elteres": -4.0
      },
      {
       "kod": "kobra_kenyernedvesito_kefe_387",
@@ -20006,11 +20006,11 @@
       "egyseg": "db",
       "ar": 1130.5,
       "kategoria": null,
-      "nyito": 6.0,
+      "nyito": 0.0,
       "bevet": 0.0,
-      "fogyas": 0.0,
+      "fogyas": 0,
       "zaro": 0.0,
-      "elteres": -6.0
+      "elteres": 0.0
      },
      {
       "kod": "merokanal_pasta_30ml_488",
@@ -20501,8 +20501,8 @@
       "nyito": 41.0,
       "bevet": 0.0,
       "fogyas": 30.0,
-      "zaro": 0.0,
-      "elteres": -11.0
+      "zaro": 11.0,
+      "elteres": 0.0
      },
      {
       "kod": "hendi_utesallo_maghomero_533",
