@@ -879,8 +879,8 @@ function menuHtml() {
   return `
     <div class="menu">
       ${gomb('gomboc', 'Havi gombóc gyártás')}
-      ${gomb('alapanyag', 'Alapanyag eltérés')}
-      ${gomb('nemalapanyag', 'Nem élelmiszer')}
+      ${gomb('alapanyag', 'Élelmiszer eltérés')}
+      ${gomb('nemalapanyag', 'Nem élelmiszer eltérés')}
     </div>`;
 }
 
@@ -905,7 +905,7 @@ function rajzol() {
   } else {
     const i = alapAktualis();
     document.getElementById('headerMeta').textContent =
-      (i ? i.cimke : 'alapanyag eltérés') + ' · forrás frissítve: ' + DATA.meta.frissitve;
+      (i ? i.cimke : 'élelmiszer eltérés') + ' · forrás frissítve: ' + DATA.meta.frissitve;
     if (szekcio === 'nemalapanyag') {
       app.innerHTML = `${menuHtml()}${nemAlapanyagSzekcio()}`;
     } else {

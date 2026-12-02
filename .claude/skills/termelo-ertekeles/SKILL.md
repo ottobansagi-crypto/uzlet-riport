@@ -5,7 +5,8 @@ description: Use when updating the termelő riport with a new month, or when Ott
 
 # Termelő riport — havi frissítés és szöveges értékelés
 
-A termelő riport két menüpontja (Havi gombóc gyártás, Alapanyag eltérés) a
+A termelő riport három menüpontja (Havi gombóc gyártás, Élelmiszer eltérés, Nem élelmiszer
+eltérés; az Élelmiszer eltérés fül korábbi neve Alapanyag eltérés volt) a
 `termelo/termelo-data.json` fájlból él. Minden hónapban ezt kell bővíteni, utána
 a szöveges értékelés egy futtatás.
 
@@ -61,10 +62,10 @@ de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 ## Nem élelmiszer fül (kiemelt eltérések) és fogyóeszköz
 
 Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
-„Nem élelmiszer" fül (cím: „Nem élelmiszer – kiemelt eltérések”) csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
+„Nem élelmiszer eltérés" fül (cím: „Nem élelmiszer – kiemelt eltérések”) csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
 `csoportok` sorrendben (Tisztítószerek, Egyeb anyag), minden hónapban ugyanazt a listát: Otto
 2026. novemberi vezetői hiánylistájának tisztítószer és eszköz tételei (7 tisztítószer + Kv gép).
-Édesség és ital IDE NEM KELL (Otto), azok az Alapanyag eltérés fülön vannak.
+Édesség és ital IDE NEM KELL (Otto), azok az Élelmiszer eltérés fülön vannak.
 Új tételt csak Otto kérésére veszünk fel, a V31 névvel pontosan egyezően.
 
 Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA
