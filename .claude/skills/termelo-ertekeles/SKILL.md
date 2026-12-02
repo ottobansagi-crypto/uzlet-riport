@@ -66,6 +66,10 @@ Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételez
 `csoportok` sorrendben (Tisztítószerek, Egyeb anyag), minden hónapban ugyanazt a listát: Otto
 2026. novemberi vezetői hiánylistájának tisztítószer és eszköz tételei (7 tisztítószer + Kv gép).
 Édesség és ital IDE NEM KELL (Otto), azok az Élelmiszer eltérés fülön vannak.
+Az Élelmiszer eltérés fül kiemelt tételei azok, amelyeknél a termékobjektum `kategoria` mezője ki
+van töltve; új hónap beolvasásakor ezt az előző hónapból, név szerint kell átvinni. 2026 decemberétől
+Otto kérésére kiemelt: Tre Marie (2 féle), Grisbi (pisztáciás, mangós) → Édességek; Bodza-Limonádé,
+Red Bull Pisztácia, Red Bull Zero → Italok. A Red Bull Pisztácia novembertől szerepel a V31-ben.
 Új tételt csak Otto kérésére veszünk fel, a V31 névvel pontosan egyezően.
 
 Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA

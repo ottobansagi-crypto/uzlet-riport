@@ -29,6 +29,11 @@ ROVID = {
     'Gelato Nutella krémmel': 'Gelato Nutella',
     'Tartufata szósz 1,85 kg': 'Tartufata szósz',
     'Funghi mix zacskó 1,7 kg': 'Funghi mix',
+    'Tre Marie sztracsatellás nápolyi 140g': 'Tre Marie sztracsatellás',
+    'Tre Marie mogyorós nápolyi 175g': 'Tre Marie mogyorós',
+    'Grisbi keksz pisztáciás töltelékkel 135g': 'Grisbi pisztáciás',
+    'Grisbi mangós és fehércsoki töltelékkel 112g': 'Grisbi mangós',
+    'Bodza-Limonádé': 'Bodza limonádé',
 }
 # külön blokkot kapnak a levélben, a többi kategória egy listába megy
 KULON_BLOKK = ['Édességek', 'Italok']
