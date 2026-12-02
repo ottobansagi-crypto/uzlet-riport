@@ -1,9 +1,70 @@
 {
   "meta": {
     "honap": "2026. november",
-    "frissitve": "2026. november teljes hónap (levonások még nem véglegesek)"
+    "frissitve": "2026. november teljes hónap"
   },
-  "levonasok": [],
+  "levonasok": [
+    {
+      "nev": "Erzsébet krt. 30.",
+      "levon": 20000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Fashion",
+      "levon": 50000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Bazilika",
+      "levon": 50000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Széll Kálmán",
+      "levon": 45000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Corvin",
+      "levon": 30000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Károly krt",
+      "levon": 10000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Dob",
+      "levon": 30000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Blaha",
+      "levon": 45000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Oktogon",
+      "levon": 100000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Bosnyák tér",
+      "levon": 15000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "Újpest",
+      "levon": 30000,
+      "megjegyzes": ""
+    },
+    {
+      "nev": "K1 Westend",
+      "levon": 15000,
+      "megjegyzes": ""
+    }
+  ],
   "uzletek": [
     {
       "nev": "Király utca",
