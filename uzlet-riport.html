@@ -1426,8 +1426,21 @@ function renderLevon() {
 // ── INLINE FALLBACK DATA ──────────────────────────────────────────────────────
 // Ha a fetch nem működik (pl. fájlból nyitják meg), ez az inline adat tölt be
 const INLINE_DATA = {
-  "meta": {"honap":"2026. november","frissitve":"2026. november teljes hónap (levonások még nem véglegesek)"},
-  "levonasok": [],
+  "meta": {"honap":"2026. november","frissitve":"2026. november teljes hónap"},
+  "levonasok": [
+    {"nev":"Erzsébet krt. 30.","levon":20000,"megjegyzes":""},
+    {"nev":"Fashion","levon":50000,"megjegyzes":""},
+    {"nev":"Bazilika","levon":50000,"megjegyzes":""},
+    {"nev":"Széll Kálmán","levon":45000,"megjegyzes":""},
+    {"nev":"Corvin","levon":30000,"megjegyzes":""},
+    {"nev":"Károly krt","levon":10000,"megjegyzes":""},
+    {"nev":"Dob","levon":30000,"megjegyzes":""},
+    {"nev":"Blaha","levon":45000,"megjegyzes":""},
+    {"nev":"Oktogon","levon":100000,"megjegyzes":""},
+    {"nev":"Bosnyák tér","levon":15000,"megjegyzes":""},
+    {"nev":"Újpest","levon":30000,"megjegyzes":""},
+    {"nev":"K1 Westend","levon":15000,"megjegyzes":""}
+  ],
   "uzletek": [
     {"nev":"Király utca","leltar_pct":100.3,"osszes":63325,"gomboc":51777,"ital":24070,"desseg":-1299,"doboz":-7150,"snack":-4073,"ajandek":0,"selejt_pct":8.6,"reszletek":{"gomboc":[{"termek":"45-ös gombóc","mennyiseg":5}]},"megjegyzesek":{"ital":"30db 1,5l Naturaqua mentes"},"teruletvezeto":["Bratkovics Ádám"],"selejt_ft":2084510,"ptg":{"osszes":7679,"fiscat":7944,"cash":2135}},
     {"nev":"Erzsébet krt. 30.","leltar_pct":99.6,"osszes":-27698,"gomboc":-23538,"ital":-1650,"desseg":0,"doboz":-3700,"snack":1190,"ajandek":0,"selejt_pct":16.8,"reszletek":{"gomboc":[{"termek":"45-ös gombóc","mennyiseg":2}]},"teruletvezeto":["Ullman Zsófia"],"selejt_ft":1644883,"ptg":{"osszes":7660,"fiscat":0,"cash":0}},
