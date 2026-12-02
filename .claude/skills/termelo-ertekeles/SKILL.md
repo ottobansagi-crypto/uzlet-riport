@@ -61,12 +61,11 @@ de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 ## Nem élelmiszer fül és fogyóeszköz
 
 Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
-„Nem élelmiszer" fül az `alapanyag.nem_elelmiszer.tipusok` csoportjait mutatja (Tisztítószerek,
-Egyeb anyag, Csomagolóanyag, Irodaszerek), táblázatban a `kuszob_ft` (5000 Ft) feletti eltérésekkel.
-A `nem_elelmiszer.kizart` listában lévő termékek (pl. Terminál szalag) teljesen kimaradnak a fülről.
-A `nem_elelmiszer.eszkoz.elotag` (most: KOBRA) kezdetű tartós eszközök külön „Eszközök” blokkba
-kerülnek: minden eltérő tétel látszik, darabszám szerint rendezve, a Ft csak tájékoztató, mert itt
-pár drága darab is átlépné a Ft-küszöböt. A Papír tálca szándékosan benne marad (Otto: „ok”).
+„Nem alapanyag" fül csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
+`csoportok` sorrendben (Tisztítószerek, Egyeb anyag, Édesség, Italok), minden hónapban ugyanazt a
+listát. A lista Otto 2026. novemberi vezetői hiánylistájának nem alapanyag tételei (16 db); az
+alapanyagok és a Tiramisu az Alapanyag eltérés fülön vannak (`kategoria` kitöltve), ott nem duplázzuk.
+Új tételt csak Otto kérésére veszünk fel, a V31 névvel pontosan egyezően.
 
 Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA
 mikroszálas törlőkendő, Deogen gépi mosogatószer) biztosan elfogynak, de a V31 nem könyveli

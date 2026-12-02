@@ -22198,27 +22198,37 @@
    ],
    "magyarazat": "Ezek a tételek biztosan elfogynak, de a felhasználásukat a V31 nem könyveli fogyásként, ezért ott minden hónapban hiányként jelennek meg. Itt felhasználásként, pozitív számmal mutatjuk őket (bekerülési áron); nem részei a fenti eltérésnek."
   },
-  "nem_elelmiszer": {
-   "tipusok": [
+  "nem_alapanyag": {
+   "cim": "Nem alapanyag eltérések",
+   "csoportok": [
     "Tisztítószerek",
     "Egyeb anyag",
-    "Csomagolóanyag",
-    "Irodaszerek"
+    "Édesség",
+    "Italok"
    ],
    "tipus_nev": {
-    "Egyeb anyag": "Egyéb anyag"
+    "Egyeb anyag": "Egyéb anyag",
+    "Italok": "Ital"
    },
-   "kuszob_ft": 5000,
-   "kizart": [
-    "Terminál szalag"
+   "termekek": [
+    "Suma Bac-Conc D10 (gyorsfertőtlenítő)",
+    "WC tisztító folyadék",
+    "KOBRA Kenyérnedvesítő kefe",
+    "KOBRA Aluminium falsín 500 mm",
+    "Mosogatószívacs",
+    "KOBRA seprű (0,3-as sörte)",
+    "KOBRA 2 literes mércés kancsó",
+    "Kv gép",
+    "Tre Marie sztracsatellás nápolyi 140g",
+    "Grisbi keksz pisztáciás töltelékkel 135g",
+    "Grisbi mangós és fehércsoki töltelékkel 112g",
+    "Tre Marie mogyorós nápolyi 175g",
+    "Bodza-Limonádé",
+    "Red Bull Pisztácia",
+    "Red Bull Zero",
+    "Málna-Limonádé"
    ],
-   "eszkoz": {
-    "cim": "Eszközök (KOBRA)",
-    "elotag": [
-     "KOBRA"
-    ],
-    "magyarazat": "Tartós eszközök (kefe, seprű, nyél, vödör, mop stb.). Ezeknél a darabszám a beszédes, ezért minden eltérő tétel látszik, darabszám szerint rendezve; a Ft csak tájékoztató."
-   }
+   "magyarazat": "A vezetőnek összeállított 2026. novemberi hiánylista nem alapanyag tételei. Az alapanyagok (és a Tiramisu) az Alapanyag eltérés fülön szerepelnek, a négy termelő fogyóeszköz lent, külön kártyán."
   }
  }
 }
