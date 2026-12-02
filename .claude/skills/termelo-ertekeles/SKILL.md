@@ -63,6 +63,10 @@ de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
 „Nem élelmiszer" fül az `alapanyag.nem_elelmiszer.tipusok` csoportjait mutatja (Tisztítószerek,
 Egyeb anyag, Csomagolóanyag, Irodaszerek), táblázatban a `kuszob_ft` (5000 Ft) feletti eltérésekkel.
+A `nem_elelmiszer.kizart` listában lévő termékek (pl. Terminál szalag) teljesen kimaradnak a fülről.
+A `nem_elelmiszer.eszkoz.elotag` (most: KOBRA) kezdetű tartós eszközök külön „Eszközök” blokkba
+kerülnek: minden eltérő tétel látszik, darabszám szerint rendezve, a Ft csak tájékoztató, mert itt
+pár drága darab is átlépné a Ft-küszöböt. A Papír tálca szándékosan benne marad (Otto: „ok”).
 
 Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA
 mikroszálas törlőkendő, Deogen gépi mosogatószer) biztosan elfogynak, de a V31 nem könyveli

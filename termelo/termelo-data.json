@@ -22208,7 +22208,17 @@
    "tipus_nev": {
     "Egyeb anyag": "Egyéb anyag"
    },
-   "kuszob_ft": 5000
+   "kuszob_ft": 5000,
+   "kizart": [
+    "Terminál szalag"
+   ],
+   "eszkoz": {
+    "cim": "Eszközök (KOBRA)",
+    "elotag": [
+     "KOBRA"
+    ],
+    "magyarazat": "Tartós eszközök (kefe, seprű, nyél, vödör, mop stb.). Ezeknél a darabszám a beszédes, ezért minden eltérő tétel látszik, darabszám szerint rendezve; a Ft csak tájékoztató."
+   }
   }
  }
 }

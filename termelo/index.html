@@ -723,14 +723,19 @@ function nemElelmiszerSzekcio() {
   const kuszob = ne.kuszob_ft || 0;
   const tipusNev = t => (ne.tipus_nev || {})[t] || t;
   const atvalt = (t, v) => t.egyseg === 'gramm' ? [v / 1000, 'kg'] : t.egyseg === 'ml' ? [v / 1000, 'L'] : [v, t.egyseg || ''];
+  const kizart = new Set(ne.kizart || []);
+  const eszk = ne.eszkoz || null;
+  const eszkozE = t => !!eszk && (eszk.elotag || []).some(e => t.nev.toUpperCase().indexOf(e.toUpperCase()) === 0);
   const sorok = i.termekek
-    .filter(t => ne.tipusok.indexOf(t.tipus) >= 0 && !fogyo.has(t.nev) && t.elteres)
+    .filter(t => ne.tipusok.indexOf(t.tipus) >= 0 && !fogyo.has(t.nev) && !kizart.has(t.nev) && t.elteres)
     .map(t => Object.assign({}, t, { ft: t.ar == null ? null : t.elteres * t.ar }));
+  const eszkSorok = sorok.filter(eszkozE)
+    .sort((x, y) => x.elteres - y.elteres || (x.ft || 0) - (y.ft || 0));
   const osszeg = L => L.reduce((s2, r) => s2 + (r.ft || 0), 0);
   const hiany = sorok.filter(r => r.ft < 0), tobblet = sorok.filter(r => r.ft > 0);
 
   const blokk = ne.tipusok.map(tip => {
-    const ks = sorok.filter(r => r.tipus === tip).sort((x, y) => (x.ft || 0) - (y.ft || 0));
+    const ks = sorok.filter(r => r.tipus === tip && !eszkozE(r)).sort((x, y) => (x.ft || 0) - (y.ft || 0));
     if (!ks.length) return `<div class="kat-cim"><span>${esc(tipusNev(tip))}</span></div>
       <div class="kat-ures">Ebben a csoportban nem volt eltérés.</div>`;
     const nagy = ks.filter(r => r.ft != null && Math.abs(r.ft) >= kuszob);
@@ -750,6 +755,20 @@ function nemElelmiszerSzekcio() {
       ${kicsi.length ? `<div class="kat-ures">További ${kicsi.length} tétel ${sz(kuszob)} Ft alatti eltéréssel, együtt ${elt(Math.round(osszeg(kicsi)))} Ft.</div>` : ''}`;
   }).join('');
 
+  const eszkBlokk = !eszk ? '' : `
+      <div class="kat-cim">
+        <span>${esc(eszk.cim)}</span>
+        <span class="osszeg ${eltCls(osszeg(eszkSorok))}">${elt(Math.round(osszeg(eszkSorok)))} Ft · ${eszkSorok.length} tétel</span>
+      </div>
+      ${eszkSorok.length ? `<div class="table-wrap"><table>
+        <thead><tr><th>Eszköz</th><th class="num">Eltérés</th><th class="num">Ft (tájékoztató)</th></tr></thead>
+        <tbody>${eszkSorok.map(r => { const [q, me] = atvalt(r, r.elteres); return `<tr>
+          <td>${esc(r.nev)}</td>
+          <td class="num ${eltCls(q)}"><b>${elt(q)} ${esc(me)}</b></td>
+          <td class="num">${r.ft == null ? '–' : elt(Math.round(r.ft))}</td></tr>`; }).join('')}</tbody>
+      </table></div>` : '<div class="kat-ures">Ebben a csoportban nem volt eltérés.</div>'}
+      <div class="kat-ures">${esc(eszk.magyarazat)}</div>`;
+
   return `
     <div class="card">
       <div class="card-title">${esc(i.cimke)} – nem élelmiszer</div>
@@ -766,9 +785,10 @@ function nemElelmiszerSzekcio() {
       <div class="card-title">Eltérések csoportonként</div>
       <div class="card-sub">
         A táblázatokban a ${sz(kuszob)} Ft feletti eltérések szerepelnek, a legnagyobb hiány elöl.
-        A csoportösszeg minden eltérő tételt tartalmaz.
+        A csoportösszeg minden eltérő tételt tartalmaz.${eszk ? ` Az eszközök (${esc((eszk.elotag || []).join(', '))}) külön, darabszám szerint szerepelnek.` : ''}
       </div>
       ${blokk}
+      ${eszkBlokk}
     </div>
 
     ${fogyoeszkozKartya(a, i)}
