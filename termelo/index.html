@@ -713,8 +713,8 @@ function sorHtml(r) {
   </tr>`;
 }
 
-/* Nem alapanyag: a nem_alapanyag.termekek listában kijelölt tételek (tisztítószer, eszköz, édesség,
-   ital), V31 típus szerint csoportosítva. A fogyóeszköz tételek nem eltérésként, hanem külön
+/* Nem alapanyag: a nem_alapanyag.termekek listában kijelölt tételek (tisztítószer, eszköz),
+   V31 típus szerint csoportosítva. A fogyóeszköz tételek nem eltérésként, hanem külön
    kártyán, felhasználásként jelennek meg. */
 function nemAlapanyagSzekcio() {
   const a = alap(), i = alapAktualis(), na = a && a.nem_alapanyag;
@@ -750,7 +750,7 @@ function nemAlapanyagSzekcio() {
   return `
     <div class="card">
       <div class="card-title">${esc(i.cimke)} – ${esc(na.cim)}</div>
-      <div class="card-sub">Kiválasztott tisztítószerek, eszközök, édességek és italok · bekerülési áron</div>
+      <div class="card-sub">Kiválasztott tisztítószerek és eszközök · bekerülési áron</div>
       <div class="osszeg-sav">
         <div>Ft hatás<b class="${eltCls(osszeg(sorok))}">${elt(Math.round(osszeg(sorok)))} Ft</b></div>
         <div>Ebből hiány<b class="hiany">${elt(Math.round(osszeg(hiany)))} Ft</b></div>

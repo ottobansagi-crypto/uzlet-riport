@@ -22202,13 +22202,10 @@
    "cim": "Nem alapanyag eltérések",
    "csoportok": [
     "Tisztítószerek",
-    "Egyeb anyag",
-    "Édesség",
-    "Italok"
+    "Egyeb anyag"
    ],
    "tipus_nev": {
-    "Egyeb anyag": "Egyéb anyag",
-    "Italok": "Ital"
+    "Egyeb anyag": "Egyéb anyag"
    },
    "termekek": [
     "Suma Bac-Conc D10 (gyorsfertőtlenítő)",
@@ -22218,17 +22215,9 @@
     "Mosogatószívacs",
     "KOBRA seprű (0,3-as sörte)",
     "KOBRA 2 literes mércés kancsó",
-    "Kv gép",
-    "Tre Marie sztracsatellás nápolyi 140g",
-    "Grisbi keksz pisztáciás töltelékkel 135g",
-    "Grisbi mangós és fehércsoki töltelékkel 112g",
-    "Tre Marie mogyorós nápolyi 175g",
-    "Bodza-Limonádé",
-    "Red Bull Pisztácia",
-    "Red Bull Zero",
-    "Málna-Limonádé"
+    "Kv gép"
    ],
-   "magyarazat": "A vezetőnek összeállított 2026. novemberi hiánylista nem alapanyag tételei. Az alapanyagok (és a Tiramisu) az Alapanyag eltérés fülön szerepelnek, a négy termelő fogyóeszköz lent, külön kártyán."
+   "magyarazat": "A vezetőnek összeállított 2026. novemberi hiánylista tisztítószer és eszköz tételei. Az alapanyagok, édességek és italok az Alapanyag eltérés fülön szerepelnek, a négy termelő fogyóeszköz lent, külön kártyán."
   }
  }
 }

@@ -62,9 +62,9 @@ de eggyel lejjebb tolva (V31 havi lap 3. sora = mindentudó 4. sora).
 
 Minden terméksor kap egy `tipus` mezőt a havi lap C oszlopából (V31 vételezés típus). A
 „Nem alapanyag" fül csak az `alapanyag.nem_alapanyag.termekek` listában kijelölt tételeket mutatja,
-`csoportok` sorrendben (Tisztítószerek, Egyeb anyag, Édesség, Italok), minden hónapban ugyanazt a
-listát. A lista Otto 2026. novemberi vezetői hiánylistájának nem alapanyag tételei (16 db); az
-alapanyagok és a Tiramisu az Alapanyag eltérés fülön vannak (`kategoria` kitöltve), ott nem duplázzuk.
+`csoportok` sorrendben (Tisztítószerek, Egyeb anyag), minden hónapban ugyanazt a listát: Otto
+2026. novemberi vezetői hiánylistájának tisztítószer és eszköz tételei (7 tisztítószer + Kv gép).
+Édesség és ital IDE NEM KELL (Otto), azok az Alapanyag eltérés fülön vannak.
 Új tételt csak Otto kérésére veszünk fel, a V31 névvel pontosan egyezően.
 
 Az `alapanyag.fogyoeszkoz.termekek` listában lévő tételek (Vákumzacskó, KV kapszula, KOBRA
