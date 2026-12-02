@@ -22199,7 +22199,7 @@
    "magyarazat": "Ezek a tételek biztosan elfogynak, de a felhasználásukat a V31 nem könyveli fogyásként, ezért ott minden hónapban hiányként jelennek meg. Itt felhasználásként, pozitív számmal mutatjuk őket (bekerülési áron); nem részei a fenti eltérésnek."
   },
   "nem_alapanyag": {
-   "cim": "Nem alapanyag eltérések",
+   "cim": "Főbb nem alapanyag eltérések",
    "csoportok": [
     "Tisztítószerek",
     "Egyeb anyag"
@@ -22217,7 +22217,7 @@
     "KOBRA 2 literes mércés kancsó",
     "Kv gép"
    ],
-   "magyarazat": "A vezetőnek összeállított 2026. novemberi hiánylista tisztítószer és eszköz tételei. Az alapanyagok, édességek és italok az Alapanyag eltérés fülön szerepelnek, a négy termelő fogyóeszköz lent, külön kártyán."
+   "magyarazat": "Csak a főbb eltérések: a V31-ben ezeken kívül még sok kisebb nem alapanyag eltérés van, azok itt nem szerepelnek. A lista a vezetőnek összeállított 2026. novemberi hiánylista tisztítószer és eszköz tételei. Az alapanyagok, édességek és italok az Alapanyag eltérés fülön szerepelnek, a négy termelő fogyóeszköz lent, külön kártyán."
   }
  }
 }
