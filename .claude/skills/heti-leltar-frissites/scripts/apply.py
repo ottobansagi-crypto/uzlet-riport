@@ -171,6 +171,8 @@ def main():
     ap.add_argument('--datum', help='meddig szólnak a számok, pl. "2026. október 14" (heti, honapvaltas)')
     ap.add_argument('--honap', help='az új hónap, pl. "2026. november" (honapvaltas)')
     ap.add_argument('--levonasok', help='tabulátoros nev/levon fájl (zaras)')
+    ap.add_argument('--elfogad', action='append', default=[], metavar='NEV',
+                    help='az üzlet összeg-eltérése nem állítja meg a beépítést (Otto: a forrás így adja)')
     ap.add_argument('--kivesz', action='append', default=[], metavar='NEV',
                     help='üzlet kivétele a folyó hónapból (pl. bezárt), Otto kérésére; többször is megadható')
     a = ap.parse_args()
@@ -193,7 +195,7 @@ def main():
         if a.honap == data['meta']['honap']:
             leall('Az új hónap ugyanaz, mint a folyó.')
     aktiv = aktiv_nevek(data, a.mod == 'honapvaltas', a.kivesz)
-    hiba, _, _ = ellenoriz(parsed, data, aktiv, kivesz=a.kivesz)
+    hiba, _, _ = ellenoriz(parsed, data, aktiv, kivesz=a.kivesz, elfogad=a.elfogad)
     if hiba:
         leall('Előbb ezeket kell rendezni:\n  ' + '\n  '.join(hiba))
 

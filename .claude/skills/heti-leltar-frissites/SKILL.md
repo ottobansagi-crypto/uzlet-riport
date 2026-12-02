@@ -14,6 +14,7 @@ Munka a `claude/business-report-review-4iqn3c` ágon, a repó gyökeréből. `K=
 2. Mentsd a bemásolt szöveget fájlba **a scratchpadba, soha ne a repóba** (a repó publikus), majd: `python3 $K/parse.py <fájl> -o p.json`
 3. `python3 $K/check.py p.json` (hónap első beküldésénél `--honapvaltas`; ha Otto **ugyanarra a napra** küld javított táblát vagy sorokat: `--javitas`, ez a változott üzleteket sorolja fel, és nem jelez „nem frissült"-et). Ha Otto csak néhány üzlet blokkját küldi, írd át azokat az utolsó teljes beküldésben, és azt futtasd.
 4. **Ha van HIBA sor: állj meg, nem építesz be semmit.** Kérdezd meg Ottót (lásd a jelentés-sablont), és várj a javított sorokra. A javított sort írd át a mentett szövegben, és kezdd újra a 2. lépéstől.
+   Kivétel: ha egy üzlet összeg-hibájára (összes ≠ kategóriák) Otto azt mondja, hogy a forrás (V31) is így adja, akkor `--elfogad "NÉV"` a check-nek és az apply-nak; ez csak annak az üzletnek az összeg-eltérését engedi át, és a jelentésben meg kell említeni. Magadtól soha ne használd.
 5. Mód kiválasztása, majd `python3 $K/apply.py p.json --mod <mód> ...`:
 
 | Helyzet | Mód |

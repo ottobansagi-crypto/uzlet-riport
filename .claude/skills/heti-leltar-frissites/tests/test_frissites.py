@@ -218,6 +218,10 @@ class TestSzovegCsere(Alap):
                          ('1 karton 0,5 Mentes víz', '1 karton 0,5 Mentes víz'),       # a 0,5-ös más termék
                          ('0,5l Mentes víz', '0,5l Mentes víz'),
                          ('3 karton 1,5 L mentes', '3 karton 1,5l Naturaqua mentes'),
+                         # 2026. november 30-i beküldés: "mentes" nélkül is ez (Otto)
+                         ('16db 1,5l víz', '16db 1,5l Naturaqua mentes'),
+                         ('24db 1,5 L víz', '24db 1,5l Naturaqua mentes'),
+                         ('8db 0,5 Mentes víz és 2-3 termék', '8db 0,5 Mentes víz és 2-3 termék'),
                          ('Mentes 0,5l', 'Mentes 0,5l'), ('0,5 Mentes', '0,5 Mentes')]:
             self.assertEqual(szoveg_csere(regi), uj)
 
@@ -295,6 +299,21 @@ class TestCheck(Alap):
         r = run('apply.py', p, '--root', self.root, '--mod', 'heti', '--datum', '2026. október 14', check=False)
         self.assertNotEqual(r.returncode, 0)
         self.assertEqual(self.olvas('data.json'), self.kiindulo_data, 'hiba esetén nem írhat fájlt')
+
+    def test_elfogadott_osszeg_elteres(self):
+        # Otto, 2026. december: a forrás (V31) így adja a sort, el kell fogadni. Az --elfogad csak a
+        # megnevezett üzlet összeg-eltérését engedi át (INFO lesz), minden más HIBA marad.
+        self.allapot('b9df2f5')
+        p = self.parse('okt14_nyers.txt')
+        r = run('check.py', p, '--root', self.root, '--elfogad', 'Bazilika', check=False)
+        self.assertNotIn('HIBA', r.stdout)
+        self.assertRegex(r.stdout, r'INFO .*Bazilika.*elfogadva')
+        r = run('apply.py', p, '--root', self.root, '--mod', 'heti', '--datum', '2026. október 14', '--elfogad', 'Bazilika')
+        data = json.loads(self.olvas('data.json'))
+        self.assertEqual(next(u for u in data['uzletek'] if u['nev'] == 'Bazilika')['osszes'], 15785)
+        r = run('apply.py', p, '--root', self.root, '--mod', 'heti', '--datum', '2026. október 14',
+                '--elfogad', 'Corvin', check=False)        # más üzlet elfogadása nem engedi át a Bazilikát
+        self.assertNotEqual(r.returncode, 0)
 
 
 if __name__ == '__main__':
