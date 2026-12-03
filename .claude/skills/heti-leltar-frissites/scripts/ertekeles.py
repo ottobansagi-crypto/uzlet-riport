@@ -15,6 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from szabalyok import GOMBOC_AZONOS, HONAPOK, KATEGORIAK, ft
 
 KUSZOB = -20000
+NAGY_GOMBOC_DB = 3      # gombóc: e fölött számít nagy eltérésnek (db)
+SZELET_PER_GOMBOC = 8   # 1 db 45-ös gombóc = 8 szelet
 KIEMEL = 10000          # a kiemelhető tételek küszöbe (Ft, mindkét irányban)
 KAT_NEV = {'gomboc': 'gombóc', 'ital': 'ital', 'desseg': 'édesség', 'doboz': 'papíráru',
            'ajandek': 'ajándéktárgy', 'snack': 'snack', 'pasta': 'pasta'}
@@ -104,22 +106,21 @@ def main():
         print(f'Előjelet váltott ({KULCS_NEV[elozo_kulcs]} -> {akt_nev}): '
               + (', '.join(s for _, s in sorted(valto, reverse=True)) or '—'))
 
-    # 6. Gombóc méret szerint: az összesben kioltható, ellentétes mozgások
-    csop = {}
-    for u in sorted(us, key=lambda u: u['gomboc']):
+    # 6. Gombóc darabszámban (Otto, 2026. december): nagy eltérés 3 gombóc felett; az 1–3 db és a pár
+    #    szelet nem számottevő, külön nem kell említeni. A szelet a 45-ös gombóc nyolcada. A darabszámnak
+    #    nincs előjele, az irányt a gombóc-kategória forintja adja.
+    nagy = {'hiány': [], 'többlet': []}
+    for u in us:
+        if not u.get('gomboc'):
+            continue
         for t in (u.get('reszletek') or {}).get('gomboc', []):
-            if u['gomboc']:
+            db = (t.get('mennyiseg') or 0) / (SZELET_PER_GOMBOC if t['termek'] == 'Szelet' else 1)
+            if db > NAGY_GOMBOC_DB:
+                termek = GOMBOC_AZONOS.get(t['termek'], t['termek']).replace(' gombóc', '')
                 irany = 'hiány' if u['gomboc'] < 0 else 'többlet'
-                termek = GOMBOC_AZONOS.get(t['termek'], t['termek'])
-                if termek in GOMBOC_AZONOS.values():
-                    termek += ' (szelettel együtt)'
-                nevek = csop.setdefault((termek, irany), [])
-                if u['nev'] not in nevek:
-                    nevek.append(u['nev'])
-    for (termek, irany), nevek in sorted(csop.items(), key=lambda x: -len(x[1])):
-        if len(nevek) >= 2:
-            sor = nevek if irany == 'hiány' else list(reversed(nevek))
-            print(f'{termek} {irany}: {", ".join(sor)}')
+                nagy[irany].append((-db, f"{u['nev']} ({f'{db:g}'.replace('.', ',')} db {termek})"))
+    print(f'Nagyobb gombóc-eltérés ({NAGY_GOMBOC_DB} db felett; az ennél kisebb és a pár szelet nem számottevő) — '
+          + '; '.join(f"{k}: {', '.join(s for _, s in sorted(v)) or '—'}" for k, v in nagy.items()))
 
     # 7. Megjegyzésekből kiolvasható minták
     viz_t = [u['nev'] for u in sorted(us, key=lambda u: -(u.get('ital') or 0))

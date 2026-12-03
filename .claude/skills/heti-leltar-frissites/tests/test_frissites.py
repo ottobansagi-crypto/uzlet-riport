@@ -165,8 +165,8 @@ class TestErtekeles(Alap):
         for n in ('Gomba Móricz', 'Szeged', 'Fashion', 'Dob'):     # 5/9 előző hónap is többség
             self.assertRegex(out, r'Tartósan hiányos maradt.*' + n)
         self.assertRegex(out, r'Előjelet váltott.*Corvin')
-        self.assertRegex(out, r'45-ös gombóc \(szelettel együtt\) hiány:.*Oktogon')
-        self.assertRegex(out, r'32-es gombóc többlet:.*D2 Baross')
+        self.assertRegex(out, r'Nagyobb gombóc-eltérés.*hiány:.*Oktogon \(4 db 45-ös\)')
+        self.assertRegex(out, r'Nagyobb gombóc-eltérés.*többlet:.*D2 Baross \(8 db 32-es\)')
         self.assertRegex(out, r'víz.*Wesselényi utca')
         self.assertIn('fő hiány: papíráru', out)
 
@@ -189,7 +189,21 @@ class TestKiemeltTetelek(Alap):
         self.allapot('86a2aac')
         out = run('ertekeles.py', '--root', self.root).stdout
         self.assertNotIn('Szelet', out)
-        self.assertRegex(out, r'45-ös gombóc \(szelettel együtt\) hiány:.*Jászai Mari tér')
+        self.assertNotRegex(out, r'Nagyobb gombóc-eltérés.*Jászai Mari tér')   # 7 szelet < 1 gombóc
+
+
+class TestGombocDarab(Alap):
+    def test_csak_3_gomboc_feletti_elteres(self):
+        # Otto, 2026. december: nagy gombóc-eltérés 3 gombóc felett; az 1–3 db és a pár szelet nem
+        # számottevő, külön nem kell említeni. A darabszámnak nincs előjele, az irány a gombóc Ft-ból jön.
+        self.allapot('43e7260')                     # 2026. november, zárva, levonásokkal
+        out = run('ertekeles.py', '--root', self.root).stdout
+        sor = next(l for l in out.splitlines() if l.startswith('Nagyobb gombóc-eltérés'))
+        for n in ('Oktogon (10 db 45-ös)', 'Miskolc (7,5 db 45-ös)', 'Pécs (5 db 45-ös)', 'Újpest (5 db 32-es)'):
+            self.assertIn(n, sor.split('többlet:')[0])
+        self.assertIn('Király utca (5 db 45-ös)', sor.split('többlet:')[1])
+        for n in ('Széll Kálmán', 'D2 Baross', 'Ferenciek tere', 'Corvin'):   # 3 db, 1 db, 7 szelet, 2 db
+            self.assertNotIn(n, sor)
 
 
 class TestSzovegCsere(Alap):
