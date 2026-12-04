@@ -1,0 +1,603 @@
+{
+  "orszag": "HU",
+  "honap": "2026-12",
+  "datum": "2026-12-02",
+  "allapot": "reszeredmeny",
+  "penznem": "HUF",
+  "uzletek": [
+    {
+      "nev": "Király utca",
+      "leltar_pct": 98.96,
+      "osszes": -8639,
+      "gomboc": 1301,
+      "ital": -9140,
+      "desseg": 0,
+      "doboz": -800,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 134165,
+      "selejt_pct": 13.2,
+      "ptg": {
+        "osszes": 25,
+        "fiscat": 0,
+        "cash": 25
+      }
+    },
+    {
+      "nev": "Erzsébet krt. 30.",
+      "leltar_pct": 100.4,
+      "osszes": 1269,
+      "gomboc": -21,
+      "ital": 1790,
+      "desseg": 0,
+      "doboz": -500,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 180516,
+      "selejt_pct": 35.0,
+      "ptg": {
+        "osszes": -21,
+        "fiscat": null,
+        "cash": null
+      }
+    },
+    {
+      "nev": "Fashion",
+      "leltar_pct": 99.01,
+      "osszes": -5788,
+      "gomboc": -1058,
+      "ital": -4730,
+      "desseg": 0,
+      "doboz": 0,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 158957,
+      "selejt_pct": 20.7,
+      "ptg": {
+        "osszes": 268,
+        "fiscat": 0,
+        "cash": 268
+      }
+    },
+    {
+      "nev": "Bazilika",
+      "leltar_pct": 99.62,
+      "osszes": -2575,
+      "gomboc": -1235,
+      "ital": -4140,
+      "desseg": 0,
+      "doboz": 2800,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 80775,
+      "selejt_pct": 10.4,
+      "ptg": {
+        "osszes": 23,
+        "fiscat": 0,
+        "cash": 23
+      }
+    },
+    {
+      "nev": "Széll Kálmán",
+      "leltar_pct": 99.25,
+      "osszes": -5689,
+      "gomboc": -7609,
+      "ital": 2520,
+      "desseg": 0,
+      "doboz": -600,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 96340,
+      "selejt_pct": 11.0,
+      "ptg": {
+        "osszes": 70,
+        "fiscat": 0,
+        "cash": 70
+      },
+      "megjegyzesek": {
+        "gomboc": "PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-01, #16725517, 122 904 Ft"
+      }
+    },
+    {
+      "nev": "Corvin",
+      "leltar_pct": 101.88,
+      "osszes": 9733,
+      "gomboc": 15492,
+      "ital": -3410,
+      "desseg": 0,
+      "doboz": -1450,
+      "ajandek": 0,
+      "snack": -899,
+      "pasta": null,
+      "selejt_ft": 77051,
+      "selejt_pct": 12.7,
+      "ptg": {
+        "osszes": 11315,
+        "fiscat": 0,
+        "cash": 11315
+      }
+    },
+    {
+      "nev": "Károly krt",
+      "leltar_pct": 102.08,
+      "osszes": 11175,
+      "gomboc": -5096,
+      "ital": 18770,
+      "desseg": 0,
+      "doboz": -1600,
+      "ajandek": 0,
+      "snack": -899,
+      "pasta": null,
+      "selejt_ft": 129154,
+      "selejt_pct": 18.2,
+      "ptg": {
+        "osszes": 60,
+        "fiscat": 0,
+        "cash": 60
+      }
+    },
+    {
+      "nev": "Dob",
+      "leltar_pct": 100.67,
+      "osszes": 2067,
+      "gomboc": 19958,
+      "ital": -16690,
+      "desseg": 0,
+      "doboz": -2100,
+      "ajandek": 0,
+      "snack": 899,
+      "pasta": null,
+      "selejt_ft": 68096,
+      "selejt_pct": 16.7,
+      "ptg": {
+        "osszes": 21196,
+        "fiscat": 0,
+        "cash": 21196
+      }
+    },
+    {
+      "nev": "Blaha",
+      "leltar_pct": 101.41,
+      "osszes": 13168,
+      "gomboc": 5218,
+      "ital": 8700,
+      "desseg": 0,
+      "doboz": -750,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 71558,
+      "selejt_pct": 6.8,
+      "ptg": {
+        "osszes": 130,
+        "fiscat": 0,
+        "cash": 130
+      }
+    },
+    {
+      "nev": "Oktogon",
+      "leltar_pct": 96.41,
+      "osszes": -49114,
+      "gomboc": -19455,
+      "ital": -2220,
+      "desseg": -1299,
+      "doboz": -24950,
+      "ajandek": 0,
+      "snack": -1190,
+      "pasta": 252189,
+      "selejt_ft": 171272,
+      "selejt_pct": 11.9,
+      "ptg": {
+        "osszes": 12747,
+        "fiscat": 7844,
+        "cash": 4903
+      }
+    },
+    {
+      "nev": "Wesselényi utca",
+      "leltar_pct": 103.05,
+      "osszes": 9844,
+      "gomboc": -6,
+      "ital": 0,
+      "desseg": 0,
+      "doboz": 9850,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 113463,
+      "selejt_pct": 24.6,
+      "ptg": {
+        "osszes": -6,
+        "fiscat": 0,
+        "cash": -6
+      }
+    },
+    {
+      "nev": "Astoria",
+      "leltar_pct": 97.12,
+      "osszes": -17554,
+      "gomboc": -13844,
+      "ital": -3910,
+      "desseg": 0,
+      "doboz": 200,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 161275,
+      "selejt_pct": 20.4,
+      "ptg": {
+        "osszes": 1,
+        "fiscat": 0,
+        "cash": 1
+      }
+    },
+    {
+      "nev": "Gomba Móricz",
+      "leltar_pct": 131.66,
+      "osszes": 140995,
+      "gomboc": 151756,
+      "ital": -7860,
+      "desseg": 1299,
+      "doboz": -4200,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": -94766,
+      "selejt_ft": 146090,
+      "selejt_pct": 20.2,
+      "ptg": {
+        "osszes": -134,
+        "fiscat": 0,
+        "cash": -134
+      }
+    },
+    {
+      "nev": "Keleti",
+      "leltar_pct": 100.96,
+      "osszes": 5974,
+      "gomboc": 5644,
+      "ital": 3160,
+      "desseg": 0,
+      "doboz": 1150,
+      "ajandek": 0,
+      "snack": -3980,
+      "pasta": 4097,
+      "selejt_ft": 129080,
+      "selejt_pct": 16.3,
+      "ptg": {
+        "osszes": -9571,
+        "fiscat": 0,
+        "cash": -9571
+      }
+    },
+    {
+      "nev": "Fővám tér",
+      "leltar_pct": 92.14,
+      "osszes": -41859,
+      "gomboc": -44489,
+      "ital": 1680,
+      "desseg": 0,
+      "doboz": 950,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 72219,
+      "selejt_pct": 11.5,
+      "ptg": {
+        "osszes": -2702,
+        "fiscat": 0,
+        "cash": -2702
+      }
+    },
+    {
+      "nev": "Ferenciek tere",
+      "leltar_pct": 100.66,
+      "osszes": 3253,
+      "gomboc": 4803,
+      "ital": 100,
+      "desseg": 0,
+      "doboz": -1650,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 58775,
+      "selejt_pct": 10.2,
+      "ptg": {
+        "osszes": -405,
+        "fiscat": 0,
+        "cash": -405
+      }
+    },
+    {
+      "nev": "Jászai Mari tér",
+      "leltar_pct": 100.91,
+      "osszes": 4723,
+      "gomboc": -1377,
+      "ital": 5900,
+      "desseg": 0,
+      "doboz": 200,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 133677,
+      "selejt_pct": 19.0,
+      "ptg": {
+        "osszes": -35,
+        "fiscat": 0,
+        "cash": -35
+      }
+    },
+    {
+      "nev": "Etele",
+      "leltar_pct": 101.39,
+      "osszes": 7661,
+      "gomboc": -2559,
+      "ital": 2520,
+      "desseg": 0,
+      "doboz": 7700,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 145141,
+      "selejt_pct": 20.0,
+      "ptg": {
+        "osszes": 296,
+        "fiscat": 0,
+        "cash": 296
+      }
+    },
+    {
+      "nev": "Kispest",
+      "leltar_pct": 100.18,
+      "osszes": 398,
+      "gomboc": 398,
+      "ital": 0,
+      "desseg": 0,
+      "doboz": 0,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": -1,
+      "selejt_ft": 52420,
+      "selejt_pct": 17.5,
+      "ptg": {
+        "osszes": -2,
+        "fiscat": 0,
+        "cash": -2
+      }
+    },
+    {
+      "nev": "Bosnyák tér",
+      "leltar_pct": 99.79,
+      "osszes": -1348,
+      "gomboc": -9098,
+      "ital": 7300,
+      "desseg": 0,
+      "doboz": 450,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 51617,
+      "selejt_pct": 7.3,
+      "ptg": {
+        "osszes": 7463,
+        "fiscat": 7466,
+        "cash": -3
+      }
+    },
+    {
+      "nev": "Árkád",
+      "leltar_pct": 99.67,
+      "osszes": -2439,
+      "gomboc": -1300,
+      "ital": -840,
+      "desseg": 0,
+      "doboz": 600,
+      "ajandek": 0,
+      "snack": -899,
+      "pasta": -142,
+      "selejt_ft": 140912,
+      "selejt_pct": 15.2,
+      "ptg": {
+        "osszes": 34,
+        "fiscat": 0,
+        "cash": 34
+      }
+    },
+    {
+      "nev": "Kazinczy",
+      "leltar_pct": 100.08,
+      "osszes": 275,
+      "gomboc": 25,
+      "ital": 0,
+      "desseg": 0,
+      "doboz": 250,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 73156,
+      "selejt_pct": 16.6,
+      "ptg": {
+        "osszes": 25,
+        "fiscat": 0,
+        "cash": 25
+      }
+    },
+    {
+      "nev": "Törökvész",
+      "leltar_pct": 99.61,
+      "osszes": -3641,
+      "gomboc": 3089,
+      "ital": -5630,
+      "desseg": 0,
+      "doboz": -1100,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": 6340,
+      "selejt_ft": 132686,
+      "selejt_pct": 11.9,
+      "ptg": {
+        "osszes": 3697,
+        "fiscat": 3697,
+        "cash": 0
+      }
+    },
+    {
+      "nev": "GO Buda",
+      "leltar_pct": 117.29,
+      "osszes": 116374,
+      "gomboc": 112624,
+      "ital": 4050,
+      "desseg": 0,
+      "doboz": -300,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": -2280,
+      "selejt_ft": 61062,
+      "selejt_pct": 8.0,
+      "ptg": {
+        "osszes": 137,
+        "fiscat": 0,
+        "cash": 137
+      }
+    },
+    {
+      "nev": "D1 Buda",
+      "leltar_pct": 98.06,
+      "osszes": -13639,
+      "gomboc": -5979,
+      "ital": -7660,
+      "desseg": 0,
+      "doboz": 0,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": -1428,
+      "selejt_ft": 56470,
+      "selejt_pct": 7.2,
+      "ptg": {
+        "osszes": 0,
+        "fiscat": 0,
+        "cash": 0
+      }
+    },
+    {
+      "nev": "D2 Baross",
+      "leltar_pct": 71.96,
+      "osszes": -205390,
+      "gomboc": -206770,
+      "ital": 1780,
+      "desseg": 0,
+      "doboz": -400,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": 3469,
+      "selejt_ft": 24870,
+      "selejt_pct": 3.2,
+      "ptg": {
+        "osszes": 9,
+        "fiscat": 0,
+        "cash": 9
+      }
+    },
+    {
+      "nev": "Újpest",
+      "leltar_pct": 99.98,
+      "osszes": -99,
+      "gomboc": 1,
+      "ital": 0,
+      "desseg": 0,
+      "doboz": -100,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": -17528,
+      "selejt_ft": 53110,
+      "selejt_pct": 8.6,
+      "ptg": {
+        "osszes": 0,
+        "fiscat": 0,
+        "cash": 0
+      }
+    },
+    {
+      "nev": "K1 Westend",
+      "leltar_pct": 101.8,
+      "osszes": 3639,
+      "gomboc": 4089,
+      "ital": 0,
+      "desseg": 0,
+      "doboz": -450,
+      "ajandek": 0,
+      "snack": 0,
+      "pasta": null,
+      "selejt_ft": 81553,
+      "selejt_pct": 26.5,
+      "ptg": {
+        "osszes": 16,
+        "fiscat": 0,
+        "cash": 16
+      }
+    },
+    {
+      "nev": "Szeged",
+      "leltar_pct": 100.36,
+      "osszes": 1912,
+      "gomboc": -1508,
+      "ital": 1140,
+      "desseg": 0,
+      "doboz": -100,
+      "ajandek": 0,
+      "snack": 2380,
+      "pasta": 6624,
+      "selejt_ft": 86104,
+      "selejt_pct": 13.7,
+      "ptg": {
+        "osszes": 16,
+        "fiscat": 0,
+        "cash": 16
+      }
+    },
+    {
+      "nev": "Pécs",
+      "leltar_pct": 83.45,
+      "osszes": -99027,
+      "gomboc": -98977,
+      "ital": 940,
+      "desseg": 0,
+      "doboz": 200,
+      "ajandek": 0,
+      "snack": -1190,
+      "pasta": 24882,
+      "selejt_ft": 78091,
+      "selejt_pct": 11.5,
+      "ptg": {
+        "osszes": 21,
+        "fiscat": 0,
+        "cash": 21
+      },
+      "franchise": true
+    },
+    {
+      "nev": "Miskolc",
+      "leltar_pct": 104.14,
+      "osszes": 12939,
+      "gomboc": 13289,
+      "ital": 690,
+      "desseg": 0,
+      "doboz": 950,
+      "ajandek": 0,
+      "snack": -1990,
+      "pasta": null,
+      "selejt_ft": 16937,
+      "selejt_pct": 4.9,
+      "ptg": {
+        "osszes": 24,
+        "fiscat": 0,
+        "cash": 24
+      },
+      "franchise": true
+    }
+  ]
+}
