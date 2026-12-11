@@ -880,20 +880,20 @@
     },
     {
       "nev": "Szeged",
-      "leltar_pct": 100.5,
-      "osszes": 41324,
-      "gomboc": 37735,
+      "leltar_pct": 100.2,
+      "osszes": 19368,
+      "gomboc": 15779,
       "ital": -100,
       "desseg": 0,
       "doboz": -1150,
       "snack": 2089,
       "ajandek": 2750,
-      "selejt_pct": 12.7,
+      "selejt_pct": 12.6,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 3
+            "mennyiseg": 1.5
           }
         ]
       },
@@ -905,7 +905,7 @@
       "ptg": {
         "osszes": 2084,
         "fiscat": 0,
-        "cash": 2084
+        "cash": null
       }
     },
     {
