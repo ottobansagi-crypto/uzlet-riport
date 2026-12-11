@@ -636,9 +636,9 @@
     },
     {
       "nev": "Árkád",
-      "leltar_pct": 100.2,
-      "osszes": 19314,
-      "gomboc": 25473,
+      "leltar_pct": 100.14,
+      "osszes": -384,
+      "gomboc": 5775,
       "ital": -3020,
       "desseg": 0,
       "doboz": -1150,
@@ -648,8 +648,8 @@
       "reszletek": {
         "gomboc": [
           {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 2
+            "termek": "Szelet",
+            "mennyiseg": 5
           }
         ]
       },
