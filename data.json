@@ -851,9 +851,9 @@
     },
     {
       "nev": "K1 Westend",
-      "leltar_pct": 100.1,
-      "osszes": 978,
-      "gomboc": 3158,
+      "leltar_pct": 99.65,
+      "osszes": -3322,
+      "gomboc": -1142,
       "ital": -1630,
       "desseg": 0,
       "doboz": -550,
@@ -864,7 +864,7 @@
         "gomboc": [
           {
             "termek": "Szelet",
-            "mennyiseg": 3
+            "mennyiseg": 1
           }
         ]
       },
