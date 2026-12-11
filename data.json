@@ -1,398 +1,177 @@
 {
   "meta": {
-    "honap": "2026. november",
-    "frissitve": "2026. november teljes hónap"
+    "honap": "2026. december",
+    "frissitve": "2026. december 9-ig (részeredmény, folyamatban)",
+    "reszido": true,
+    "reszido_datum": "2026. december 9"
   },
-  "levonasok": [
-    {
-      "nev": "Erzsébet krt. 30.",
-      "levon": 20000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Fashion",
-      "levon": 50000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Bazilika",
-      "levon": 50000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Széll Kálmán",
-      "levon": 45000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Corvin",
-      "levon": 30000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Károly krt",
-      "levon": 10000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Dob",
-      "levon": 30000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Blaha",
-      "levon": 45000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Oktogon",
-      "levon": 100000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Bosnyák tér",
-      "levon": 15000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "Újpest",
-      "levon": 30000,
-      "megjegyzes": ""
-    },
-    {
-      "nev": "K1 Westend",
-      "levon": 15000,
-      "megjegyzes": ""
-    }
-  ],
+  "levonasok": [],
   "uzletek": [
     {
       "nev": "Király utca",
-      "leltar_pct": 100.3,
-      "osszes": 63325,
-      "gomboc": 51777,
-      "ital": 24070,
-      "desseg": -1299,
-      "doboz": -7150,
-      "snack": -4073,
-      "ajandek": 0,
-      "selejt_pct": 8.6,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 5
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "30db 1,5l Naturaqua mentes"
-      },
-      "teruletvezeto": [
-        "Bratkovics Ádám"
-      ],
-      "selejt_ft": 2084510,
-      "ptg": {
-        "osszes": 7679,
-        "fiscat": 7944,
-        "cash": 2135
-      }
-    },
-    {
-      "nev": "Erzsébet krt. 30.",
-      "leltar_pct": 99.6,
-      "osszes": -27698,
-      "gomboc": -23538,
-      "ital": -1650,
+      "leltar_pct": 100.4,
+      "osszes": 22064,
+      "gomboc": 9783,
+      "ital": 4850,
       "desseg": 0,
-      "doboz": -3700,
-      "snack": 1190,
-      "ajandek": 0,
-      "selejt_pct": 16.8,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 2
-          }
-        ]
-      },
-      "teruletvezeto": [
-        "Ullman Zsófia"
-      ],
-      "selejt_ft": 1644883,
-      "ptg": {
-        "osszes": 7660,
-        "fiscat": 0,
-        "cash": 0
-      }
-    },
-    {
-      "nev": "Fashion",
-      "leltar_pct": 99.57,
-      "osszes": -53102,
-      "gomboc": -32179,
-      "ital": 1110,
-      "desseg": 0,
-      "doboz": -6350,
-      "snack": -14693,
-      "ajandek": -990,
-      "selejt_pct": 12.3,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 3
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "snack": "17 db Lays"
-      },
-      "teruletvezeto": [
-        "Hegedűs Milán"
-      ],
-      "selejt_ft": 1804019,
-      "ptg": {
-        "osszes": 14165,
-        "fiscat": 18217,
-        "cash": 2424
-      }
-    },
-    {
-      "nev": "Bazilika",
-      "leltar_pct": 99.65,
-      "osszes": -51275,
-      "gomboc": -15135,
-      "ital": -16090,
-      "desseg": -1299,
-      "doboz": -16500,
-      "snack": -2251,
+      "doboz": -4800,
+      "snack": 12231,
       "ajandek": 0,
       "selejt_pct": 8.7,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 1.5
+            "mennyiseg": 1
           }
         ]
       },
       "megjegyzesek": {
-        "ital": "sok termék vegyesen",
-        "doboz": "100 doboz"
+        "snack": "3-3db Sperlari"
       },
       "teruletvezeto": [
-        "Racsmány Ignác"
+        "Bratkovics Ádám"
       ],
-      "selejt_ft": 1431306,
+      "selejt_ft": 578489,
       "ptg": {
-        "osszes": 3397,
-        "fiscat": 1349,
-        "cash": 2048
+        "osszes": -15200,
+        "fiscat": 14721,
+        "cash": -479
       }
     },
     {
-      "nev": "Széll Kálmán",
-      "leltar_pct": 99.61,
-      "osszes": -47493,
-      "gomboc": -32704,
-      "ital": -3850,
+      "nev": "Erzsébet krt. 30.",
+      "leltar_pct": 100.1,
+      "osszes": 1240,
+      "gomboc": -5130,
+      "ital": 310,
       "desseg": 0,
-      "doboz": -6250,
-      "snack": -1699,
-      "ajandek": -2990,
+      "doboz": -1100,
+      "snack": 7160,
+      "ajandek": 0,
+      "selejt_pct": 22.1,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 5
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "snack": "2db Sperlari, 1db Krumi"
+      },
+      "teruletvezeto": [
+        "Ullman Zsófia"
+      ],
+      "selejt_ft": 590851,
+      "ptg": {
+        "osszes": 2548,
+        "fiscat": 0,
+        "cash": 0
+      }
+    },
+    {
+      "nev": "Fashion",
+      "leltar_pct": 100.1,
+      "osszes": 2867,
+      "gomboc": 2007,
+      "ital": -590,
+      "desseg": 0,
+      "doboz": 1450,
+      "snack": 0,
+      "ajandek": 0,
       "selejt_pct": 11.1,
       "reszletek": {
         "gomboc": [
           {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 3
+            "termek": "Szelet",
+            "mennyiseg": 2
           }
         ]
       },
       "teruletvezeto": [
         "Hegedűs Milán"
       ],
-      "selejt_ft": 1570430,
+      "selejt_ft": 539403,
       "ptg": {
-        "osszes": 7727,
-        "fiscat": 2448,
-        "cash": 5279
+        "osszes": -8020,
+        "fiscat": 14485,
+        "cash": 5647
+      }
+    },
+    {
+      "nev": "Bazilika",
+      "leltar_pct": 99.71,
+      "osszes": -14679,
+      "gomboc": -4709,
+      "ital": -8380,
+      "desseg": 0,
+      "doboz": -400,
+      "snack": -1190,
+      "ajandek": 0,
+      "selejt_pct": 7.0,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 4
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "ital": "6db 0,5 Mentes víz"
+      },
+      "teruletvezeto": [
+        "Racsmány Ignác"
+      ],
+      "selejt_ft": 391315,
+      "ptg": {
+        "osszes": 2174,
+        "fiscat": 1249,
+        "cash": 3423
+      }
+    },
+    {
+      "nev": "Széll Kálmán",
+      "leltar_pct": 99.48,
+      "osszes": -18408,
+      "gomboc": -20468,
+      "ital": 2420,
+      "desseg": 0,
+      "doboz": -1550,
+      "snack": 1190,
+      "ajandek": 0,
+      "selejt_pct": 13.4,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 2
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Hegedűs Milán"
+      ],
+      "selejt_ft": 563253,
+      "ptg": {
+        "osszes": 1496,
+        "fiscat": 0,
+        "cash": 1496
       }
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 99.7,
-      "osszes": -32646,
-      "gomboc": -20227,
-      "ital": -2280,
+      "leltar_pct": 99.9,
+      "osszes": -4254,
+      "gomboc": 8005,
+      "ital": -9760,
       "desseg": 0,
-      "doboz": -6600,
+      "doboz": -1600,
       "snack": -899,
-      "ajandek": -2640,
-      "selejt_pct": 12.3,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "32-es gombóc",
-            "mennyiseg": 2
-          }
-        ]
-      },
-      "teruletvezeto": [
-        "Racsmány Ignác"
-      ],
-      "selejt_ft": 1601348,
-      "ptg": {
-        "osszes": -392,
-        "fiscat": 0,
-        "cash": -392
-      }
-    },
-    {
-      "nev": "Károly krt",
-      "leltar_pct": 99.89,
-      "osszes": -13838,
-      "gomboc": -6961,
-      "ital": -12630,
-      "desseg": 0,
-      "doboz": -7150,
-      "snack": 12903,
       "ajandek": 0,
-      "selejt_pct": 10.1,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 6
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "8db 0,5 Mentes víz és 2-3 termék vegyesen",
-        "snack": "17db Lays"
-      },
-      "teruletvezeto": [
-        "Racsmány Ignác"
-      ],
-      "selejt_ft": 1535189,
-      "ptg": {
-        "osszes": 935,
-        "fiscat": 0,
-        "cash": 2131
-      }
-    },
-    {
-      "nev": "Dob",
-      "leltar_pct": 99.5,
-      "osszes": -36466,
-      "gomboc": -6720,
-      "ital": -7090,
-      "desseg": -19485,
-      "doboz": -300,
-      "snack": -2871,
-      "ajandek": 0,
-      "selejt_pct": 14.6,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 6
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "desseg": "7db Tiramisu, 5db Csokis mousse, 4db profiterol"
-      },
-      "teruletvezeto": [
-        "Ullman Zsófia"
-      ],
-      "selejt_ft": 1388608,
-      "ptg": {
-        "osszes": 6541,
-        "fiscat": 4696,
-        "cash": -1218
-      }
-    },
-    {
-      "nev": "Blaha",
-      "leltar_pct": 99.74,
-      "osszes": -45333,
-      "gomboc": -20975,
-      "ital": -23810,
-      "desseg": -2598,
-      "doboz": -8700,
-      "snack": 10770,
-      "ajandek": -5990,
-      "selejt_pct": 3.9,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 2
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "sok termék vegyesen 12db cola 0,5, Zero 0,33",
-        "snack": "10db Lays"
-      },
-      "teruletvezeto": [
-        "Anda Patrícia"
-      ],
-      "selejt_ft": 742303,
-      "ptg": {
-        "osszes": 7336,
-        "fiscat": 9043,
-        "cash": 5487
-      }
-    },
-    {
-      "nev": "Oktogon",
-      "leltar_pct": 99.1,
-      "osszes": -146179,
-      "gomboc": -110104,
-      "ital": 940,
-      "desseg": -774,
-      "doboz": 12900,
-      "snack": -46351,
-      "ajandek": -2790,
-      "selejt_pct": 6.8,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 10
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "doboz": "100db doboz",
-        "snack": "sok termék , lopás"
-      },
-      "teruletvezeto": [
-        "Ullman Zsófia"
-      ],
-      "pasta": 9858,
-      "selejt_ft": 1919069,
-      "ptg": {
-        "osszes": 5505,
-        "fiscat": 3299,
-        "cash": 2206
-      }
-    },
-    {
-      "nev": "Wesselényi utca",
-      "leltar_pct": 100.08,
-      "osszes": 11446,
-      "gomboc": 8726,
-      "ital": 7170,
-      "desseg": 0,
-      "doboz": -4050,
-      "snack": -400,
-      "ajandek": 0,
-      "selejt_pct": 6.4,
+      "selejt_pct": 16.2,
       "reszletek": {
         "gomboc": [
           {
@@ -402,30 +181,58 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "12db 1,5l Naturaqua mentes"
+        "ital": "6db Sp narancs, 4db 0,33 Zero"
       },
       "teruletvezeto": [
-        "Hegedűs Milán"
+        "Racsmány Ignác"
       ],
-      "pasta": 0,
-      "selejt_ft": 1021059,
+      "selejt_ft": 559584,
       "ptg": {
-        "osszes": 9983,
-        "fiscat": 11731,
-        "cash": 1150
+        "osszes": 10647,
+        "fiscat": 0,
+        "cash": 10647
       }
     },
     {
-      "nev": "Astoria",
-      "leltar_pct": 100.2,
-      "osszes": 28038,
-      "gomboc": 17191,
-      "ital": 9600,
+      "nev": "Károly krt",
+      "leltar_pct": 100.1,
+      "osszes": 4796,
+      "gomboc": 8935,
+      "ital": -990,
+      "desseg": -1299,
+      "doboz": -1850,
+      "snack": 0,
+      "ajandek": 0,
+      "selejt_pct": 10.2,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 8
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Racsmány Ignác"
+      ],
+      "selejt_ft": 457276,
+      "ptg": {
+        "osszes": 935,
+        "fiscat": 0,
+        "cash": 126
+      }
+    },
+    {
+      "nev": "Dob",
+      "leltar_pct": 99.48,
+      "osszes": -10775,
+      "gomboc": 15286,
+      "ital": -24410,
       "desseg": 0,
-      "doboz": -4050,
-      "snack": 907,
-      "ajandek": 4390,
-      "selejt_pct": 11.4,
+      "doboz": -2550,
+      "snack": 899,
+      "ajandek": 0,
+      "selejt_pct": 15.5,
       "reszletek": {
         "gomboc": [
           {
@@ -435,153 +242,29 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "pár termék vegyesen"
-      },
-      "teruletvezeto": [
-        "Anda Patrícia"
-      ],
-      "selejt_ft": 1371527,
-      "ptg": {
-        "osszes": 1602,
-        "fiscat": 1249,
-        "cash": 353
-      }
-    },
-    {
-      "nev": "Gomba Móricz",
-      "leltar_pct": 99.93,
-      "osszes": -6935,
-      "gomboc": 6344,
-      "ital": -7220,
-      "desseg": 3289,
-      "doboz": -6650,
-      "snack": -2398,
-      "ajandek": -300,
-      "selejt_pct": 11.1,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 6
-          }
-        ]
+        "ital": "Rengeteg termék sok eltéréssel"
       },
       "teruletvezeto": [
         "Ullman Zsófia"
       ],
-      "pasta": 609,
-      "selejt_ft": 1929100,
+      "selejt_ft": 415054,
       "ptg": {
-        "osszes": 1087,
+        "osszes": 6541,
         "fiscat": 0,
-        "cash": 1087
+        "cash": 19105
       }
     },
     {
-      "nev": "Keleti",
-      "leltar_pct": 100.09,
-      "osszes": 5936,
-      "gomboc": -3944,
-      "ital": 15430,
-      "desseg": -3289,
-      "doboz": -4500,
-      "snack": 1089,
-      "ajandek": 1150,
-      "selejt_pct": 7.2,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 3
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "16db 1,5l Naturaqua mentes"
-      },
-      "teruletvezeto": [
-        "Hegedűs Milán"
-      ],
-      "pasta": -18370,
-      "selejt_ft": 1013785,
-      "ptg": {
-        "osszes": 3966,
-        "fiscat": 2498,
-        "cash": 1468
-      }
-    },
-    {
-      "nev": "Fővám tér",
-      "leltar_pct": 100.2,
-      "osszes": 21795,
-      "gomboc": 14695,
-      "ital": 7900,
-      "desseg": 0,
-      "doboz": -800,
-      "snack": 0,
+      "nev": "Blaha",
+      "leltar_pct": 99.39,
+      "osszes": -31642,
+      "gomboc": -10432,
+      "ital": -15560,
+      "desseg": -2598,
+      "doboz": -4850,
+      "snack": 1798,
       "ajandek": 0,
-      "selejt_pct": 9.4,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "32-es gombóc",
-            "mennyiseg": 1
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "10db 1,5l Naturaqua mentes"
-      },
-      "teruletvezeto": [
-        "Anda Patrícia"
-      ],
-      "selejt_ft": 1019823,
-      "ptg": {
-        "osszes": 4488,
-        "fiscat": 3597,
-        "cash": 891
-      }
-    },
-    {
-      "nev": "Ferenciek tere",
-      "leltar_pct": 99.93,
-      "osszes": -6951,
-      "gomboc": -7962,
-      "ital": 4160,
-      "desseg": 0,
-      "doboz": -2250,
-      "snack": -899,
-      "ajandek": 0,
-      "selejt_pct": 8.9,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 7
-          }
-        ]
-      },
-      "teruletvezeto": [
-        "Hegedűs Milán"
-      ],
-      "selejt_ft": 962469,
-      "ptg": {
-        "osszes": 2202,
-        "fiscat": 0,
-        "cash": 2202
-      }
-    },
-    {
-      "nev": "Jászai Mari tér",
-      "leltar_pct": 99.9,
-      "osszes": -6177,
-      "gomboc": -18869,
-      "ital": 28540,
-      "desseg": 1299,
-      "doboz": -4900,
-      "snack": -8257,
-      "ajandek": -3990,
-      "selejt_pct": 10.7,
+      "selejt_pct": 3.8,
       "reszletek": {
         "gomboc": [
           {
@@ -591,126 +274,28 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "24db 1,5l Naturaqua mentes"
+        "ital": "Rengeteg termék sok eltéréssel"
       },
       "teruletvezeto": [
-        "Racsmány Ignác"
+        "Anda Patrícia"
       ],
-      "selejt_ft": 1364677,
+      "selejt_ft": 216101,
       "ptg": {
-        "osszes": -4427,
+        "osszes": 8297,
         "fiscat": 0,
-        "cash": -4427
+        "cash": 8297
       }
     },
     {
-      "nev": "Etele",
-      "leltar_pct": 100.14,
-      "osszes": 11215,
-      "gomboc": 6143,
-      "ital": 10880,
-      "desseg": 0,
-      "doboz": -12600,
-      "snack": 6792,
-      "ajandek": 0,
-      "selejt_pct": 9.5,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 6
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "24db 1,5l Naturaqua mentes",
-        "snack": "8db Lays"
-      },
-      "teruletvezeto": [
-        "Bratkovics Ádám"
-      ],
-      "selejt_ft": 1334119,
-      "ptg": {
-        "osszes": -5715,
-        "fiscat": 0,
-        "cash": -5715
-      }
-    },
-    {
-      "nev": "Kispest",
-      "leltar_pct": 100.1,
-      "osszes": 2954,
-      "gomboc": 11484,
-      "ital": 3310,
-      "desseg": 0,
-      "doboz": 0,
-      "snack": -10740,
-      "ajandek": -1100,
-      "selejt_pct": 5.3,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "32-es gombóc",
-            "mennyiseg": 2
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "snack": "4db Krumi"
-      },
-      "teruletvezeto": [
-        "Ullman Zsófia"
-      ],
-      "pasta": -33891,
-      "selejt_ft": 372328,
-      "ptg": {
-        "osszes": -1,
-        "fiscat": 0,
-        "cash": -1
-      }
-    },
-    {
-      "nev": "Bosnyák tér",
-      "leltar_pct": 99.8,
-      "osszes": -18393,
-      "gomboc": 3317,
-      "ital": -19460,
-      "desseg": 0,
-      "doboz": -1700,
-      "snack": 0,
-      "ajandek": -550,
-      "selejt_pct": 6.5,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "Szelet",
-            "mennyiseg": 3
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "ital": "28 1,5l Naturaqua mentes"
-      },
-      "teruletvezeto": [
-        "Bratkovics Ádám"
-      ],
-      "selejt_ft": 723997,
-      "ptg": {
-        "osszes": 16345,
-        "fiscat": 0,
-        "cash": 16345
-      }
-    },
-    {
-      "nev": "Árkád",
-      "leltar_pct": 100.1,
-      "osszes": 5534,
-      "gomboc": 13373,
-      "ital": -840,
-      "desseg": 691,
-      "doboz": -4950,
-      "snack": -2790,
-      "ajandek": 50,
+      "nev": "Oktogon",
+      "leltar_pct": 99.3,
+      "osszes": -37138,
+      "gomboc": 9322,
+      "ital": 6920,
+      "desseg": 1299,
+      "doboz": -46850,
+      "snack": -15179,
+      "ajandek": 7350,
       "selejt_pct": 8.4,
       "reszletek": {
         "gomboc": [
@@ -720,85 +305,99 @@
           }
         ]
       },
+      "megjegyzesek": {
+        "doboz": "100db doboz, 100db Papírzacskó",
+        "ajandek": "4db Kockajáték figura",
+        "snack": "11db Tre Marie"
+      },
       "teruletvezeto": [
-        "Bratkovics Ádám"
+        "Ullman Zsófia"
       ],
-      "pasta": -37966,
-      "selejt_ft": 1239954,
+      "pasta": -11685,
+      "selejt_ft": 726063,
       "ptg": {
-        "osszes": 3442,
-        "fiscat": 790,
-        "cash": 2652
+        "osszes": 21976,
+        "fiscat": 17177,
+        "cash": 4799
       }
     },
     {
-      "nev": "Kazinczy",
-      "leltar_pct": 100.2,
-      "osszes": 40091,
-      "gomboc": 18631,
-      "ital": 10470,
+      "nev": "Wesselényi utca",
+      "leltar_pct": 99.77,
+      "osszes": -7549,
+      "gomboc": 5301,
+      "ital": -5050,
       "desseg": 0,
-      "doboz": 2600,
-      "snack": 8390,
+      "doboz": -7800,
+      "snack": 0,
       "ajandek": 0,
-      "selejt_pct": 5.6,
+      "selejt_pct": 12.2,
       "reszletek": {
         "gomboc": [
           {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 1.5
+            "termek": "Szelet",
+            "mennyiseg": 5
           }
         ]
       },
       "megjegyzesek": {
-        "ital": "11db 1,5l Naturaqua mentes"
+        "ital": "4db Fuzetea Citrom, 2db Peroni",
+        "doboz": "40db doboz"
+      },
+      "teruletvezeto": [
+        "Hegedűs Milán"
+      ],
+      "pasta": 0,
+      "selejt_ft": 464098,
+      "ptg": {
+        "osszes": -2273,
+        "fiscat": 2598,
+        "cash": 325
+      }
+    },
+    {
+      "nev": "Astoria",
+      "leltar_pct": 99.8,
+      "osszes": -6328,
+      "gomboc": -6748,
+      "ital": -9150,
+      "desseg": -1299,
+      "doboz": 11450,
+      "snack": -681,
+      "ajandek": 100,
+      "selejt_pct": 13.8,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 6
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "doboz": "50db 45cm doboz"
       },
       "teruletvezeto": [
         "Anda Patrícia"
       ],
-      "selejt_ft": 589141,
+      "selejt_ft": 514813,
       "ptg": {
-        "osszes": 0,
-        "fiscat": 3847,
-        "cash": 547
+        "osszes": 38,
+        "fiscat": 0,
+        "cash": 38
       }
     },
     {
-      "nev": "Törökvész",
+      "nev": "Gomba Móricz",
       "leltar_pct": 100.1,
-      "osszes": 13059,
-      "gomboc": -499,
-      "ital": 9240,
-      "desseg": 5279,
-      "doboz": -1600,
-      "snack": 689,
-      "ajandek": -50,
-      "selejt_pct": 10.3,
-      "megjegyzesek": {
-        "ital": "pár termék vegyesen"
-      },
-      "teruletvezeto": [
-        "Racsmány Ignác"
-      ],
-      "pasta": 2559,
-      "selejt_ft": 1740395,
-      "ptg": {
-        "osszes": 1401,
-        "fiscat": 1349,
-        "cash": 52
-      }
-    },
-    {
-      "nev": "GO Buda",
-      "leltar_pct": 99.9,
-      "osszes": -3467,
-      "gomboc": 16367,
-      "ital": -11750,
-      "desseg": 3897,
-      "doboz": -9400,
-      "snack": -2681,
-      "ajandek": 100,
-      "selejt_pct": 8.2,
+      "osszes": 10387,
+      "gomboc": 13109,
+      "ital": 1490,
+      "desseg": 1299,
+      "doboz": -8700,
+      "snack": 2889,
+      "ajandek": 300,
+      "selejt_pct": 14.5,
       "reszletek": {
         "gomboc": [
           {
@@ -808,154 +407,214 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "pár termék vegyesen"
+        "pasta": "10kg Pasta eltérés! 6kg Penne, 4kg Spagetti!"
       },
       "teruletvezeto": [
-        "Bratkovics Ádám"
+        "Ullman Zsófia"
       ],
-      "pasta": 6265,
-      "selejt_ft": 1043214,
+      "pasta": -181168,
+      "selejt_ft": 716283,
       "ptg": {
-        "osszes": 9069,
-        "fiscat": 3248,
-        "cash": 5821
+        "osszes": 141,
+        "fiscat": 0,
+        "cash": 141
       }
     },
     {
-      "nev": "D1 Buda",
-      "leltar_pct": 100.2,
-      "osszes": 24628,
-      "gomboc": 14031,
-      "ital": 7770,
-      "desseg": 5887,
-      "doboz": -3500,
+      "nev": "Keleti",
+      "leltar_pct": 99.8,
+      "osszes": -5625,
+      "gomboc": 4405,
+      "ital": -9980,
+      "desseg": 0,
+      "doboz": -450,
       "snack": 0,
-      "ajandek": 440,
-      "selejt_pct": 3.4,
+      "ajandek": 400,
+      "selejt_pct": 8.5,
       "reszletek": {
         "gomboc": [
           {
-            "termek": "32-es gombóc",
-            "mennyiseg": 2
+            "termek": "Szelet",
+            "mennyiseg": 4
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "ital": "1 karton Cappy Ice"
+      },
+      "teruletvezeto": [
+        "Hegedűs Milán"
+      ],
+      "pasta": 1863,
+      "selejt_ft": 364921,
+      "ptg": {
+        "osszes": -8840,
+        "fiscat": 0,
+        "cash": -8840
+      }
+    },
+    {
+      "nev": "Fővám tér",
+      "leltar_pct": 98.27,
+      "osszes": -46795,
+      "gomboc": -54893,
+      "ital": 3210,
+      "desseg": 0,
+      "doboz": -5900,
+      "snack": 10788,
+      "ajandek": 0,
+      "selejt_pct": 8.5,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 5
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "snack": "12db Lays"
+      },
+      "teruletvezeto": [
+        "Anda Patrícia"
+      ],
+      "selejt_ft": 260238,
+      "ptg": {
+        "osszes": -3526,
+        "fiscat": 0,
+        "cash": -3526
+      }
+    },
+    {
+      "nev": "Ferenciek tere",
+      "leltar_pct": 100.1,
+      "osszes": 7794,
+      "gomboc": 5394,
+      "ital": 4950,
+      "desseg": 0,
+      "doboz": -2550,
+      "snack": 0,
+      "ajandek": 0,
+      "selejt_pct": 7.7,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 5
           }
         ]
       },
       "teruletvezeto": [
         "Hegedűs Milán"
       ],
-      "pasta": -13720,
-      "selejt_ft": 502957,
+      "selejt_ft": 252804,
       "ptg": {
-        "osszes": 0,
+        "osszes": 329,
         "fiscat": 0,
-        "cash": null
+        "cash": 329
       }
     },
     {
-      "nev": "D2 Baross",
-      "leltar_pct": 100.0,
-      "osszes": 968,
-      "gomboc": -6233,
-      "ital": -390,
-      "desseg": 11691,
-      "doboz": -4200,
-      "snack": -800,
-      "ajandek": 900,
-      "selejt_pct": 3.0,
+      "nev": "Jászai Mari tér",
+      "leltar_pct": 99.9,
+      "osszes": -1895,
+      "gomboc": -9565,
+      "ital": 8420,
+      "desseg": 0,
+      "doboz": -750,
+      "snack": 0,
+      "ajandek": 0,
+      "selejt_pct": 17.5,
       "reszletek": {
         "gomboc": [
           {
-            "termek": "32-es gombóc",
+            "termek": "45-ös gombóc",
             "mennyiseg": 1
           }
         ]
       },
       "megjegyzesek": {
-        "desseg": "4-4 db tiramisu,profiterol"
+        "ital": "1 karton 1,5l Naturaqua mentes, 3db Moretti"
       },
       "teruletvezeto": [
         "Racsmány Ignác"
       ],
-      "pasta": 27620,
-      "selejt_ft": 414600,
+      "selejt_ft": 557662,
       "ptg": {
-        "osszes": 0,
+        "osszes": -436,
         "fiscat": 0,
-        "cash": null
+        "cash": -436
       }
     },
     {
-      "nev": "Újpest",
-      "leltar_pct": 99.4,
-      "osszes": -44655,
-      "gomboc": -34576,
-      "ital": -5730,
-      "desseg": -7269,
-      "doboz": -2000,
-      "snack": 4770,
-      "ajandek": 150,
-      "selejt_pct": 2.3,
+      "nev": "Etele",
+      "leltar_pct": 100.1,
+      "osszes": 11471,
+      "gomboc": 4231,
+      "ital": 4640,
+      "desseg": 0,
+      "doboz": 2750,
+      "snack": 0,
+      "ajandek": -150,
+      "selejt_pct": 11.9,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 4
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Bratkovics Ádám"
+      ],
+      "selejt_ft": 481364,
+      "ptg": {
+        "osszes": 295,
+        "fiscat": 0,
+        "cash": 295
+      }
+    },
+    {
+      "nev": "Kispest",
+      "leltar_pct": 99.8,
+      "osszes": -7493,
+      "gomboc": -8433,
+      "ital": 840,
+      "desseg": 0,
+      "doboz": 0,
+      "snack": 0,
+      "ajandek": 100,
+      "selejt_pct": 6.2,
       "reszletek": {
         "gomboc": [
           {
             "termek": "32-es gombóc",
-            "mennyiseg": 5
-          }
-        ]
-      },
-      "megjegyzesek": {
-        "desseg": "3db Gelato"
-      },
-      "teruletvezeto": [
-        "Anda Patrícia"
-      ],
-      "pasta": -6545,
-      "selejt_ft": 214124,
-      "ptg": {
-        "osszes": 574,
-        "fiscat": 0,
-        "cash": 574
-      }
-    },
-    {
-      "nev": "K1 Westend",
-      "leltar_pct": 99.63,
-      "osszes": -14481,
-      "gomboc": -20563,
-      "ital": 7190,
-      "desseg": -1299,
-      "doboz": -3900,
-      "snack": -899,
-      "ajandek": 4990,
-      "selejt_pct": 23.5,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
             "mennyiseg": 2
           }
         ]
       },
       "teruletvezeto": [
-        "Racsmány Ignác"
+        "Ullman Zsófia"
       ],
-      "selejt_ft": 1259133,
+      "pasta": -841,
+      "selejt_ft": 114779,
       "ptg": {
-        "osszes": 1046,
+        "osszes": -9,
         "fiscat": 0,
-        "cash": 0
+        "cash": -9
       }
     },
     {
-      "nev": "Szeged",
-      "leltar_pct": 99.91,
-      "osszes": -5955,
-      "gomboc": -1784,
-      "ital": 3920,
-      "desseg": 8568,
-      "doboz": -2700,
-      "snack": -6279,
-      "ajandek": -7680,
+      "nev": "Bosnyák tér",
+      "leltar_pct": 99.71,
+      "osszes": -16547,
+      "gomboc": -20417,
+      "ital": 1870,
+      "desseg": 0,
+      "doboz": 1650,
+      "snack": 0,
+      "ajandek": 350,
       "selejt_pct": 7.2,
       "reszletek": {
         "gomboc": [
@@ -965,82 +624,349 @@
           }
         ]
       },
-      "megjegyzesek": {
-        "desseg": "3db Gelato Nutella, 1 csokis mousse 1 profiterol"
+      "teruletvezeto": [
+        "Bratkovics Ádám"
+      ],
+      "selejt_ft": 221148,
+      "ptg": {
+        "osszes": 3356,
+        "fiscat": 7466,
+        "cash": -4110
+      }
+    },
+    {
+      "nev": "Árkád",
+      "leltar_pct": 100.2,
+      "osszes": 19314,
+      "gomboc": 25473,
+      "ital": -3020,
+      "desseg": 0,
+      "doboz": -1150,
+      "snack": -2089,
+      "ajandek": 100,
+      "selejt_pct": 11.1,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 2
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Bratkovics Ádám"
+      ],
+      "pasta": -9849,
+      "selejt_ft": 549123,
+      "ptg": {
+        "osszes": 4461,
+        "fiscat": 0,
+        "cash": 4461
+      }
+    },
+    {
+      "nev": "Kazinczy",
+      "leltar_pct": 100.2,
+      "osszes": 14653,
+      "gomboc": 12465,
+      "ital": 640,
+      "desseg": 0,
+      "doboz": -250,
+      "snack": 1798,
+      "ajandek": 0,
+      "selejt_pct": 7.8,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 1
+          }
+        ]
       },
       "teruletvezeto": [
         "Anda Patrícia"
       ],
-      "pasta": 6599,
-      "selejt_ft": 894081,
+      "selejt_ft": 212736,
       "ptg": {
-        "osszes": 25132,
-        "fiscat": 6780,
-        "cash": 18352
+        "osszes": 0,
+        "fiscat": 0,
+        "cash": -58
       }
     },
     {
-      "nev": "Pécs",
-      "leltar_pct": 99.6,
-      "osszes": -53796,
-      "gomboc": -50716,
-      "ital": -1410,
-      "desseg": 1299,
-      "doboz": -4850,
-      "snack": 1281,
-      "ajandek": 600,
-      "selejt_pct": 7.1,
+      "nev": "Törökvész",
+      "leltar_pct": 98.65,
+      "osszes": -55393,
+      "gomboc": -42504,
+      "ital": -11240,
+      "desseg": -1299,
+      "doboz": -1000,
+      "snack": 0,
+      "ajandek": 650,
+      "selejt_pct": 10.0,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 5
-          }
-        ]
-      },
-      "franchise": true,
-      "teruletvezeto": [
-        "Bratkovics Ádám"
-      ],
-      "pasta": -33572,
-      "selejt_ft": 1089514,
-      "ptg": {
-        "osszes": 8199,
-        "fiscat": 4946,
-        "cash": 3253
-      }
-    },
-    {
-      "nev": "Miskolc",
-      "leltar_pct": 98.5,
-      "osszes": -105379,
-      "gomboc": -74087,
-      "ital": -24840,
-      "desseg": 11318,
-      "doboz": -20850,
-      "snack": 2380,
-      "ajandek": 700,
-      "selejt_pct": 9.3,
-      "reszletek": {
-        "gomboc": [
-          {
-            "termek": "45-ös gombóc",
-            "mennyiseg": 7.5
+            "mennyiseg": 4
           }
         ]
       },
       "megjegyzesek": {
-        "ital": "sok termék vegyesen"
+        "ital": "14 db Jack plusz, -24 Peroni"
+      },
+      "teruletvezeto": [
+        "Racsmány Ignác"
+      ],
+      "pasta": 5590,
+      "selejt_ft": 595274,
+      "ptg": {
+        "osszes": 20775,
+        "fiscat": 20678,
+        "cash": 97
+      }
+    },
+    {
+      "nev": "GO Buda",
+      "leltar_pct": 100.0,
+      "osszes": 163,
+      "gomboc": -17408,
+      "ital": 24210,
+      "desseg": -1299,
+      "doboz": -3900,
+      "snack": -1190,
+      "ajandek": -250,
+      "selejt_pct": 5.9,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 2
+          }
+        ]
+      },
+      "megjegyzesek": {
+        "ital": "1 karton 0,5 Cola"
+      },
+      "teruletvezeto": [
+        "Bratkovics Ádám"
+      ],
+      "pasta": -4152,
+      "selejt_ft": 247508,
+      "ptg": {
+        "osszes": -1060,
+        "fiscat": 0,
+        "cash": -1060
+      }
+    },
+    {
+      "nev": "D1 Buda",
+      "leltar_pct": 99.8,
+      "osszes": -20409,
+      "gomboc": -21742,
+      "ital": 5280,
+      "desseg": -3897,
+      "doboz": 0,
+      "snack": 0,
+      "ajandek": -50,
+      "selejt_pct": 3.9,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "32-es gombóc",
+            "mennyiseg": 3
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Hegedűs Milán"
+      ],
+      "pasta": 6776,
+      "selejt_ft": 193320,
+      "ptg": {
+        "osszes": 0,
+        "fiscat": 0,
+        "cash": null
+      }
+    },
+    {
+      "nev": "D2 Baross",
+      "leltar_pct": 100.2,
+      "osszes": 17926,
+      "gomboc": 13848,
+      "ital": 1680,
+      "desseg": 2598,
+      "doboz": -400,
+      "snack": 0,
+      "ajandek": 200,
+      "selejt_pct": 1.9,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "32-es gombóc",
+            "mennyiseg": 2
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Racsmány Ignác"
+      ],
+      "pasta": 15822,
+      "selejt_ft": 80350,
+      "ptg": {
+        "osszes": 0,
+        "fiscat": 0,
+        "cash": null
+      }
+    },
+    {
+      "nev": "Újpest",
+      "leltar_pct": 99.99,
+      "osszes": -920,
+      "gomboc": -6029,
+      "ital": 3210,
+      "desseg": 1299,
+      "doboz": 0,
+      "snack": 0,
+      "ajandek": 600,
+      "selejt_pct": 3.3,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "32-es gombóc",
+            "mennyiseg": 1
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Anda Patrícia"
+      ],
+      "pasta": -14316,
+      "selejt_ft": 90030,
+      "ptg": {
+        "osszes": 818,
+        "fiscat": 0,
+        "cash": 818
+      }
+    },
+    {
+      "nev": "K1 Westend",
+      "leltar_pct": 100.1,
+      "osszes": 978,
+      "gomboc": 3158,
+      "ital": -1630,
+      "desseg": 0,
+      "doboz": -550,
+      "snack": 0,
+      "ajandek": 0,
+      "selejt_pct": 24.9,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 3
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Racsmány Ignác"
+      ],
+      "selejt_ft": 333187,
+      "ptg": {
+        "osszes": 1616,
+        "fiscat": 0,
+        "cash": 0
+      }
+    },
+    {
+      "nev": "Szeged",
+      "leltar_pct": 100.5,
+      "osszes": 41324,
+      "gomboc": 37735,
+      "ital": -100,
+      "desseg": 0,
+      "doboz": -1150,
+      "snack": 2089,
+      "ajandek": 2750,
+      "selejt_pct": 12.7,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 3
+          }
+        ]
+      },
+      "teruletvezeto": [
+        "Anda Patrícia"
+      ],
+      "pasta": 5951,
+      "selejt_ft": 418240,
+      "ptg": {
+        "osszes": 2084,
+        "fiscat": 0,
+        "cash": 2084
+      }
+    },
+    {
+      "nev": "Pécs",
+      "leltar_pct": 98.08,
+      "osszes": -104933,
+      "gomboc": -107823,
+      "ital": 250,
+      "desseg": 1990,
+      "doboz": -900,
+      "snack": 800,
+      "ajandek": 750,
+      "selejt_pct": 10.1,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "45-ös gombóc",
+            "mennyiseg": 10
+          }
+        ]
       },
       "franchise": true,
       "teruletvezeto": [
         "Bratkovics Ádám"
       ],
-      "selejt_ft": 936272,
+      "pasta": 24568,
+      "selejt_ft": 393741,
       "ptg": {
-        "osszes": 55961,
-        "fiscat": 55383,
-        "cash": 578
+        "osszes": 1409,
+        "fiscat": 0,
+        "cash": 1409
+      }
+    },
+    {
+      "nev": "Miskolc",
+      "leltar_pct": 100.0,
+      "osszes": 711,
+      "gomboc": -2382,
+      "ital": 0,
+      "desseg": 1853,
+      "doboz": -550,
+      "snack": 2790,
+      "ajandek": -1000,
+      "selejt_pct": 8.5,
+      "reszletek": {
+        "gomboc": [
+          {
+            "termek": "Szelet",
+            "mennyiseg": 2
+          }
+        ]
+      },
+      "franchise": true,
+      "teruletvezeto": [
+        "Bratkovics Ádám"
+      ],
+      "selejt_ft": 216577,
+      "ptg": {
+        "osszes": 202,
+        "fiscat": 0,
+        "cash": 202
       }
     }
   ],
@@ -6887,6 +6813,1053 @@
           }
         }
       ]
+    },
+    {
+      "meta": {
+        "honap": "2026. november",
+        "frissitve": "2026. november teljes hónap"
+      },
+      "levonasok": [
+        {
+          "nev": "Erzsébet krt. 30.",
+          "levon": 20000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Fashion",
+          "levon": 50000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Bazilika",
+          "levon": 50000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Széll Kálmán",
+          "levon": 45000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Corvin",
+          "levon": 30000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Károly krt",
+          "levon": 10000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Dob",
+          "levon": 30000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Blaha",
+          "levon": 45000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Oktogon",
+          "levon": 100000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Bosnyák tér",
+          "levon": 15000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "Újpest",
+          "levon": 30000,
+          "megjegyzes": ""
+        },
+        {
+          "nev": "K1 Westend",
+          "levon": 15000,
+          "megjegyzes": ""
+        }
+      ],
+      "uzletek": [
+        {
+          "nev": "Király utca",
+          "leltar_pct": 100.3,
+          "osszes": 63325,
+          "gomboc": 51777,
+          "ital": 24070,
+          "desseg": -1299,
+          "doboz": -7150,
+          "snack": -4073,
+          "ajandek": 0,
+          "selejt_pct": 8.6,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "30db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "selejt_ft": 2084510,
+          "ptg": {
+            "osszes": 7679,
+            "fiscat": 7944,
+            "cash": 2135
+          }
+        },
+        {
+          "nev": "Erzsébet krt. 30.",
+          "leltar_pct": 99.6,
+          "osszes": -27698,
+          "gomboc": -23538,
+          "ital": -1650,
+          "desseg": 0,
+          "doboz": -3700,
+          "snack": 1190,
+          "ajandek": 0,
+          "selejt_pct": 16.8,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Ullman Zsófia"
+          ],
+          "selejt_ft": 1644883,
+          "ptg": {
+            "osszes": 7660,
+            "fiscat": 0,
+            "cash": 0
+          }
+        },
+        {
+          "nev": "Fashion",
+          "leltar_pct": 99.57,
+          "osszes": -53102,
+          "gomboc": -32179,
+          "ital": 1110,
+          "desseg": 0,
+          "doboz": -6350,
+          "snack": -14693,
+          "ajandek": -990,
+          "selejt_pct": 12.3,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 3
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "snack": "17 db Lays"
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "selejt_ft": 1804019,
+          "ptg": {
+            "osszes": 14165,
+            "fiscat": 18217,
+            "cash": 2424
+          }
+        },
+        {
+          "nev": "Bazilika",
+          "leltar_pct": 99.65,
+          "osszes": -51275,
+          "gomboc": -15135,
+          "ital": -16090,
+          "desseg": -1299,
+          "doboz": -16500,
+          "snack": -2251,
+          "ajandek": 0,
+          "selejt_pct": 8.7,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1.5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "sok termék vegyesen",
+            "doboz": "100 doboz"
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "selejt_ft": 1431306,
+          "ptg": {
+            "osszes": 3397,
+            "fiscat": 1349,
+            "cash": 2048
+          }
+        },
+        {
+          "nev": "Széll Kálmán",
+          "leltar_pct": 99.61,
+          "osszes": -47493,
+          "gomboc": -32704,
+          "ital": -3850,
+          "desseg": 0,
+          "doboz": -6250,
+          "snack": -1699,
+          "ajandek": -2990,
+          "selejt_pct": 11.1,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 3
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "selejt_ft": 1570430,
+          "ptg": {
+            "osszes": 7727,
+            "fiscat": 2448,
+            "cash": 5279
+          }
+        },
+        {
+          "nev": "Corvin",
+          "leltar_pct": 99.7,
+          "osszes": -32646,
+          "gomboc": -20227,
+          "ital": -2280,
+          "desseg": 0,
+          "doboz": -6600,
+          "snack": -899,
+          "ajandek": -2640,
+          "selejt_pct": 12.3,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "selejt_ft": 1601348,
+          "ptg": {
+            "osszes": -392,
+            "fiscat": 0,
+            "cash": -392
+          }
+        },
+        {
+          "nev": "Károly krt",
+          "leltar_pct": 99.89,
+          "osszes": -13838,
+          "gomboc": -6961,
+          "ital": -12630,
+          "desseg": 0,
+          "doboz": -7150,
+          "snack": 12903,
+          "ajandek": 0,
+          "selejt_pct": 10.1,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 6
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "8db 0,5 Mentes víz és 2-3 termék vegyesen",
+            "snack": "17db Lays"
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "selejt_ft": 1535189,
+          "ptg": {
+            "osszes": 935,
+            "fiscat": 0,
+            "cash": 2131
+          }
+        },
+        {
+          "nev": "Dob",
+          "leltar_pct": 99.5,
+          "osszes": -36466,
+          "gomboc": -6720,
+          "ital": -7090,
+          "desseg": -19485,
+          "doboz": -300,
+          "snack": -2871,
+          "ajandek": 0,
+          "selejt_pct": 14.6,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 6
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "desseg": "7db Tiramisu, 5db Csokis mousse, 4db profiterol"
+          },
+          "teruletvezeto": [
+            "Ullman Zsófia"
+          ],
+          "selejt_ft": 1388608,
+          "ptg": {
+            "osszes": 6541,
+            "fiscat": 4696,
+            "cash": -1218
+          }
+        },
+        {
+          "nev": "Blaha",
+          "leltar_pct": 99.74,
+          "osszes": -45333,
+          "gomboc": -20975,
+          "ital": -23810,
+          "desseg": -2598,
+          "doboz": -8700,
+          "snack": 10770,
+          "ajandek": -5990,
+          "selejt_pct": 3.9,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "sok termék vegyesen 12db cola 0,5, Zero 0,33",
+            "snack": "10db Lays"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "selejt_ft": 742303,
+          "ptg": {
+            "osszes": 7336,
+            "fiscat": 9043,
+            "cash": 5487
+          }
+        },
+        {
+          "nev": "Oktogon",
+          "leltar_pct": 99.1,
+          "osszes": -146179,
+          "gomboc": -110104,
+          "ital": 940,
+          "desseg": -774,
+          "doboz": 12900,
+          "snack": -46351,
+          "ajandek": -2790,
+          "selejt_pct": 6.8,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 10
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "doboz": "100db doboz",
+            "snack": "sok termék , lopás"
+          },
+          "teruletvezeto": [
+            "Ullman Zsófia"
+          ],
+          "pasta": 9858,
+          "selejt_ft": 1919069,
+          "ptg": {
+            "osszes": 5505,
+            "fiscat": 3299,
+            "cash": 2206
+          }
+        },
+        {
+          "nev": "Wesselényi utca",
+          "leltar_pct": 100.08,
+          "osszes": 11446,
+          "gomboc": 8726,
+          "ital": 7170,
+          "desseg": 0,
+          "doboz": -4050,
+          "snack": -400,
+          "ajandek": 0,
+          "selejt_pct": 6.4,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 8
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "12db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "pasta": 0,
+          "selejt_ft": 1021059,
+          "ptg": {
+            "osszes": 9983,
+            "fiscat": 11731,
+            "cash": 1150
+          }
+        },
+        {
+          "nev": "Astoria",
+          "leltar_pct": 100.2,
+          "osszes": 28038,
+          "gomboc": 17191,
+          "ital": 9600,
+          "desseg": 0,
+          "doboz": -4050,
+          "snack": 907,
+          "ajandek": 4390,
+          "selejt_pct": 11.4,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1.5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "pár termék vegyesen"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "selejt_ft": 1371527,
+          "ptg": {
+            "osszes": 1602,
+            "fiscat": 1249,
+            "cash": 353
+          }
+        },
+        {
+          "nev": "Gomba Móricz",
+          "leltar_pct": 99.93,
+          "osszes": -6935,
+          "gomboc": 6344,
+          "ital": -7220,
+          "desseg": 3289,
+          "doboz": -6650,
+          "snack": -2398,
+          "ajandek": -300,
+          "selejt_pct": 11.1,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 6
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Ullman Zsófia"
+          ],
+          "pasta": 609,
+          "selejt_ft": 1929100,
+          "ptg": {
+            "osszes": 1087,
+            "fiscat": 0,
+            "cash": 1087
+          }
+        },
+        {
+          "nev": "Keleti",
+          "leltar_pct": 100.09,
+          "osszes": 5936,
+          "gomboc": -3944,
+          "ital": 15430,
+          "desseg": -3289,
+          "doboz": -4500,
+          "snack": 1089,
+          "ajandek": 1150,
+          "selejt_pct": 7.2,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 3
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "16db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "pasta": -18370,
+          "selejt_ft": 1013785,
+          "ptg": {
+            "osszes": 3966,
+            "fiscat": 2498,
+            "cash": 1468
+          }
+        },
+        {
+          "nev": "Fővám tér",
+          "leltar_pct": 100.2,
+          "osszes": 21795,
+          "gomboc": 14695,
+          "ital": 7900,
+          "desseg": 0,
+          "doboz": -800,
+          "snack": 0,
+          "ajandek": 0,
+          "selejt_pct": 9.4,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 1
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "10db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "selejt_ft": 1019823,
+          "ptg": {
+            "osszes": 4488,
+            "fiscat": 3597,
+            "cash": 891
+          }
+        },
+        {
+          "nev": "Ferenciek tere",
+          "leltar_pct": 99.93,
+          "osszes": -6951,
+          "gomboc": -7962,
+          "ital": 4160,
+          "desseg": 0,
+          "doboz": -2250,
+          "snack": -899,
+          "ajandek": 0,
+          "selejt_pct": 8.9,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 7
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "selejt_ft": 962469,
+          "ptg": {
+            "osszes": 2202,
+            "fiscat": 0,
+            "cash": 2202
+          }
+        },
+        {
+          "nev": "Jászai Mari tér",
+          "leltar_pct": 99.9,
+          "osszes": -6177,
+          "gomboc": -18869,
+          "ital": 28540,
+          "desseg": 1299,
+          "doboz": -4900,
+          "snack": -8257,
+          "ajandek": -3990,
+          "selejt_pct": 10.7,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "24db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "selejt_ft": 1364677,
+          "ptg": {
+            "osszes": -4427,
+            "fiscat": 0,
+            "cash": -4427
+          }
+        },
+        {
+          "nev": "Etele",
+          "leltar_pct": 100.14,
+          "osszes": 11215,
+          "gomboc": 6143,
+          "ital": 10880,
+          "desseg": 0,
+          "doboz": -12600,
+          "snack": 6792,
+          "ajandek": 0,
+          "selejt_pct": 9.5,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 6
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "24db 1,5l Naturaqua mentes",
+            "snack": "8db Lays"
+          },
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "selejt_ft": 1334119,
+          "ptg": {
+            "osszes": -5715,
+            "fiscat": 0,
+            "cash": -5715
+          }
+        },
+        {
+          "nev": "Kispest",
+          "leltar_pct": 100.1,
+          "osszes": 2954,
+          "gomboc": 11484,
+          "ital": 3310,
+          "desseg": 0,
+          "doboz": 0,
+          "snack": -10740,
+          "ajandek": -1100,
+          "selejt_pct": 5.3,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "snack": "4db Krumi"
+          },
+          "teruletvezeto": [
+            "Ullman Zsófia"
+          ],
+          "pasta": -33891,
+          "selejt_ft": 372328,
+          "ptg": {
+            "osszes": -1,
+            "fiscat": 0,
+            "cash": -1
+          }
+        },
+        {
+          "nev": "Bosnyák tér",
+          "leltar_pct": 99.8,
+          "osszes": -18393,
+          "gomboc": 3317,
+          "ital": -19460,
+          "desseg": 0,
+          "doboz": -1700,
+          "snack": 0,
+          "ajandek": -550,
+          "selejt_pct": 6.5,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "Szelet",
+                "mennyiseg": 3
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "28 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "selejt_ft": 723997,
+          "ptg": {
+            "osszes": 16345,
+            "fiscat": 0,
+            "cash": 16345
+          }
+        },
+        {
+          "nev": "Árkád",
+          "leltar_pct": 100.1,
+          "osszes": 5534,
+          "gomboc": 13373,
+          "ital": -840,
+          "desseg": 691,
+          "doboz": -4950,
+          "snack": -2790,
+          "ajandek": 50,
+          "selejt_pct": 8.4,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "pasta": -37966,
+          "selejt_ft": 1239954,
+          "ptg": {
+            "osszes": 3442,
+            "fiscat": 790,
+            "cash": 2652
+          }
+        },
+        {
+          "nev": "Kazinczy",
+          "leltar_pct": 100.2,
+          "osszes": 40091,
+          "gomboc": 18631,
+          "ital": 10470,
+          "desseg": 0,
+          "doboz": 2600,
+          "snack": 8390,
+          "ajandek": 0,
+          "selejt_pct": 5.6,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1.5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "11db 1,5l Naturaqua mentes"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "selejt_ft": 589141,
+          "ptg": {
+            "osszes": 0,
+            "fiscat": 3847,
+            "cash": 547
+          }
+        },
+        {
+          "nev": "Törökvész",
+          "leltar_pct": 100.1,
+          "osszes": 13059,
+          "gomboc": -499,
+          "ital": 9240,
+          "desseg": 5279,
+          "doboz": -1600,
+          "snack": 689,
+          "ajandek": -50,
+          "selejt_pct": 10.3,
+          "megjegyzesek": {
+            "ital": "pár termék vegyesen"
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "pasta": 2559,
+          "selejt_ft": 1740395,
+          "ptg": {
+            "osszes": 1401,
+            "fiscat": 1349,
+            "cash": 52
+          }
+        },
+        {
+          "nev": "GO Buda",
+          "leltar_pct": 99.9,
+          "osszes": -3467,
+          "gomboc": 16367,
+          "ital": -11750,
+          "desseg": 3897,
+          "doboz": -9400,
+          "snack": -2681,
+          "ajandek": 100,
+          "selejt_pct": 8.2,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 1
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "pár termék vegyesen"
+          },
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "pasta": 6265,
+          "selejt_ft": 1043214,
+          "ptg": {
+            "osszes": 9069,
+            "fiscat": 3248,
+            "cash": 5821
+          }
+        },
+        {
+          "nev": "D1 Buda",
+          "leltar_pct": 100.2,
+          "osszes": 24628,
+          "gomboc": 14031,
+          "ital": 7770,
+          "desseg": 5887,
+          "doboz": -3500,
+          "snack": 0,
+          "ajandek": 440,
+          "selejt_pct": 3.4,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Hegedűs Milán"
+          ],
+          "pasta": -13720,
+          "selejt_ft": 502957,
+          "ptg": {
+            "osszes": 0,
+            "fiscat": 0,
+            "cash": null
+          }
+        },
+        {
+          "nev": "D2 Baross",
+          "leltar_pct": 100.0,
+          "osszes": 968,
+          "gomboc": -6233,
+          "ital": -390,
+          "desseg": 11691,
+          "doboz": -4200,
+          "snack": -800,
+          "ajandek": 900,
+          "selejt_pct": 3.0,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 1
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "desseg": "4-4 db tiramisu,profiterol"
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "pasta": 27620,
+          "selejt_ft": 414600,
+          "ptg": {
+            "osszes": 0,
+            "fiscat": 0,
+            "cash": null
+          }
+        },
+        {
+          "nev": "Újpest",
+          "leltar_pct": 99.4,
+          "osszes": -44655,
+          "gomboc": -34576,
+          "ital": -5730,
+          "desseg": -7269,
+          "doboz": -2000,
+          "snack": 4770,
+          "ajandek": 150,
+          "selejt_pct": 2.3,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "32-es gombóc",
+                "mennyiseg": 5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "desseg": "3db Gelato"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "pasta": -6545,
+          "selejt_ft": 214124,
+          "ptg": {
+            "osszes": 574,
+            "fiscat": 0,
+            "cash": 574
+          }
+        },
+        {
+          "nev": "K1 Westend",
+          "leltar_pct": 99.63,
+          "osszes": -14481,
+          "gomboc": -20563,
+          "ital": 7190,
+          "desseg": -1299,
+          "doboz": -3900,
+          "snack": -899,
+          "ajandek": 4990,
+          "selejt_pct": 23.5,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "teruletvezeto": [
+            "Racsmány Ignác"
+          ],
+          "selejt_ft": 1259133,
+          "ptg": {
+            "osszes": 1046,
+            "fiscat": 0,
+            "cash": 0
+          }
+        },
+        {
+          "nev": "Szeged",
+          "leltar_pct": 99.91,
+          "osszes": -5955,
+          "gomboc": -1784,
+          "ital": 3920,
+          "desseg": 8568,
+          "doboz": -2700,
+          "snack": -6279,
+          "ajandek": -7680,
+          "selejt_pct": 7.2,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 2
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "desseg": "3db Gelato Nutella, 1 csokis mousse 1 profiterol"
+          },
+          "teruletvezeto": [
+            "Anda Patrícia"
+          ],
+          "pasta": 6599,
+          "selejt_ft": 894081,
+          "ptg": {
+            "osszes": 25132,
+            "fiscat": 6780,
+            "cash": 18352
+          }
+        },
+        {
+          "nev": "Pécs",
+          "leltar_pct": 99.6,
+          "osszes": -53796,
+          "gomboc": -50716,
+          "ital": -1410,
+          "desseg": 1299,
+          "doboz": -4850,
+          "snack": 1281,
+          "ajandek": 600,
+          "selejt_pct": 7.1,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 5
+              }
+            ]
+          },
+          "franchise": true,
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "pasta": -33572,
+          "selejt_ft": 1089514,
+          "ptg": {
+            "osszes": 8199,
+            "fiscat": 4946,
+            "cash": 3253
+          }
+        },
+        {
+          "nev": "Miskolc",
+          "leltar_pct": 98.5,
+          "osszes": -105379,
+          "gomboc": -74087,
+          "ital": -24840,
+          "desseg": 11318,
+          "doboz": -20850,
+          "snack": 2380,
+          "ajandek": 700,
+          "selejt_pct": 9.3,
+          "reszletek": {
+            "gomboc": [
+              {
+                "termek": "45-ös gombóc",
+                "mennyiseg": 7.5
+              }
+            ]
+          },
+          "megjegyzesek": {
+            "ital": "sok termék vegyesen"
+          },
+          "franchise": true,
+          "teruletvezeto": [
+            "Bratkovics Ádám"
+          ],
+          "selejt_ft": 936272,
+          "ptg": {
+            "osszes": 55961,
+            "fiscat": 55383,
+            "cash": 578
+          }
+        }
+      ]
     }
   ],
   "sk": {
@@ -7243,6 +8216,38 @@
                 {
                   "item": "45cm Bochnik",
                   "qty": 16
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "key": "2026-12",
+        "label": "December 2026",
+        "stores": [
+          {
+            "name": "Kolarska",
+            "inventory_pct": 99.2,
+            "total": -34,
+            "dough": -11,
+            "drinks": -2,
+            "dessert": -13,
+            "boxes": -1,
+            "merchandise": 0,
+            "snack": -8,
+            "pasta": -11,
+            "scrap": 1661,
+            "scrap_pct": 21.7,
+            "cash_register": {
+              "total": 3,
+              "upos": 0
+            },
+            "details": {
+              "dough": [
+                {
+                  "item": "Szelet",
+                  "qty": 2
                 }
               ]
             }
