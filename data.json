@@ -163,10 +163,10 @@
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 99.93,
-      "osszes": -6352,
+      "leltar_pct": 99.99,
+      "osszes": -3392,
       "gomboc": 10697,
-      "ital": -13450,
+      "ital": -10490,
       "desseg": 0,
       "doboz": -2700,
       "snack": -899,
@@ -181,7 +181,7 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "4db Heineken, 4db 0,33 Zero, 4db 1,5l Naturaqua mentes"
+        "ital": "4db Heineken, 4db 1,5l Naturaqua mentes"
       },
       "teruletvezeto": [
         "Racsmány Ignác"
@@ -256,10 +256,10 @@
     },
     {
       "nev": "Blaha",
-      "leltar_pct": 99.85,
-      "osszes": -14956,
+      "leltar_pct": 99.7,
+      "osszes": -29036,
       "gomboc": -20516,
-      "ital": 11530,
+      "ital": -2550,
       "desseg": -1299,
       "doboz": -6000,
       "snack": -4661,
@@ -274,7 +274,6 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "21db 0,5 Savas",
         "snack": "3db Grissini rozmaring"
       },
       "teruletvezeto": [
@@ -289,9 +288,9 @@
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 99.7,
-      "osszes": -19136,
-      "gomboc": -53,
+      "leltar_pct": 98.1,
+      "osszes": -10240,
+      "gomboc": 8843,
       "ital": 450,
       "desseg": 5196,
       "doboz": -13350,
@@ -309,13 +308,13 @@
       "megjegyzesek": {
         "doboz": "75db doboz",
         "ajandek": "4db kockajáték figura",
-        "pasta": "500g Fusili, 500g penne",
+        "pasta": "500g Fusili",
         "snack": "8db Tre Marie Sztracsatella 7db Tre Marie mogyorós,"
       },
       "teruletvezeto": [
         "Ullman Zsófia"
       ],
-      "pasta": -23000,
+      "pasta": -14104,
       "selejt_ft": 1067028,
       "ptg": {
         "osszes": 38205,
@@ -411,7 +410,7 @@
       "teruletvezeto": [
         "Ullman Zsófia"
       ],
-      "pasta": -184107,
+      "pasta": -3557,
       "selejt_ft": 1229536,
       "ptg": {
         "osszes": 29370,
@@ -694,14 +693,14 @@
     {
       "nev": "Törökvész",
       "leltar_pct": 99.0,
-      "osszes": -62296,
+      "osszes": -56416,
       "gomboc": -41429,
-      "ital": -13930,
+      "ital": -8050,
       "desseg": 83,
       "doboz": -4200,
       "snack": -3570,
       "ajandek": 750,
-      "selejt_pct": 9.8,
+      "selejt_pct": 9.9,
       "reszletek": {
         "gomboc": [
           {
@@ -711,7 +710,7 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "6db 1,5l Naturaqua mentes, 3db 0,33 Zero",
+        "ital": "több termék 1-1db",
         "pasta": "3000g Fusili"
       },
       "teruletvezeto": [
