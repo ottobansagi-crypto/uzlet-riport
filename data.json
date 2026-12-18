@@ -288,7 +288,7 @@
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 98.1,
+      "leltar_pct": 99.9,
       "osszes": -10240,
       "gomboc": 8843,
       "ital": 450,
@@ -404,8 +404,7 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "12db Cappy alma",
-        "pasta": "10kg Pasta"
+        "ital": "12db Cappy alma"
       },
       "teruletvezeto": [
         "Ullman Zsófia"
