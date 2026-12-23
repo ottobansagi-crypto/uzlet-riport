@@ -105,7 +105,7 @@
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 99.98,
+      "leltar_pct": 99.66,
       "osszes": -3832,
       "gomboc": 10697,
       "ital": -10930,
@@ -124,9 +124,9 @@
     },
     {
       "nev": "Károly krt",
-      "leltar_pct": 100.26,
-      "osszes": 19257,
-      "gomboc": 12387,
+      "leltar_pct": 100.27,
+      "osszes": 19812,
+      "gomboc": 12942,
       "ital": 11810,
       "desseg": -1299,
       "doboz": -550,
@@ -136,9 +136,9 @@
       "selejt_ft": 777045,
       "selejt_pct": 9.1,
       "ptg": {
-        "osszes": 7361,
+        "osszes": 7916,
         "fiscat": 1349,
-        "cash": 6012
+        "cash": 6567
       },
       "megjegyzesek": {
         "gomboc": "PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-08, #16757056, 118 104 Ft"
@@ -165,9 +165,9 @@
     },
     {
       "nev": "Blaha",
-      "leltar_pct": 99.8,
-      "osszes": -19964,
-      "gomboc": -25524,
+      "leltar_pct": 99.79,
+      "osszes": -20464,
+      "gomboc": -26024,
       "ital": 11530,
       "desseg": -1299,
       "doboz": -6000,
@@ -177,16 +177,16 @@
       "selejt_ft": 352825,
       "selejt_pct": 3.4,
       "ptg": {
-        "osszes": 10693,
+        "osszes": 10193,
         "fiscat": 0,
-        "cash": 9293
+        "cash": 8793
       }
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 96.09,
-      "osszes": -6987,
-      "gomboc": 25036,
+      "leltar_pct": 96.27,
+      "osszes": 6403,
+      "gomboc": 38426,
       "ital": 450,
       "desseg": 5196,
       "doboz": -13350,
@@ -196,9 +196,9 @@
       "selejt_ft": 1067028,
       "selejt_pct": 6.7,
       "ptg": {
-        "osszes": 38205,
-        "fiscat": 31717,
-        "cash": 6488
+        "osszes": 51595,
+        "fiscat": 38412,
+        "cash": 13183
       }
     },
     {
@@ -222,7 +222,7 @@
     },
     {
       "nev": "Astoria",
-      "leltar_pct": 98.15,
+      "leltar_pct": 97.6,
       "osszes": -40116,
       "gomboc": -31737,
       "ital": -3600,
@@ -241,9 +241,9 @@
     },
     {
       "nev": "Gomba Móricz",
-      "leltar_pct": 98.84,
-      "osszes": 3194,
-      "gomboc": 17636,
+      "leltar_pct": 98.62,
+      "osszes": 3284,
+      "gomboc": 17726,
       "ital": -10420,
       "desseg": 3289,
       "doboz": -10200,
@@ -253,14 +253,14 @@
       "selejt_ft": 1229536,
       "selejt_pct": 13.4,
       "ptg": {
-        "osszes": 29370,
+        "osszes": 29460,
         "fiscat": 28128,
-        "cash": 1242
+        "cash": 1332
       }
     },
     {
       "nev": "Keleti",
-      "leltar_pct": 98.28,
+      "leltar_pct": 98.46,
       "osszes": 8075,
       "gomboc": 16526,
       "ital": -8600,
@@ -298,9 +298,9 @@
     },
     {
       "nev": "Ferenciek tere",
-      "leltar_pct": 100.35,
-      "osszes": 19593,
-      "gomboc": 15202,
+      "leltar_pct": 100.36,
+      "osszes": 20093,
+      "gomboc": 15702,
       "ital": 10040,
       "desseg": 0,
       "doboz": -4750,
@@ -310,14 +310,14 @@
       "selejt_ft": 471223,
       "selejt_pct": 7.5,
       "ptg": {
-        "osszes": 1419,
+        "osszes": 1919,
         "fiscat": 3401,
-        "cash": -1982
+        "cash": -1482
       }
     },
     {
       "nev": "Jászai Mari tér",
-      "leltar_pct": 97.9,
+      "leltar_pct": 97.94,
       "osszes": -35230,
       "gomboc": -35450,
       "ital": 4070,
@@ -336,7 +336,7 @@
     },
     {
       "nev": "Etele",
-      "leltar_pct": 99.89,
+      "leltar_pct": 99.8,
       "osszes": 7645,
       "gomboc": 6875,
       "ital": 3160,
@@ -355,7 +355,7 @@
     },
     {
       "nev": "Kispest",
-      "leltar_pct": 98.63,
+      "leltar_pct": 98.5,
       "osszes": 509,
       "gomboc": -1790,
       "ital": 100,
@@ -374,7 +374,7 @@
     },
     {
       "nev": "Bosnyák tér",
-      "leltar_pct": 98.3,
+      "leltar_pct": 97.25,
       "osszes": 8349,
       "gomboc": 19286,
       "ital": -10820,
@@ -393,9 +393,9 @@
     },
     {
       "nev": "Árkád",
-      "leltar_pct": 98.91,
-      "osszes": -7894,
-      "gomboc": 406,
+      "leltar_pct": 98.88,
+      "osszes": -5894,
+      "gomboc": 2406,
       "ital": -3510,
       "desseg": 1299,
       "doboz": -4000,
@@ -405,9 +405,9 @@
       "selejt_ft": 888669,
       "selejt_pct": 9.8,
       "ptg": {
-        "osszes": 438,
+        "osszes": 2438,
         "fiscat": 0,
-        "cash": 438
+        "cash": 2438
       }
     },
     {
@@ -431,7 +431,7 @@
     },
     {
       "nev": "Törökvész",
-      "leltar_pct": 97.98,
+      "leltar_pct": 97.82,
       "osszes": -64545,
       "gomboc": -43378,
       "ital": -13930,
@@ -450,7 +450,7 @@
     },
     {
       "nev": "GO Buda",
-      "leltar_pct": 98.56,
+      "leltar_pct": 98.41,
       "osszes": -36423,
       "gomboc": -23552,
       "ital": -5830,
@@ -469,7 +469,7 @@
     },
     {
       "nev": "D1 Buda",
-      "leltar_pct": 98.41,
+      "leltar_pct": 98.3,
       "osszes": 37075,
       "gomboc": 18132,
       "ital": 8760,
@@ -488,7 +488,7 @@
     },
     {
       "nev": "D2 Baross",
-      "leltar_pct": 96.95,
+      "leltar_pct": 96.64,
       "osszes": -48152,
       "gomboc": -46659,
       "ital": 5980,
@@ -507,7 +507,7 @@
     },
     {
       "nev": "Újpest",
-      "leltar_pct": 98.1,
+      "leltar_pct": 97.97,
       "osszes": 12423,
       "gomboc": 7174,
       "ital": 4050,
@@ -545,7 +545,7 @@
     },
     {
       "nev": "Szeged",
-      "leltar_pct": 98.73,
+      "leltar_pct": 98.46,
       "osszes": 38143,
       "gomboc": 48335,
       "ital": -5940,
@@ -564,9 +564,9 @@
     },
     {
       "nev": "Pécs",
-      "leltar_pct": 98.06,
-      "osszes": -70348,
-      "gomboc": -82708,
+      "leltar_pct": 98.11,
+      "osszes": -75574,
+      "gomboc": -87934,
       "ital": 11220,
       "desseg": 1990,
       "doboz": -2100,
@@ -584,7 +584,7 @@
     },
     {
       "nev": "Miskolc",
-      "leltar_pct": 98.45,
+      "leltar_pct": 98.37,
       "osszes": -36305,
       "gomboc": -19085,
       "ital": 1430,
