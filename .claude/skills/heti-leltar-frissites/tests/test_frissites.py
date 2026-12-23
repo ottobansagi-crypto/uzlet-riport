@@ -330,5 +330,160 @@ class TestCheck(Alap):
         self.assertNotEqual(r.returncode, 0)
 
 
+class TestJavit(Alap):
+    """Részleges javítás: csak a megváltozott üzlet (akár csak néhány sora) kell, a teljes tábla nem."""
+    def javit(self, szoveg, *opciok, check=True):
+        f = os.path.join(self.root, 'jav.txt')
+        with open(f, 'w', encoding='utf-8') as fh:
+            fh.write(szoveg)
+        out = os.path.join(self.root, 'jav.json')
+        run('parse.py', f, '-o', out)
+        return run('apply.py', out, '--root', self.root, '--mod', 'javit', *opciok, check=check)
+
+    def uzletek(self):
+        return {u['nev']: u for u in json.loads(self.olvas('data.json'))['uzletek']}
+
+    def test_csak_a_szazalek(self):
+        self.allapot('43e7260')
+        elotte, meta, lev = self.uzletek(), json.loads(self.kiindulo_data)['meta'], json.loads(self.kiindulo_data)['levonasok']
+        self.javit('Corvin\nSzázalékos mutató\t99,50%\n')
+        utana, d = self.uzletek(), json.loads(self.olvas('data.json'))
+        self.assertEqual(utana['Corvin'], {**elotte['Corvin'], 'leltar_pct': 99.5})
+        self.assertEqual({n: u for n, u in utana.items() if n != 'Corvin'}, {n: u for n, u in elotte.items() if n != 'Corvin'})
+        self.assertEqual((d['meta'], d['levonasok']), (meta, lev))       # a zárás és a levonások maradnak
+        self.assertEqual(norm(inline_data(self.olvas('uzlet-riport.html'))), norm(d))
+
+    def test_teljes_blokk_trenddel_es_megjegyzessel(self):
+        self.allapot('86a2aac')
+        r = self.javit('Törökvész\nSzázalékos mutató\t99,71%\nÖsszes eltérés\t-16 047\nGombóc eltérés\t-14 069\t\t1\t45-ös gombóc\n'
+                       'Pasta\t-101\n')
+        u = self.uzletek()['Törökvész']
+        self.assertEqual((u['osszes'], u['gomboc'], u['pasta']), (-16047, -14069, -101))
+        self.assertEqual(u['reszletek']['gomboc'], [{'termek': '45-ös gombóc', 'mennyiseg': 1}])
+        self.assertNotIn('pasta', u['megjegyzesek'])                     # a küldött sorban nem volt megjegyzés
+        self.assertEqual(u['megjegyzesek']['desseg'], '10 tiramisu')     # a nem küldött sor marad
+        self.assertIn('nov:-16047', trend_rows(self.olvas('uzlet-riport.html'))['Törökvész'])
+        self.assertIn('Törökvész', r.stdout)
+        self.assertRegex(r.stdout, r'-44 944 -> -16 047')
+
+    def test_hibas_osszeg_nem_megy_be(self):
+        self.allapot('86a2aac')
+        r = self.javit('Corvin\nItal eltérés\t-2 380\n', check=False)    # az összes nem változott vele
+        self.assertNotEqual(r.returncode, 0)
+        self.assertEqual(self.olvas('data.json'), self.kiindulo_data)
+
+    def test_mas_uzlet_elfogadott_hibaja_nem_akadaly(self):
+        self.allapot('43e7260')                     # a Blaha összege itt elfogadottan eltér
+        self.javit('Szeged\nSzázalékos mutató\t99,90%\n')
+
+    def test_ismeretlen_vagy_bezart_uzlet(self):
+        self.allapot('43e7260')
+        for nev in ('Nincsilyen', 'BP PARK'):
+            r = self.javit(f'{nev}\nSzázalékos mutató\t99,90%\n', check=False)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn(nev, r.stdout)
+        self.assertEqual(self.olvas('data.json'), self.kiindulo_data)
+
+
+class TestEvvaltas(Alap):
+    def lezart_december(self):
+        """A novemberi zárásból csinált, lezárt decemberi állapot."""
+        self.allapot('43e7260')
+        self.p = os.path.join(self.root, 'p.json')
+        d = json.loads(self.kiindulo_data)
+        with open(self.p, 'w', encoding='utf-8') as fh:
+            json.dump({'hu': [{k: v for k, v in u.items() if k not in ('franchise', 'teruletvezeto')} for u in d['uzletek']],
+                       'sk': None}, fh, ensure_ascii=False)
+        run('apply.py', self.p, '--root', self.root, '--mod', 'honapvaltas', '--honap', '2026. december',
+            '--datum', '2026. december 9', '--elfogad', 'Blaha')
+        run('apply.py', self.p, '--root', self.root, '--mod', 'zaras', '--elfogad', 'Blaha')
+
+    def januar(self, *opciok, honap='2027. január', check=True):
+        return run('apply.py', self.p, '--root', self.root, '--mod', 'honapvaltas', '--honap', honap,
+                   '--datum', '2027. január 8', '--elfogad', 'Blaha', check=check)
+
+    def test_januar_uj_trend_a_regi_archivba(self):
+        self.lezart_december()
+        regi = trend_rows(self.olvas('uzlet-riport.html'))
+        self.januar()
+        html, d = self.olvas('uzlet-riport.html'), json.loads(self.olvas('data.json'))
+        self.assertEqual(d['meta']['honap'], '2027. január')
+        self.assertEqual(d['elozo_honapok'][-1]['meta']['honap'], '2026. december')
+        self.assertIn('const TREND_EV = 2027;', html)
+        self.assertEqual(month_arrays(html), ["const T2026_MONTHS = ['Január'];", "const T2026_KEYS = ['jan'];",
+                                              "const T2026_HONAP_KEY = { 'január':'jan' };"])
+        uj = trend_rows(html)
+        self.assertEqual(set(uj), {u['nev'] for u in d['uzletek']})      # a bezárt üzletek kimaradnak
+        self.assertEqual(uj['Miskolc'], '{nev:"Miskolc",jan:-105379,franchise:true}')
+        archiv = json.loads(re.search(r'const TREND_ARCHIV = (\{.*?\});', html, re.S).group(1))
+        self.assertEqual(list(archiv), ['2026'])
+        self.assertEqual(len(archiv['2026']['honapok']), 12)
+        self.assertEqual(set(r['nev'] for r in archiv['2026']['sorok']), set(regi))
+        self.assertEqual(next(r for r in archiv['2026']['sorok'] if r['nev'] == 'Miskolc')['jul'], -133088)
+
+    def test_januar_utan_heti_es_februar(self):
+        self.lezart_december(); self.januar()
+        run('apply.py', self.p, '--root', self.root, '--mod', 'heti', '--datum', '2027. január 15', '--elfogad', 'Blaha')
+        run('apply.py', self.p, '--root', self.root, '--mod', 'zaras', '--elfogad', 'Blaha')
+        self.januar(honap='2027. február')
+        self.assertIn('jan:-105379,feb:-105379,franchise:true', trend_rows(self.olvas('uzlet-riport.html'))['Miskolc'])
+        self.assertIn("const T2026_KEYS = ['jan','feb'];", self.olvas('uzlet-riport.html'))
+
+    def test_kihagyott_honap_hiba(self):
+        self.lezart_december()
+        elott = self.olvas('data.json')
+        for honap in ('2027. február', '2028. január'):
+            self.assertNotEqual(self.januar(honap=honap, check=False).returncode, 0)
+        self.assertEqual(self.olvas('data.json'), elott)
+
+    def test_ertekeles_januarban_az_elozo_evbol_is_dolgozik(self):
+        self.lezart_december(); self.januar()
+        out = run('ertekeles.py', '--root', self.root).stdout
+        self.assertRegex(out, r'Tartósan hiányos maradt:.*Oktogon \(\d+/11 hónap\)')
+        self.assertIn('Előjelet váltott (december -> január)', out)
+        self.assertIn('2026. október -72 062', out)                      # évszámmal, mert két év keveredik
+
+
+class TestEllenorzesUj(Alap):
+    def test_szazalek_nem_illik_az_osszeghez(self):
+        self.allapot('43e7260')
+        f = os.path.join(self.root, 'j.txt')
+        for pct, jelez in (('98,10%', True), ('99,5%', False)):          # Oktogon, 2026. november: -146 179 Ft
+            with open(f, 'w', encoding='utf-8') as fh:
+                fh.write(f'Oktogon\nSzázalékos mutató\t{pct}\n')
+            run('parse.py', f, '-o', f + '.json')
+            r = run('check.py', f + '.json', '--root', self.root, '--javit', check=False)
+            self.assertEqual('az összeghez' in r.stdout, jelez, r.stdout)
+
+    def test_befagyott_ptg(self):
+        self.allapot('86a2aac')                     # 2026. november 12.
+        d = json.loads(self.kiindulo_data)
+        p = os.path.join(self.root, 'p.json')
+        with open(p, 'w', encoding='utf-8') as fh:
+            json.dump({'hu': d['uzletek'], 'sk': None}, fh, ensure_ascii=False)
+        r = run('check.py', p, '--root', self.root, '--javitas', check=False)
+        sor = next(l for l in r.stdout.splitlines() if 'PTG összes' in l)
+        for n in ('Dob', 'Károly krt', 'Kazinczy'):
+            self.assertIn(n, sor)
+        for n in ('Oktogon', 'D1 Buda', 'K1 Westend'):
+            self.assertNotIn(n, sor)
+
+
+class TestVizIrany(Alap):
+    def test_a_megjegyzesben_kiirt_irany_szamit(self):
+        # 2026. december 16., Fashion: az ital összesen hiány, de a mentes vízből többlet volt.
+        self.allapot('86a2aac')
+        f = os.path.join(self.root, 'j.txt')
+        with open(f, 'w', encoding='utf-8') as fh:
+            fh.write('Fashion\nItal eltérés\t-6 180\t\t\t\t\ttöbblet: 1,5l mentes víz , hiány: Zero 0,5\n'
+                     'Corvin\nItal eltérés\t19 710\t\t\t\t\t1# 0,5 Mentes víz\n')
+        run('parse.py', f, '-o', f + '.json')
+        run('apply.py', f + '.json', '--root', self.root, '--mod', 'javit')
+        sor = next(l for l in run('ertekeles.py', '--root', self.root).stdout.splitlines() if 'Naturaqua) a megj' in l)
+        tobblet, hiany = sor.split('hiány:')
+        self.assertIn('Fashion', tobblet); self.assertNotIn('Fashion', hiany)
+        self.assertNotIn('Corvin', sor)                                  # a 0,5-ös más termék
+
+
 if __name__ == '__main__':
     unittest.main()

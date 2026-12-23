@@ -69,7 +69,10 @@ HONAPOK = {
     'november': ('nov', 'November', 11, 'November'),
     'december': ('dec', 'December', 12, 'December'),
 }
-TREND_EV = 2026   # a TREND2026 tömb éve; évváltáskor a szkript megáll
+
+# A leltár % ellenőrzése: a selejt Ft-ból és %-ból kijön az az alap, amelyre a leltár % is vetül.
+# Ennél nagyobb (százalékpont) eltérésnél rá kell kérdezni.
+PCT_TURES = 0.3
 
 # Gombóc-tételnevek, amelyek ugyanazt jelentik (a szöveges értékelésben egy mintaként kezelendők).
 #   Otto, 2026. november: a "Szelet" ugyanaz, mint a 45-ös gombóc.

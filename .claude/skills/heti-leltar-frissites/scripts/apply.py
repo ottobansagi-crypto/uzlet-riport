@@ -7,6 +7,9 @@
                  apply.py parsed.json --mod honapvaltas --honap "2026. november" --datum "2026. november 5"
     zaras        a folyó hónap teljes havi adata, opcionálisan a levonásokkal
                  apply.py parsed.json --mod zaras [--levonasok levonasok.tsv]
+    javit        csak néhány üzlet javítása a folyó hónapban; elég a megváltozott sorokat küldeni.
+                 A dátum, a levonások és a többi üzlet nem változik.
+                 apply.py parsed.json --mod javit
 
 A levonások fájlja: tabulátoros 'nev<TAB>levon' sorok, kanonikus üzletnévvel (a PM-kódokat
 előtte fel kell oldani). Ha bármi nem stimmel, egyetlen fájlt sem ír, és nem nulla kóddal lép ki."""
@@ -14,8 +17,8 @@ import sys
 sys.dont_write_bytecode = True   # ne keletkezzen __pycache__ a repóban
 import argparse, collections, io, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from szabalyok import KATEGORIAK, SK_TETELEK, TREND_EV, ft, honap_adatai, szoveg_csere
-from check import aktiv_nevek, ellenoriz
+from szabalyok import KATEGORIAK, SK_TETELEK, ft, honap_adatai, honap_kulcs, kovetkezo_kulcs, szoveg_csere
+from check import aktiv_nevek, ellenoriz, kiegeszit
 
 OD = collections.OrderedDict
 SORREND = ['nev', 'leltar_pct', 'osszes', 'gomboc', 'ital', 'desseg', 'doboz', 'snack', 'ajandek',
@@ -162,12 +165,53 @@ def honap_tombok(html, kulcs, felirat, kisbetus):
     return html
 
 
+def trend_ev(html):
+    m = re.search(r'const TREND_EV = (\d{4});', html)
+    if not m:
+        leall('Nem találom a TREND_EV értékét a HTML-ben.')
+    return int(m.group(1))
+
+
+def trend_evvaltas(html, ev, uzletek, kulcs, felirat, kisbetus):
+    """Új év: a régi év trendtáblája az archívumba kerül, az új az első hónap oszlopával indul."""
+    regi_ev = trend_ev(html)
+    t0 = html.index('const TREND2026 = ['); t1 = html.index('];', t0) + 2
+    sorok = []
+    for m in re.finditer(r'\{nev:"([^"]+)"([^}]*)\}', html[t0:t1]):
+        sor = OD([('nev', m.group(1))])
+        for k, v in re.findall(r',(\w+):(-?\d+|null|true|false)', m.group(2)):
+            sor[k] = json.loads(v)
+        sorok.append(sor)
+    tomb = lambda nev: re.findall(r"'([^']+)'", re.search(rf'const {nev} = \[(.*?)\];', html).group(1))
+    a = re.search(r'const TREND_ARCHIV = (\{.*?\});', html, re.S)
+    if not a or not sorok:
+        leall('Nem találom a trendtáblát vagy a TREND_ARCHIV-ot a HTML-ben.')
+    archiv = json.loads(a.group(1), object_pairs_hook=OD)
+    archiv[str(regi_ev)] = OD([('honapok', tomb('T2026_MONTHS')), ('kulcsok', tomb('T2026_KEYS')), ('sorok', sorok)])
+    archiv_js = '{\n' + ',\n'.join(
+        f'  "{e}": {{"honapok":{kompakt(x["honapok"])},"kulcsok":{kompakt(x["kulcsok"])},"sorok":{lista(x["sorok"], 2)}}}'
+        for e, x in archiv.items()) + '\n}'
+    uj = ('const TREND2026 = [\n' + ''.join(
+        f'  {{nev:"{u["nev"]}",{kulcs}:{u["osszes"]},franchise:{"true" if u.get("franchise") else "false"}}},\n'
+        for u in uzletek) + '];')
+    html = html[:t0] + uj + html[t1:]
+    for minta, csere in ((r'const TREND_ARCHIV = \{.*?\};', f'const TREND_ARCHIV = {archiv_js};'),
+                         (r'const TREND_EV = \d{4};', f'const TREND_EV = {ev};'),
+                         (r'const T2026_MONTHS = \[.*?\];', f"const T2026_MONTHS = ['{felirat}'];"),
+                         (r'const T2026_KEYS = \[.*?\];', f"const T2026_KEYS = ['{kulcs}'];"),
+                         (r'const T2026_HONAP_KEY = \{.*?\};', f"const T2026_HONAP_KEY = {{ '{kisbetus}':'{kulcs}' }};")):
+        html, n = re.subn(minta, lambda _: csere, html, count=1, flags=re.S)
+        if n != 1:
+            leall('Évváltás: nem találom a HTML-ben: ' + minta)
+    return html
+
+
 # ── fő ────────────────────────────────────────────────────────────────────────
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('parsed')
     ap.add_argument('--root', default='.')
-    ap.add_argument('--mod', required=True, choices=['heti', 'honapvaltas', 'zaras'])
+    ap.add_argument('--mod', required=True, choices=['heti', 'honapvaltas', 'zaras', 'javit'])
     ap.add_argument('--datum', help='meddig szólnak a számok, pl. "2026. október 14" (heti, honapvaltas)')
     ap.add_argument('--honap', help='az új hónap, pl. "2026. november" (honapvaltas)')
     ap.add_argument('--levonasok', help='tabulátoros nev/levon fájl (zaras)')
@@ -194,18 +238,37 @@ def main():
             leall(f"A(z) {data['meta']['honap']} nincs lezárva (még részeredmény) — előbb a hónapzárás kell.")
         if a.honap == data['meta']['honap']:
             leall('Az új hónap ugyanaz, mint a folyó.')
+        vart = kovetkezo_kulcs(honap_kulcs(data['meta']['honap']))
+        if honap_kulcs(a.honap) != vart:
+            leall(f"A(z) {data['meta']['honap']} után {vart} következik, nem {honap_kulcs(a.honap)}.")
+    if a.mod == 'javit' and a.kivesz:
+        leall('A --kivesz javításnál nem használható.')
     aktiv = aktiv_nevek(data, a.mod == 'honapvaltas', a.kivesz)
-    hiba, _, _ = ellenoriz(parsed, data, aktiv, kivesz=a.kivesz, elfogad=a.elfogad)
+    elohiba = []
+    if a.mod == 'javit':
+        parsed, elohiba = kiegeszit(parsed, data)
+    hiba, _, _ = ellenoriz(parsed, data, aktiv, kivesz=a.kivesz, elfogad=a.elfogad,
+                           reszleges=a.mod == 'javit', honapvaltas=a.mod == 'honapvaltas')
+    hiba = elohiba + hiba
     if hiba:
         leall('Előbb ezeket kell rendezni:\n  ' + '\n  '.join(hiba))
 
     honap = a.honap if a.mod == 'honapvaltas' else data['meta']['honap']
     ev, kulcs, felirat, _, _ = honap_adatai(honap)
-    if ev != TREND_EV:
-        leall(f'Évváltás ({ev}): a TREND{TREND_EV} tömb csak {TREND_EV}-re szól, ezt kézzel kell megoldani.')
+    evvaltas = a.mod == 'honapvaltas' and ev == trend_ev(html) + 1
+    if ev != trend_ev(html) and not evvaltas:
+        leall(f'A riport trendtáblája {trend_ev(html)}-re szól, a beküldés viszont {ev}-re.')
 
     regi = {u['nev']: u for u in data['uzletek']}
     uj = [uzlet(b, regi[b['nev']]) for b in parsed['hu'] if b['nev'] in aktiv]
+    if a.mod == 'javit':
+        for u in uj:
+            r = regi[u['nev']]
+            print(f"{u['nev']}: {r['leltar_pct']:g}% -> {u['leltar_pct']:g}%, összes {ft(r['osszes'])} -> {ft(u['osszes'])} Ft"
+                  + ''.join(f", {k} {ft(r.get(k) or 0)} -> {ft(u.get(k) or 0)}" for k in KATEGORIAK + ['pasta']
+                            if (r.get(k) or 0) != (u.get(k) or 0)))
+        javitott = {u['nev']: u for u in uj}
+        uj = [javitott.get(n, u) for n, u in regi.items()]
 
     if a.mod == 'honapvaltas':
         data['elozo_honapok'].append(OD([('meta', OD([('honap', data['meta']['honap']), ('frissitve', data['meta']['frissitve'])])),
@@ -215,6 +278,8 @@ def main():
         if a.levonasok:
             data['levonasok'] = levonasok_olvas(a.levonasok, [u['nev'] for u in uj])
         meta = OD([('honap', honap), ('frissitve', f'{honap} teljes hónap' + ('' if a.levonasok else ' (levonások még nem véglegesek)'))])
+    elif a.mod == 'javit':
+        meta = data['meta']
     else:
         meta = OD([('honap', honap), ('frissitve', f'{a.datum}-ig (részeredmény, folyamatban)'),
                    ('reszido', True), ('reszido_datum', a.datum)])
@@ -230,11 +295,14 @@ def main():
         else:
             honapok[i] = skh
 
-    if a.mod == 'honapvaltas':
-        html = honap_tombok(html, kulcs, felirat, honap.split()[-1].lower())
-    trend_ertekek = {u['nev']: u['osszes'] for u in uj}
-    trend_ertekek.update({n: None for n in a.kivesz})          # a kivett üzlet hónapja üres (null) a trendben
-    html = trend_frissit(html, kulcs, trend_ertekek, uj_oszlop=(a.mod == 'honapvaltas'))
+    if evvaltas:
+        html = trend_evvaltas(html, ev, uj, kulcs, felirat, honap.split()[-1].lower())
+    else:
+        if a.mod == 'honapvaltas':
+            html = honap_tombok(html, kulcs, felirat, honap.split()[-1].lower())
+        trend_ertekek = {u['nev']: u['osszes'] for u in uj}
+        trend_ertekek.update({n: None for n in a.kivesz})      # a kivett üzlet hónapja üres (null) a trendben
+        html = trend_frissit(html, kulcs, trend_ertekek, uj_oszlop=(a.mod == 'honapvaltas'))
     data = szoveg_csere(data)                                   # az archív hónapokban is (szabalyok.SZOVEG)
     i0 = html.index('const INLINE_DATA = {'); i1 = html.index('\n};', i0) + 3
     html = html[:i0] + 'const INLINE_DATA = ' + inline_szoveg(data) + ';' + html[i1:]

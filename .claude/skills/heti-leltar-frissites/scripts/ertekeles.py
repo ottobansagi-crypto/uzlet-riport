@@ -12,7 +12,7 @@ import sys
 sys.dont_write_bytecode = True   # ne keletkezzen __pycache__ a repóban
 import argparse, io, json, os, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from szabalyok import GOMBOC_AZONOS, HONAPOK, KATEGORIAK, ft
+from szabalyok import GOMBOC_AZONOS, HONAPOK, KATEGORIAK, ft, szoveg_csere
 
 KUSZOB = -20000
 NAGY_GOMBOC_DB = 3      # gombóc: e fölött számít nagy eltérésnek (db)
@@ -37,6 +37,33 @@ def trend_sorok(html):
     return sorok
 
 
+def trend_evek(html, akt_ev):
+    """Üzletenként {(év, 'okt'): összeg}, a folyó évből és a TREND_ARCHIV éveiből."""
+    evek = {akt_ev: trend_sorok(html)}
+    archiv = re.search(r'const TREND_ARCHIV = (\{.*?\});', html, re.S)
+    for ev, a in (json.loads(archiv.group(1)) if archiv else {}).items():
+        evek[int(ev)] = {s['nev']: {k: s[k] for k in a['kulcsok'] if k in s} for s in a['sorok']}
+    ki = {}
+    for ev, sorok in evek.items():
+        for nev, r in sorok.items():
+            ki.setdefault(nev, {}).update({(ev, k): v for k, v in r.items()})
+    return ki
+
+
+def viz_iranya(u):
+    """'többlet' / 'hiány' / None: merre tér el az 1,5l Naturaqua az ital-megjegyzés szerint. Ha a
+    megjegyzés kiírja ("többlet: ... , hiány: ..."), az számít; különben az ital-összeg előjele."""
+    megj = szoveg_csere((u.get('megjegyzesek') or {}).get('ital', ''))
+    m = re.search(r'naturaqua', megj, re.I)
+    if not m or not u.get('ital'):
+        return None
+    elotte = re.findall(r'(többlet|hiány)\s*:', megj[:m.start()], re.I)
+    utana = re.match(r'[^,;.]*?(többlet|hiány)(?!\s*:)', megj[m.end():], re.I)
+    if elotte or utana:
+        return (elotte[-1] if elotte else utana.group(1)).lower()
+    return 'többlet' if u['ital'] > 0 else 'hiány'
+
+
 def elojel(v):
     return ('+' if v > 0 else '') + ft(v)
 
@@ -48,26 +75,34 @@ def main():
     with io.open(os.path.join(a.root, 'data.json'), encoding='utf-8') as f:
         d = json.load(f)
     with io.open(os.path.join(a.root, 'uzlet-riport.html'), encoding='utf-8') as f:
-        sorok = trend_sorok(f.read())
+        html = f.read()
 
     akt_nev = honapnev(d['meta']['honap'])
-    akt_kulcs = HONAPOK[akt_nev][0]
+    akt_ev = int(re.search(r'const TREND_EV = (\d{4});', html).group(1))
     reszido = bool(d['meta'].get('reszido'))
     us = d['uzletek']
     aktiv = [u['nev'] for u in us]
-    kulcsok = [k for k in (v[0] for v in HONAPOK.values()) if any(k in r for r in sorok.values())]
+    # Hónapkulcs: (év, 'okt'). Januárban a korábbi év hónapjai is kellenek az összehasonlításhoz.
+    sorok = trend_evek(html, akt_ev)
+    rend = [v[0] for v in HONAPOK.values()]
+    kulcsok = sorted({k for r in sorok.values() for k in r}, key=lambda k: (k[0], rend.index(k[1])))
+    akt_kulcs = (akt_ev, HONAPOK[akt_nev][0])
+    kulcsok = kulcsok[:kulcsok.index(akt_kulcs) + 1][-12:]              # legfeljebb 12 hónap, a folyóval együtt
     lezart = [k for k in kulcsok if not (reszido and k == akt_kulcs)]
-    elozo_kulcs = kulcsok[kulcsok.index(akt_kulcs) - 1] if kulcsok.index(akt_kulcs) > 0 else None
+    elozo_kulcs = kulcsok[-2] if len(kulcsok) > 1 else None
+    tobb_ev = len({k[0] for k in kulcsok}) > 1
+    hnev = lambda k: (f'{k[0]}. ' if tobb_ev else '') + KULCS_NEV[k[1]]
 
     print(f"Hónap: {d['meta']['honap']}{' (részeredmény)' if reszido else ''}")
 
-    # 1. A hónap helye az évben
+    # 1. A hónap helye az évben (januártól az előző hónapokkal együtt)
     havi = {k: sum((r.get(k) or 0) for r in sorok.values()) for k in kulcsok}
-    print('Hálózat havonta: ' + ', '.join(f'{KULCS_NEV[k]} {elojel(havi[k])}' for k in kulcsok))
+    print('Hálózat havonta: ' + ', '.join(f'{hnev(k)} {elojel(havi[k])}' for k in kulcsok))
     if lezart:
         legjobb = max(lezart, key=lambda k: havi[k])
         legrosszabb = min(lezart, key=lambda k: havi[k])
-        print(f'Az év legjobb hónapja eddig: {KULCS_NEV[legjobb]}; a legrosszabb: {KULCS_NEV[legrosszabb]}.')
+        print(('Az utóbbi hónapok legjobbja: ' if tobb_ev else 'Az év legjobb hónapja eddig: ')
+              + f'{hnev(legjobb)}; a legrosszabb: {hnev(legrosszabb)}.')
 
     # 2. 20 ezer feletti hiánnyal záró üzletek és levonások havonta
     honapok = d['elozo_honapok'] + [{'meta': d['meta'], 'uzletek': us, 'levonasok': d['levonasok']}]
@@ -103,7 +138,7 @@ def main():
             e, m = r.get(elozo_kulcs), r.get(akt_kulcs)
             if e is not None and m is not None and (e > 0) != (m > 0) and abs(m - e) >= 20000:
                 valto.append((abs(m - e), f'{n} ({elojel(e)} -> {elojel(m)})'))
-        print(f'Előjelet váltott ({KULCS_NEV[elozo_kulcs]} -> {akt_nev}): '
+        print(f'Előjelet váltott ({KULCS_NEV[elozo_kulcs[1]]} -> {akt_nev}): '
               + (', '.join(s for _, s in sorted(valto, reverse=True)) or '—'))
 
     # 6. Gombóc darabszámban (Otto, 2026. december): nagy eltérés 3 gombóc felett; az 1–3 db és a pár
@@ -123,10 +158,8 @@ def main():
           + '; '.join(f"{k}: {', '.join(s for _, s in sorted(v)) or '—'}" for k, v in nagy.items()))
 
     # 7. Megjegyzésekből kiolvasható minták
-    viz_t = [u['nev'] for u in sorted(us, key=lambda u: -(u.get('ital') or 0))
-             if re.search(r'víz|naturaqua', (u.get('megjegyzesek') or {}).get('ital', ''), re.I) and (u.get('ital') or 0) > 0]
-    viz_h = [u['nev'] for u in sorted(us, key=lambda u: u.get('ital') or 0)
-             if re.search(r'víz|naturaqua', (u.get('megjegyzesek') or {}).get('ital', ''), re.I) and (u.get('ital') or 0) < 0]
+    viz_t = [u['nev'] for u in sorted(us, key=lambda u: -(u.get('ital') or 0)) if viz_iranya(u) == 'többlet']
+    viz_h = [u['nev'] for u in sorted(us, key=lambda u: u.get('ital') or 0) if viz_iranya(u) == 'hiány']
     if viz_t or viz_h:
         print(f"Mentes víz (1,5l Naturaqua) a megjegyzésekben — többlet: {', '.join(viz_t) or '—'}; hiány: {', '.join(viz_h) or '—'}")
     papir = [u['nev'] for u in sorted(us, key=lambda u: u.get('doboz') or 0)

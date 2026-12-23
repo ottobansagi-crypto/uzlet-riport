@@ -274,7 +274,7 @@
     border-radius: var(--radius); padding: 10px 14px;
     margin-bottom: 16px; font-size: 12px; font-weight: 500;
   }
-  /* 2026 trend: az utolsó, még nem lezárt hónap magyarázata */
+  /* Éves trend: az utolsó, még nem lezárt hónap magyarázata */
   .partial-trend-note {
     background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber);
     border-radius: var(--radius); padding: 8px 12px;
@@ -525,7 +525,7 @@ function init() {
     <div id="historyBanner"></div>
     <div class="tabs">
       <button class="tab active" onclick="showTab('aktualis')">Aktuális hónap</button>
-      <button class="tab" onclick="showTab('trend2026')">2026 trend</button>
+      <button class="tab" onclick="showTab('trend2026')" id="trendEvTab">${TREND_EV} trend</button>
       <button class="tab" onclick="showTab('trend')">Évek trendje</button>
       <button class="tab" onclick="showTab('levon')">Levonások</button>
     </div>
@@ -1096,7 +1096,12 @@ function renderTrendChart() {
   document.getElementById('trendSummary').innerHTML = summary || 'Nincs elég adat az összehasonlításhoz.';
 }
 
-// ── 2026 TREND ────────────────────────────────────────────────────────────────
+// ── ÉVES TREND ────────────────────────────────────────────────────────────────
+// A "2026" a nevekben történeti: a TREND2026 és a T2026_* tömbök mindig a TREND_EV évet
+// tartalmazzák. Évváltáskor az apply.py a régi évet a TREND_ARCHIV-ba teszi, és a tömböket
+// januárral újraindítja. A fülön a korábbi évek is megnézhetők (setTrendEv).
+const TREND_EV = 2026;
+const TREND_ARCHIV = {};
 const TREND2026 = [
   {nev:"Király utca",jan:-11614,feb:-4953,mar:-46462,apr:-1220,maj:-73280,jun:-52768,jul:-18588,aug:-57115,sze:-10327,okt:6645,nov:63325,dec:5678,franchise:false},
   {nev:"Fashion",jan:2961,feb:-60888,mar:523,apr:24326,maj:-22987,jun:-37306,jul:10796,aug:-42535,sze:-23041,okt:-63962,nov:-53102,dec:-24466,franchise:false},
@@ -1138,7 +1143,29 @@ const T2026_MONTHS = ['Január','Február','Március','Április','Május','Júni
 const T2026_KEYS = ['jan','feb','mar','apr','maj','jun','jul','aug','sze','okt','nov','dec'];
 // Az utolsó hónap lehet még folyamatban (részeredmény) - a trendben jelöljük.
 const T2026_HONAP_KEY = { 'január':'jan','február':'feb','március':'mar','április':'apr','május':'maj','június':'jun','július':'jul','augusztus':'aug','szeptember':'sze','október':'okt','november':'nov','december':'dec' };
+// Az aktuális év eredeti tartalma: évnézet-váltáskor a fenti tömbök tartalmát cseréljük.
+const TREND_AKTUALIS = { honapok: T2026_MONTHS.slice(), kulcsok: T2026_KEYS.slice(), sorok: TREND2026.slice() };
+let trendNezetEv = TREND_EV;
+function setTrendEv(ev) {
+  const forras = Number(ev) === TREND_EV ? TREND_AKTUALIS : TREND_ARCHIV[ev];
+  if (!forras) return;
+  trendNezetEv = Number(ev);
+  T2026_MONTHS.splice(0, T2026_MONTHS.length, ...forras.honapok);
+  T2026_KEYS.splice(0, T2026_KEYS.length, ...forras.kulcsok);
+  TREND2026.splice(0, TREND2026.length, ...forras.sorok);
+  t2026View = 'all'; t2026SortKey = 'avg'; t2026SortDir = 1;
+  renderTrend2026();
+  t2026ChartsDirty = true;
+  render2026Charts();
+}
+function trendEvValasztoHtml() {
+  const evek = [TREND_EV, ...Object.keys(TREND_ARCHIV).map(Number).sort((a, b) => b - a)];
+  if (evek.length < 2) return '';
+  return `<div style="display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap" id="trendEvek">${evek.map(e =>
+    `<button class="filter-btn${e === trendNezetEv ? ' active' : ''}" onclick="setTrendEv(${e})">${e}</button>`).join('')}</div>`;
+}
 function partialMonthKey() {
+  if (trendNezetEv !== TREND_EV) return null;     // a korábbi évek minden hónapja lezárt
   if (!DATA || !DATA.meta || !DATA.meta.reszido) return null;
   const h = (DATA.meta.honap || '').replace(/^\d{4}\.\s*/, '').trim().toLowerCase();
   return T2026_HONAP_KEY[h] || null;
@@ -1157,7 +1184,8 @@ function calc2026Stats() {
   const keys = closed2026Keys();
   TREND2026.forEach(d => {
     const vals2026 = keys.map(k => d[k]).filter(v=>v!=null);
-    d.avg = vals2026.length ? Math.round(vals2026.reduce((s,v)=>s+v,0)/vals2026.length) : 0;
+    // Ha még nincs lezárt hónap (január közepe), nincs átlag sem: null, a táblában gondolatjel.
+    d.avg = vals2026.length ? Math.round(vals2026.reduce((s,v)=>s+v,0)/vals2026.length) : (keys.length ? 0 : null);
     let lastVal = null;
     for (let i = keys.length - 1; i >= 0; i--) { if (d[keys[i]] != null) { lastVal = d[keys[i]]; break; } }
     d.trend = (d.jan != null && lastVal != null) ? lastVal - d.jan : 0;
@@ -1216,6 +1244,9 @@ function build2026MetricsHtml() {
     return `<div class="metric" style="grid-column:1/-1"><div class="metric-sub">Nincs üzlet ehhez a szűréshez.</div></div>`;
   }
   const keys = closed2026Keys();
+  if (!keys.length) {
+    return `<div class="metric" style="grid-column:1/-1"><div class="metric-sub">${trendNezetEv}-ben még nincs lezárt hónap, az összesítők az első hónapzárás után jelennek meg.</div></div>`;
+  }
   const monthTotals = keys.map(m => saját.reduce((s,d)=>s+(d[m]||0),0));
   const nevOf = i => T2026_MONTHS[T2026_KEYS.indexOf(keys[i])];
   const bestM = nevOf(monthTotals.indexOf(Math.max(...monthTotals)));
@@ -1245,6 +1276,7 @@ function renderTrend2026() {
   const pk = partialMonthKey();
   const partialNote = pk ? `<div class="partial-trend-note">* A ${esc((DATA.meta.honap||'').replace(/^\d{4}\.\s*/,''))} még nem zárult le: az utolsó oszlop csak részeredmény${DATA.meta.reszido_datum ? ' (' + esc(DATA.meta.reszido_datum) + '-ig)' : ''}, ezért nem hasonlítható közvetlenül a lezárt hónapokhoz, és az átlagokba, trendekbe sem számít bele.</div>` : '';
   document.getElementById('tab-trend2026').innerHTML = `
+    ${trendEvValasztoHtml()}
     ${partialNote}
     <div class="metrics" style="margin-bottom:14px" id="t2026metrics">${build2026MetricsHtml()}</div>
 
@@ -1358,7 +1390,7 @@ function render2026Heatmap() {
       const v = d[m];
       html += `<div style="padding:5px 8px;border-radius:4px;text-align:right;font-family:'DM Mono',monospace;background:${heatColor(v)};color:${v>=0?'#1a4731':'#7f1d1d'}">${fmtK(v)}</div>`;
     });
-    html += `<div style="padding:5px 8px;border-radius:4px;text-align:right;font-family:'DM Mono',monospace;font-weight:600;background:${heatColor(d.avg)};color:${d.avg>=0?'#1a4731':'#7f1d1d'}">${fmtK(d.avg)}</div>`;
+    html += `<div style="padding:5px 8px;border-radius:4px;text-align:right;font-family:'DM Mono',monospace;font-weight:600;background:${heatColor(d.avg)};color:${d.avg>=0?'#1a4731':'#7f1d1d'}">${d.avg==null?'—':fmtK(d.avg)}</div>`;
   });
   html += '</div>';
   document.getElementById('heatmap2026').innerHTML = html;
@@ -1375,7 +1407,7 @@ function render2026Table() {
     return `<tr ${d.franchise?'style="opacity:0.6;font-style:italic"':''}>
       <td>${esc(d.nev)}${d.franchise?'<span class="franchise-label">F</span>':''}</td>
       ${monthCells}
-      <td class="mono ${d.avg<0?'neg':'pos'}" style="font-weight:600">${fmt(d.avg)}</td>
+      <td class="mono ${d.avg<0?'neg':'pos'}" style="font-weight:600">${d.avg==null?'—':fmt(d.avg)}</td>
       <td>${ti} <span style="font-size:11px;color:var(--text3);font-family:'DM Mono',monospace">${fmt(d.trend)}</span></td>
     </tr>`;
   }).join('');
@@ -1944,7 +1976,8 @@ function renderSkView() {
     ? `<div class="partial-trend-note">Data pending for: ${pending.map(esc).join(', ')}.</div>`
     : '';
 
-  const histRows = months.map(m => {
+  // A havi táblában a kiválasztott hónap éve látszik.
+  const histRows = months.filter(m => m.key.slice(0,4) === cur.key.slice(0,4)).map(m => {
     const x = m.stores[0];
     const isCur = m.key === cur.key;
     return `<tr${isCur ? ' style="background:#eef5f6"' : ''}>
@@ -2005,7 +2038,7 @@ function renderSkView() {
     </div>
 
     <div class="card">
-      <div class="card-title">Month by month — 2026</div>
+      <div class="card-title">Month by month — ${cur.key.slice(0,4)}</div>
       <div class="table-wrap">
         <table>
           <thead><tr>

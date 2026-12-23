@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 """A feldolgozott beküldés ellenőrzése a riport jelenlegi állapotához képest.
 
-    python3 check.py <parsed.json> [--root <repó>] [--honapvaltas | --javitas]
+    python3 check.py <parsed.json> [--root <repó>] [--honapvaltas | --javitas | --javit]
 
 --javitas: ugyanarra a napra küldött javított tábla. Ilyenkor a legtöbb üzlet szándékosan
 változatlan, ezért "nem frissült" jelzés helyett a változott üzleteket sorolja fel.
+--javit: csak néhány üzlet (akár csak néhány sora) jött. A hiányzó sorokat a riport mostani
+adatából egészíti ki, és csak a küldött üzleteket ellenőrzi.
 
 Kimenet soronként:  HIBA (beépítés előtt Ottótól javítás kell) / FIGYELEM (rá kell kérdezni)
 / INFO (érdemes megemlíteni). Kilépési kód: 2 ha van HIBA, 1 ha csak FIGYELEM, különben 0."""
@@ -12,7 +14,7 @@ import sys
 sys.dont_write_bytecode = True   # ne keletkezzen __pycache__ a repóban
 import argparse, io, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from szabalyok import BEZART, KATEGORIAK, NEM_RESZE, TURES, ft, honap_kulcs, kovetkezo_kulcs, szoveg_csere
+from szabalyok import BEZART, KATEGORIAK, NEM_RESZE, PCT_TURES, TURES, ft, honap_kulcs, kovetkezo_kulcs, szoveg_csere
 
 KAT_NEVEK = [('gomboc', 'gombóc'), ('ital', 'ital'), ('desseg', 'édesség'), ('doboz', 'papíráru'),
              ('ajandek', 'ajándék'), ('snack', 'snack')]
@@ -33,7 +35,41 @@ def aktiv_nevek(data, honapvaltas=False, kivesz=()):
             if not (uj and u['nev'] in BEZART and BEZART[u['nev']] <= uj) and u['nev'] not in kivesz]
 
 
-def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=()):
+def vart_szazalek(b):
+    """A leltár %, ami az összes eltéréshez illik (a selejt Ft / selejt % adja az alapot), vagy None."""
+    if not b.get('selejt_ft') or not b.get('selejt_pct') or b.get('osszes') is None:
+        return None
+    return 100 + b['osszes'] * b['selejt_pct'] / b['selejt_ft']
+
+
+def kiegeszit(parsed, data):
+    """Részleges javítás: a küldött üzletek a nem küldött soraikkal együtt, a riport mostani adatából.
+    Ami sor jött, az teljes egészében (a tétellel és a megjegyzéssel együtt) felülírja a régit."""
+    akt = {u['nev']: u for u in data['uzletek']}
+    kesz, hiba = [], []
+    for b in parsed['hu']:
+        u = akt.get(b['nev'])
+        if u is None:
+            hiba.append(f"{b['nev']}: nincs ilyen üzlet a folyó hónapban, nem lehet javítani.")
+            continue
+        uj = {k: v for k, v in u.items() if k not in ('reszletek', 'megjegyzesek')}
+        uj.update({k: v for k, v in b.items() if k not in ('reszletek', 'megjegyzesek')})
+        for mezo in ('reszletek', 'megjegyzesek'):
+            uj[mezo] = {k: v for k, v in (u.get(mezo) or {}).items() if k not in b}
+            uj[mezo].update(b.get(mezo) or {})
+        kesz.append(uj)
+    if not parsed['hu'] and not parsed.get('sk'):
+        hiba.append('Nincs a javításban egyetlen üzlet sem.')
+    sk = parsed.get('sk')
+    if sk:
+        kell = ['inventory_pct', 'total', 'dough', 'drinks', 'dessert', 'boxes', 'merchandise', 'snack', 'scrap', 'scrap_pct']
+        nincs = [k for k in kell if sk.get(k) is None]
+        if nincs:
+            hiba.append(f"SK Kolarska: a javításhoz a teljes blokk kell, hiányzik: {', '.join(nincs)}.")
+    return {'hu': kesz, 'sk': sk}, hiba
+
+
+def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=(), reszleges=False, honapvaltas=False):
     hiba, figy, info, valtozott = [], [], [], []
     aktiv = aktiv_nevek(data, kivesz=kivesz) if aktiv is None else aktiv
     akt = {u['nev']: u for u in data['uzletek'] if u['nev'] in aktiv}
@@ -52,7 +88,7 @@ def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=()):
             hiba.append(f"{b['nev']}: új üzlet adattal — kell hozzá Ottótól a területvezető és hogy franchise-e.")
     nevek = {b['nev'] for b in bekuldott}
     for n in akt:
-        if n not in nevek:
+        if n not in nevek and not reszleges:
             hiba.append(f'{n}: hiányzik a beküldésből.')
 
     elozo_fc = azonos_fc = 0
@@ -75,6 +111,9 @@ def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=()):
         if (p < 100 and o > 0) or (p > 100 and o < 0):
             figy.append(f"{b['nev']}: {p}% mellett {ft(o)} Ft — a százalék és a forint előjele ellentmond.")
         azonos = [k for k in OSSZEVETETT if (b.get(k) or 0) == (u.get(k) or 0)]
+        vart = vart_szazalek(b)
+        if vart is not None and abs(p - vart) > PCT_TURES and not (javitas and len(azonos) == len(OSSZEVETETT)):
+            figy.append(f"{b['nev']}: a {p}% nem illik az összeghez — {ft(o)} Ft mellett kb. {vart:.2f}% lenne.")
         if javitas:
             t, ut = b.get('ptg') or {}, u.get('ptg') or {}
             if (len(azonos) < len(OSSZEVETETT)
@@ -98,6 +137,19 @@ def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=()):
             if v is not None and abs(v) >= NAGY_TETEL:
                 megj = (b.get('megjegyzesek') or {}).get(k, '')
                 info.append(f"{b['nev']}: {k} {ft(v)} Ft{' — ' + megj if megj else ''}.")
+    # Befagyott PTG összes: havi halmozott szám, hónapról hónapra nem lehet forintra azonos.
+    elozo_honap = data['uzletek'] if honapvaltas else (data['elozo_honapok'] or [{'uzletek': []}])[-1]['uzletek']
+    regi_ptg = {u['nev']: (u.get('ptg') or {}).get('osszes') for u in elozo_honap}
+    fagyott = []
+    for b in bekuldott:
+        t = b.get('ptg') or {}
+        if b['nev'] not in akt or t.get('osszes') is None or t['osszes'] != regi_ptg.get(b['nev']):
+            continue
+        if t['osszes'] or abs((t.get('fiscat') or 0) + (t.get('cash') or 0)) > TURES:
+            fagyott.append(f"{b['nev']} ({ft(t['osszes'])}; Fiscat + Cash: {ft((t.get('fiscat') or 0) + (t.get('cash') or 0))})")
+    if fagyott:
+        figy.append('PTG összes ugyanaz, mint az előző hónapban, a forráscella valószínűleg nem frissül: '
+                    + ', '.join(fagyott) + '.')
     if javitas:
         info.insert(0, f"Változott {len(valtozott)} üzlet: {', '.join(valtozott) or '—'}.")
     elif elozo_fc and azonos_fc >= elozo_fc / 2:
@@ -119,6 +171,7 @@ def main():
     mod = ap.add_mutually_exclusive_group()
     mod.add_argument('--honapvaltas', action='store_true', help='az új hónap első beküldése')
     mod.add_argument('--javitas', action='store_true', help='javított tábla ugyanarra a napra')
+    mod.add_argument('--javit', action='store_true', help='csak néhány üzlet, vagy azok néhány sora jött')
     ap.add_argument('--elfogad', action='append', default=[], metavar='NEV',
                     help='az üzlet összeg-eltérése (összes != kategóriák) nem HIBA, mert Otto szerint a forrás így adja')
     ap.add_argument('--kivesz', action='append', default=[], metavar='NEV',
@@ -129,8 +182,17 @@ def main():
     with io.open(os.path.join(a.root, 'data.json'), encoding='utf-8') as f:
         data = json.load(f)
     aktiv = aktiv_nevek(data, a.honapvaltas, a.kivesz)
-    hiba, figy, info = ellenoriz(parsed, data, aktiv, javitas=a.javitas, kivesz=a.kivesz, elfogad=a.elfogad)
+    elohiba = []
+    if a.javit:
+        parsed, elohiba = kiegeszit(parsed, data)
+    hiba, figy, info = ellenoriz(parsed, data, aktiv, javitas=a.javitas or a.javit, kivesz=a.kivesz,
+                                 elfogad=a.elfogad, reszleges=a.javit, honapvaltas=a.honapvaltas)
+    hiba = elohiba + hiba
     hu = [b for b in parsed['hu'] if b['nev'] in aktiv]
+    if a.javit:          # az összkép a teljes hálózaté, a javított üzletekkel együtt
+        kuldott = {b['nev']: b for b in hu}
+        hu = [kuldott.get(u['nev'], u) for u in data['uzletek']]
+        print(f"Részleges javítás: {len(kuldott)} üzlet. Az alábbi összegek a teljes hálózatéi, a javítással együtt.")
     print(f"Ellenőrizve: {len(hu)} üzlet, hálózati összeg {ft(sum(b.get('osszes') or 0 for b in hu))} Ft"
           f"{', SK is' if parsed.get('sk') else ''}.")
     # Az összkép tényei (a szöveges értékeléshez): ne becsüld, ezekből írd.
