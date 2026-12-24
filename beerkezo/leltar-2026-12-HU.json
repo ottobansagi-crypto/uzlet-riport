@@ -117,7 +117,7 @@
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 98.59,
+      "leltar_pct": 99.92,
       "osszes": -6099,
       "gomboc": 9518,
       "ital": -5390,
@@ -205,7 +205,7 @@
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 97.02,
+      "leltar_pct": 100.07,
       "osszes": 14249,
       "gomboc": 48774,
       "ital": 2930,
@@ -249,7 +249,7 @@
     },
     {
       "nev": "Astoria",
-      "leltar_pct": 98.4,
+      "leltar_pct": 100.11,
       "osszes": 9979,
       "gomboc": 11978,
       "ital": 6520,
@@ -271,7 +271,7 @@
     },
     {
       "nev": "Gomba Móricz",
-      "leltar_pct": 98.65,
+      "leltar_pct": 100.33,
       "osszes": 38023,
       "gomboc": 57375,
       "ital": -14410,
@@ -293,7 +293,7 @@
     },
     {
       "nev": "Keleti",
-      "leltar_pct": 98.5,
+      "leltar_pct": 100.08,
       "osszes": 7404,
       "gomboc": 11745,
       "ital": -5040,
@@ -315,7 +315,7 @@
     },
     {
       "nev": "Fővám tér",
-      "leltar_pct": 99.04,
+      "leltar_pct": 99.58,
       "osszes": -34199,
       "gomboc": -41038,
       "ital": 4550,
@@ -359,7 +359,7 @@
     },
     {
       "nev": "Jászai Mari tér",
-      "leltar_pct": 98.0,
+      "leltar_pct": 99.3,
       "osszes": -56407,
       "gomboc": -53748,
       "ital": 2590,
@@ -381,7 +381,7 @@
     },
     {
       "nev": "Etele",
-      "leltar_pct": 100.19,
+      "leltar_pct": 100.51,
       "osszes": 53858,
       "gomboc": 54198,
       "ital": 3700,
@@ -403,7 +403,7 @@
     },
     {
       "nev": "Kispest",
-      "leltar_pct": 98.55,
+      "leltar_pct": 100.08,
       "osszes": 3617,
       "gomboc": 919,
       "ital": 100,
@@ -425,7 +425,7 @@
     },
     {
       "nev": "Bosnyák tér",
-      "leltar_pct": 96.95,
+      "leltar_pct": 99.61,
       "osszes": -33416,
       "gomboc": -7079,
       "ital": -22270,
@@ -447,7 +447,7 @@
     },
     {
       "nev": "Árkád",
-      "leltar_pct": 99.26,
+      "leltar_pct": 100.09,
       "osszes": 10468,
       "gomboc": 8430,
       "ital": 1290,
@@ -469,7 +469,7 @@
     },
     {
       "nev": "Kazinczy",
-      "leltar_pct": 100.43,
+      "leltar_pct": 100.56,
       "osszes": 38796,
       "gomboc": 29352,
       "ital": 3650,
@@ -491,7 +491,7 @@
     },
     {
       "nev": "Törökvész",
-      "leltar_pct": 98.49,
+      "leltar_pct": 99.94,
       "osszes": -7647,
       "gomboc": 5859,
       "ital": -3510,
@@ -513,7 +513,7 @@
     },
     {
       "nev": "GO Buda",
-      "leltar_pct": 98.74,
+      "leltar_pct": 99.69,
       "osszes": -33104,
       "gomboc": -23743,
       "ital": -1570,
@@ -535,7 +535,7 @@
     },
     {
       "nev": "D1 Buda",
-      "leltar_pct": 98.03,
+      "leltar_pct": 100.23,
       "osszes": 29561,
       "gomboc": 20840,
       "ital": 12560,
@@ -557,7 +557,7 @@
     },
     {
       "nev": "D2 Baross",
-      "leltar_pct": 96.37,
+      "leltar_pct": 99.43,
       "osszes": -62140,
       "gomboc": -61077,
       "ital": 9590,
@@ -579,7 +579,7 @@
     },
     {
       "nev": "Újpest",
-      "leltar_pct": 97.96,
+      "leltar_pct": 100.2,
       "osszes": 12574,
       "gomboc": 15153,
       "ital": -10180,
@@ -623,7 +623,7 @@
     },
     {
       "nev": "Szeged",
-      "leltar_pct": 99.62,
+      "leltar_pct": 101.15,
       "osszes": 99991,
       "gomboc": 87614,
       "ital": 14140,
@@ -645,7 +645,7 @@
     },
     {
       "nev": "Pécs",
-      "leltar_pct": 98.8,
+      "leltar_pct": 99.77,
       "osszes": -27472,
       "gomboc": -33252,
       "ital": 4700,
@@ -668,7 +668,7 @@
     },
     {
       "nev": "Miskolc",
-      "leltar_pct": 98.8,
+      "leltar_pct": 99.6,
       "osszes": -28851,
       "gomboc": -8771,
       "ital": 3010,
