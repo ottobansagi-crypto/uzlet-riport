@@ -95,14 +95,14 @@
     },
     {
       "nev": "Széll Kálmán",
-      "leltar_pct": 99.7,
-      "osszes": -33227,
+      "leltar_pct": 99.62,
+      "osszes": -41187,
       "gomboc": -36178,
       "ital": 3460,
       "desseg": 0,
       "doboz": -9950,
       "ajandek": 0,
-      "snack": 9441,
+      "snack": 1481,
       "pasta": null,
       "selejt_ft": 1116231,
       "selejt_pct": 9.0,
@@ -470,8 +470,8 @@
     {
       "nev": "Kazinczy",
       "leltar_pct": 100.36,
-      "osszes": 25078,
-      "gomboc": 15634,
+      "osszes": 33778,
+      "gomboc": 24334,
       "ital": 3650,
       "desseg": 0,
       "doboz": 400,
@@ -481,7 +481,7 @@
       "selejt_ft": 535390,
       "selejt_pct": 7.0,
       "ptg": {
-        "osszes": -7021,
+        "osszes": 1679,
         "fiscat": 0,
         "cash": 1679
       },
