@@ -9,9 +9,9 @@
   "uzletek": [
     {
       "nev": "Király utca",
-      "leltar_pct": 100.05,
-      "osszes": 9245,
-      "gomboc": 826,
+      "leltar_pct": 100.06,
+      "osszes": 10435,
+      "gomboc": 2016,
       "ital": 12610,
       "desseg": 1990,
       "doboz": -10650,
@@ -22,7 +22,7 @@
         "gomboc": [
           {
             "termek": "Szelet",
-            "mennyiseg": 1
+            "mennyiseg": 2
           }
         ]
       },
@@ -41,15 +41,15 @@
     },
     {
       "nev": "Erzsébet krt. 30.",
-      "leltar_pct": 99.4,
-      "osszes": -36723,
-      "gomboc": -25285,
+      "leltar_pct": 99.5,
+      "osszes": -30363,
+      "gomboc": -18925,
       "ital": -5030,
       "desseg": -3289,
       "doboz": -5400,
       "snack": 2281,
       "ajandek": 0,
-      "selejt_pct": 16.3,
+      "selejt_pct": 16.4,
       "reszletek": {
         "gomboc": [
           {
@@ -61,7 +61,7 @@
       "teruletvezeto": [
         "Ullman Zsófia"
       ],
-      "selejt_ft": 1248105,
+      "selejt_ft": 1254465,
       "ptg": {
         "osszes": 2900,
         "fiscat": 0,
@@ -83,7 +83,7 @@
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 3
+            "mennyiseg": 2.5
           }
         ]
       },
@@ -99,9 +99,9 @@
     },
     {
       "nev": "Bazilika",
-      "leltar_pct": 99.53,
-      "osszes": -67681,
-      "gomboc": -41363,
+      "leltar_pct": 99.66,
+      "osszes": -49302,
+      "gomboc": -22984,
       "ital": -17910,
       "desseg": -5196,
       "doboz": -250,
@@ -112,7 +112,7 @@
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 4
+            "mennyiseg": 2
           }
         ]
       },
@@ -160,14 +160,14 @@
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 99.91,
-      "osszes": -8519,
+      "leltar_pct": 99.9,
+      "osszes": -8619,
       "gomboc": 9518,
       "ital": -7910,
       "desseg": 0,
       "doboz": -3100,
       "snack": -6677,
-      "ajandek": -350,
+      "ajandek": -450,
       "selejt_pct": 13.6,
       "reszletek": {
         "gomboc": [
@@ -189,9 +189,9 @@
     },
     {
       "nev": "Károly krt",
-      "leltar_pct": 99.83,
-      "osszes": -19220,
-      "gomboc": -28679,
+      "leltar_pct": 99.84,
+      "osszes": -18030,
+      "gomboc": -27489,
       "ital": -17000,
       "desseg": -1299,
       "doboz": 29950,
@@ -202,7 +202,7 @@
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 3
+            "mennyiseg": 2.5
           }
         ]
       },
@@ -240,7 +240,7 @@
         ]
       },
       "megjegyzesek": {
-        "ital": "11db Bodzba, 10db Cappy Ice, 10db Cappy narancs, 11db 0,5 savas ,11db Red bull"
+        "ital": "11db Bodza, 10db Cappy Ice, 10db Cappy narancs, 11db 0,5 savas ,11db Red bull"
       },
       "teruletvezeto": [
         "Ullman Zsófia"
@@ -283,20 +283,20 @@
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 99.9,
-      "osszes": -3408,
-      "gomboc": 17977,
+      "leltar_pct": 100.2,
+      "osszes": 14248,
+      "gomboc": 48773,
       "ital": 2930,
       "desseg": 8485,
       "doboz": -18950,
-      "snack": -24990,
-      "ajandek": 11140,
+      "snack": -36930,
+      "ajandek": 9940,
       "selejt_pct": 5.9,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 1.5
+            "mennyiseg": 4
           }
         ]
       },
@@ -331,7 +331,7 @@
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 3
+            "mennyiseg": 2.5
           }
         ]
       },
@@ -352,8 +352,8 @@
     {
       "nev": "Astoria",
       "leltar_pct": 100.1,
-      "osszes": 5019,
-      "gomboc": 8798,
+      "osszes": 8199,
+      "gomboc": 11978,
       "ital": 4340,
       "desseg": -1299,
       "doboz": -2850,
@@ -380,7 +380,7 @@
     },
     {
       "nev": "Gomba Móricz",
-      "leltar_pct": 100.3,
+      "leltar_pct": 100.2,
       "osszes": 38773,
       "gomboc": 57375,
       "ital": -14560,
@@ -440,9 +440,9 @@
     },
     {
       "nev": "Fővám tér",
-      "leltar_pct": 99.4,
-      "osszes": -38329,
-      "gomboc": -45018,
+      "leltar_pct": 99.04,
+      "osszes": -34349,
+      "gomboc": -41038,
       "ital": 4100,
       "desseg": 4588,
       "doboz": -1400,
@@ -482,7 +482,7 @@
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 2
+            "mennyiseg": 1.5
           }
         ]
       },
@@ -530,20 +530,20 @@
     },
     {
       "nev": "Etele",
-      "leltar_pct": 100.2,
-      "osszes": 46598,
-      "gomboc": 46238,
+      "leltar_pct": 100.3,
+      "osszes": 53858,
+      "gomboc": 54198,
       "ital": 3700,
       "desseg": 0,
       "doboz": -700,
       "snack": -1990,
-      "ajandek": -650,
+      "ajandek": -1350,
       "selejt_pct": 8.6,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 4
+            "mennyiseg": 5
           }
         ]
       },
@@ -559,14 +559,14 @@
     },
     {
       "nev": "Kispest",
-      "leltar_pct": 100.1,
-      "osszes": 4116,
+      "leltar_pct": 100.0,
+      "osszes": 3616,
       "gomboc": 918,
       "ital": 100,
       "desseg": 2598,
       "doboz": 0,
       "snack": 0,
-      "ajandek": 500,
+      "ajandek": 0,
       "selejt_pct": 5.9,
       "teruletvezeto": [
         "Ullman Zsófia"
@@ -581,14 +581,14 @@
     },
     {
       "nev": "Bosnyák tér",
-      "leltar_pct": 99.64,
-      "osszes": -33806,
-      "gomboc": -9069,
+      "leltar_pct": 99.3,
+      "osszes": -31916,
+      "gomboc": -7079,
       "ital": -22270,
       "desseg": 0,
       "doboz": -1550,
       "snack": -10887,
-      "ajandek": 9970,
+      "ajandek": 9870,
       "selejt_pct": 6.2,
       "reszletek": {
         "gomboc": [
@@ -600,8 +600,8 @@
       },
       "megjegyzesek": {
         "ital": "13db RB zero, 6db Red Bull 9db 1,5l Naturaqua mentes",
-        "ajandek": "kockajátékok 1-1db",
-        "snack": "14db lays"
+        "snack": "14db lays",
+        "ajandek": "kockajátékok 1-1db"
       },
       "teruletvezeto": [
         "Bratkovics Ádám"
@@ -615,20 +615,20 @@
     },
     {
       "nev": "Árkád",
-      "leltar_pct": 99.8,
-      "osszes": -16886,
-      "gomboc": -20024,
+      "leltar_pct": 100.1,
+      "osszes": 10468,
+      "gomboc": 8430,
       "ital": 1290,
       "desseg": 1299,
       "doboz": -1450,
       "snack": 899,
-      "ajandek": 1100,
+      "ajandek": 0,
       "selejt_pct": 9.3,
       "reszletek": {
         "gomboc": [
           {
             "termek": "45-ös gombóc",
-            "mennyiseg": 2
+            "mennyiseg": 1
           }
         ]
       },
@@ -674,20 +674,20 @@
     },
     {
       "nev": "Törökvész",
-      "leltar_pct": 99.8,
-      "osszes": -8234,
-      "gomboc": 4772,
+      "leltar_pct": 99.9,
+      "osszes": -7647,
+      "gomboc": 5859,
       "ital": -3510,
       "desseg": 774,
       "doboz": -7650,
       "snack": -3570,
-      "ajandek": 950,
-      "selejt_pct": 9.3,
+      "ajandek": 450,
+      "selejt_pct": 9.4,
       "reszletek": {
         "gomboc": [
           {
             "termek": "Szelet",
-            "mennyiseg": 4
+            "mennyiseg": 5
           }
         ]
       },
@@ -707,14 +707,14 @@
     },
     {
       "nev": "GO Buda",
-      "leltar_pct": 99.62,
-      "osszes": -45344,
-      "gomboc": -36683,
+      "leltar_pct": 99.4,
+      "osszes": -33104,
+      "gomboc": -23743,
       "ital": -1570,
       "desseg": 1299,
       "doboz": -7900,
       "snack": -1190,
-      "ajandek": 700,
+      "ajandek": 0,
       "selejt_pct": 6.7,
       "reszletek": {
         "gomboc": [
@@ -738,13 +738,13 @@
     {
       "nev": "D1 Buda",
       "leltar_pct": 100.2,
-      "osszes": 28581,
-      "gomboc": 18460,
+      "osszes": 29561,
+      "gomboc": 20840,
       "ital": 12560,
       "desseg": -1299,
       "doboz": 0,
       "snack": -1190,
-      "ajandek": 50,
+      "ajandek": -1350,
       "selejt_pct": 3.4,
       "reszletek": {
         "gomboc": [
@@ -771,20 +771,20 @@
     },
     {
       "nev": "D2 Baross",
-      "leltar_pct": 100.1,
-      "osszes": 1831,
-      "gomboc": 2294,
+      "leltar_pct": 99.4,
+      "osszes": -62145,
+      "gomboc": -61082,
       "ital": 9590,
       "desseg": 3897,
       "doboz": -400,
       "snack": -5170,
-      "ajandek": -8380,
+      "ajandek": -8980,
       "selejt_pct": 1.8,
       "reszletek": {
         "gomboc": [
           {
             "termek": "32-es gombóc",
-            "mennyiseg": 1
+            "mennyiseg": 8
           }
         ]
       },
@@ -804,9 +804,9 @@
     },
     {
       "nev": "Újpest",
-      "leltar_pct": 100.2,
-      "osszes": 12185,
-      "gomboc": 13064,
+      "leltar_pct": 100.1,
+      "osszes": 14274,
+      "gomboc": 15153,
       "ital": -10180,
       "desseg": 11691,
       "doboz": 0,
@@ -817,7 +817,7 @@
         "gomboc": [
           {
             "termek": "32-es gombóc",
-            "mennyiseg": 2
+            "mennyiseg": 3
           }
         ]
       },
@@ -894,13 +894,13 @@
     {
       "nev": "Pécs",
       "leltar_pct": 99.6,
-      "osszes": -26971,
+      "osszes": -27471,
       "gomboc": -33251,
       "ital": 4700,
       "desseg": 1990,
       "doboz": -3150,
       "snack": 800,
-      "ajandek": 1940,
+      "ajandek": 1440,
       "selejt_pct": 7.0,
       "reszletek": {
         "gomboc": [
@@ -924,14 +924,14 @@
     },
     {
       "nev": "Miskolc",
-      "leltar_pct": 99.5,
-      "osszes": -17919,
+      "leltar_pct": 99.7,
+      "osszes": -24959,
       "gomboc": -4879,
       "ital": 3010,
-      "desseg": 6540,
+      "desseg": 0,
       "doboz": -5950,
       "snack": -3180,
-      "ajandek": -13460,
+      "ajandek": -13960,
       "selejt_pct": 6.3,
       "reszletek": {
         "gomboc": [
@@ -8211,9 +8211,9 @@
         "stores": [
           {
             "name": "Kolarska",
-            "inventory_pct": 100.5,
-            "total": 147,
-            "dough": 130,
+            "inventory_pct": 99.9,
+            "total": -8,
+            "dough": -25,
             "drinks": 124,
             "dessert": -13,
             "boxes": -76,
@@ -8230,7 +8230,7 @@
               "dough": [
                 {
                   "item": "45cm Bochnik",
-                  "qty": 3
+                  "qty": 1
                 }
               ]
             }
