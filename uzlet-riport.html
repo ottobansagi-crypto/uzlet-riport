@@ -1216,13 +1216,8 @@ function get2026Sajat() {
   return TREND2026.filter(d => (showFranchise || !d.franchise) && (activeManager === 'all' || managerOf(d.nev).includes(activeManager)));
 }
 
-// Bezárt üzletek, amelyek Otto kérésére nem látszanak a trend fülön. A havi hálózati összegekben
-// benne maradnak, hogy azok egyezzenek a lezárt hónapokkal.
-const TREND_REJTETT = ['F1 Siófok', 'BP PARK'];
-
 function get2026Data() {
   return TREND2026.filter(d => {
-    if (TREND_REJTETT.includes(d.nev)) return false;
     if (!showFranchise && d.franchise) return false;
     if (activeManager !== 'all' && !managerOf(d.nev).includes(activeManager)) return false;
     if (t2026View === 'neg') return d.avg < 0;
@@ -1366,7 +1361,7 @@ function render2026Charts() {
       scales:{x:{grid:{display:false}},y:{ticks:{stepSize:5}}}}
   });
 
-  const sorted = saját.filter(d => !TREND_REJTETT.includes(d.nev)).sort((a,b)=>b.avg-a.avg);
+  const sorted = [...saját].sort((a,b)=>b.avg-a.avg);
   charts.t2026top = new Chart(document.getElementById('t2026top'), {
     type:'bar', data:{labels:sorted.slice(0,5).map(d=>d.nev), datasets:[{data:sorted.slice(0,5).map(d=>d.avg),backgroundColor:'#2d6a4f',borderWidth:0,borderRadius:3}]},
     options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>fmt(ctx.parsed.x)+' Ft'}}},
