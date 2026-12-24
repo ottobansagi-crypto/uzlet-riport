@@ -48,7 +48,8 @@ BEZART = {'Erzsébet krt 14': '2026-08', 'PLÁZS': '2026-10', 'F1 Siófok': '202
 # nem nyitott meg). Adattal érkezve is csendben kimaradnak. Ha egyszer be kell venni, innen kell
 # törölni, és az új üzlet felvételéhez a szkriptet bővíteni (területvezető, franchise, TREND-sor).
 #   Debrecen: Otto, 2026. november — "nem kell".
-NEM_RESZE = {'Debrecen'}
+#   Truckok: Otto, 2026. december — nem kellenek.
+NEM_RESZE = {'Debrecen', 'Truck 1', 'Truck 1 Kamion', 'Truck 2', 'Truck 3'}
 
 # A riport hat kategóriája; ezek összege = "Összes eltérés". A pasta NEM számít bele.
 KATEGORIAK = ['gomboc', 'ital', 'desseg', 'doboz', 'ajandek', 'snack']

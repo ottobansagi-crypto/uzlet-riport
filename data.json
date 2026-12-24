@@ -160,7 +160,7 @@
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 98.56,
+      "leltar_pct": 99.91,
       "osszes": -8519,
       "gomboc": 9518,
       "ital": -7910,
@@ -303,7 +303,7 @@
       "megjegyzesek": {
         "desseg": "8db Profiterol",
         "ajandek": "4db Kockajáték figura",
-        "pasta": "9-9 db Tre Marie"
+        "snack": "9-9 db Tre Marie"
       },
       "teruletvezeto": [
         "Ullman Zsófia"
@@ -501,7 +501,7 @@
     },
     {
       "nev": "Jászai Mari tér",
-      "leltar_pct": 99.0,
+      "leltar_pct": 99.42,
       "osszes": -56307,
       "gomboc": -53748,
       "ital": 2590,
@@ -581,7 +581,7 @@
     },
     {
       "nev": "Bosnyák tér",
-      "leltar_pct": 99.2,
+      "leltar_pct": 99.64,
       "osszes": -33806,
       "gomboc": -9069,
       "ital": -22270,
@@ -707,7 +707,7 @@
     },
     {
       "nev": "GO Buda",
-      "leltar_pct": 99.3,
+      "leltar_pct": 99.62,
       "osszes": -45344,
       "gomboc": -36683,
       "ital": -1570,
