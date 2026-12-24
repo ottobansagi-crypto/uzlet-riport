@@ -145,7 +145,7 @@ def ellenoriz(parsed, data, aktiv=None, javitas=False, kivesz=(), elfogad=(), re
         t = b.get('ptg') or {}
         if b['nev'] not in akt or t.get('osszes') is None or t['osszes'] != regi_ptg.get(b['nev']):
             continue
-        if t['osszes'] or abs((t.get('fiscat') or 0) + (t.get('cash') or 0)) > TURES:
+        if abs(t['osszes'] - (t.get('fiscat') or 0) - (t.get('cash') or 0)) > TURES:   # ha egyezik, élő szám
             fagyott.append(f"{b['nev']} ({ft(t['osszes'])}; Fiscat + Cash: {ft((t.get('fiscat') or 0) + (t.get('cash') or 0))})")
     if fagyott:
         figy.append('PTG összes ugyanaz, mint az előző hónapban, a forráscella valószínűleg nem frissül: '

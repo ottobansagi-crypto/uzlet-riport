@@ -458,6 +458,11 @@ class TestEllenorzesUj(Alap):
     def test_befagyott_ptg(self):
         self.allapot('86a2aac')                     # 2026. november 12.
         d = json.loads(self.kiindulo_data)
+        # Kispest: véletlenül azonos (-1 Ft), de a Fiscat + Cash összegével egyezik -> nem befagyott
+        for lista in (d['uzletek'], d['elozo_honapok'][-1]['uzletek']):
+            next(u for u in lista if u['nev'] == 'Kispest')['ptg'] = {'osszes': -1, 'fiscat': 0, 'cash': -1}
+        with open(os.path.join(self.root, 'data.json'), 'w', encoding='utf-8') as fh:
+            json.dump(d, fh, ensure_ascii=False)
         p = os.path.join(self.root, 'p.json')
         with open(p, 'w', encoding='utf-8') as fh:
             json.dump({'hu': d['uzletek'], 'sk': None}, fh, ensure_ascii=False)
@@ -465,7 +470,7 @@ class TestEllenorzesUj(Alap):
         sor = next(l for l in r.stdout.splitlines() if 'PTG összes' in l)
         for n in ('Dob', 'Károly krt', 'Kazinczy'):
             self.assertIn(n, sor)
-        for n in ('Oktogon', 'D1 Buda', 'K1 Westend'):
+        for n in ('Oktogon', 'D1 Buda', 'K1 Westend', 'Kispest'):
             self.assertNotIn(n, sor)
 
 
