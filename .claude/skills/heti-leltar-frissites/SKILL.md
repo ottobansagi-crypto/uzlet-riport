@@ -29,6 +29,7 @@ Munka a `claude/business-report-review-4iqn3c` ágon, a repó gyökeréből. `K=
    Ha Otto azt kéri, hogy egy (pl. bezárt) üzlet már a folyó hónapban se szerepeljen: `--kivesz "NÉV"` a check-nek és az apply-nak is; a jövőre nézve vedd fel a `szabalyok.py` BEZART listájába (attól a hónaptól, amikortól már nem kell).
    A levonás-fájl tabulátoros `nev<TAB>levon` sorokból áll, **kanonikus névvel**. A PM-kódokat a `pizzame-tudas` skill `tudas/szervezet.md` kódtáblájából oldd fel. Amit ott nem találsz, arra kérdezz rá: **soha ne tippelj**, mert a levonás munkavállalói adat.
    **Évváltás:** a januári `honapvaltas` magától az archívumba teszi az előző év trendtábláját, és új éves táblát kezd; a fülön évválasztó jelenik meg. Kézzel nem kell semmit átírni.
+   **Nyitott teendő (Otto kérése, 2026. december 29.):** amikor a 2026. december a levonásokkal együtt lezárult, a 2026-os év kerüljön be az „Évek trendje” fülre is (`data.json` `trend` üzletenként `"2026": {avg, h:[12 hónap]}` a TREND2026-ból, és a HTML `renderTrendChart` `years` tömbjébe `'2026'` saját színnel). Ezt Ottónak élesítés előtt mutasd meg, utána ezt a bekezdést töröld.
    Hónapváltás előtt kell a zárás. Ha a teljes havi adat nem jött meg, kérdezd meg Ottót.
 6. Ellenőrizd böngészőben (Playwright, Chromium: `/opt/pw-browsers`), és küldj képet Ottónak.
 7. Commit és push a munkaágra. A `main`-hez ne nyúlj.
