@@ -36,6 +36,12 @@ Az ezreseket nem tagoljuk (39342, nem 39 342). A nullára kerekedő tételek
 | gombóc, dagasztás, liszt | „Alapanyag fogyások" munkafüzet → `dagasztások száma` lap |
 | alapanyag eltérés | „V31 2025" munkafüzet → `2026 10` típusú havi lap |
 
+Ha a `dagasztások száma` lapon a hónap sora még üres, a számok a „Dagasztás" munkafüzet
+`Dagasztás tábla ÉÉÉÉ hónap` lapjának aljáról jönnek: `dagasztás` sor (nagy, TK, 32-es, 32 TK,
+22-es), `Total usage sima liszt`, `Total usage TK liszt`, `Total gombóc`. A napi „táblázat"
+sorok összegének egyeznie kell az `Összesen` sorral; a „rendszer" sortól való eltérést jelezni kell.
+A dagasztás a V31 zárása előtt is beolvasható: ilyenkor csak a `honapok` és a `meta` bővül.
+
 A havi lap oszlopai (ellenőrizve 2026 szeptember/október):
 
 | oszlop | tartalom |

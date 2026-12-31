@@ -3,8 +3,8 @@
   "cim": "PizzaMe Termelő Riport",
   "szekcio": "Havi gombóc gyártás",
   "forras": "„Alapanyag fogyások” munkafüzet – dagasztások száma munkalap (Google Drive)",
-  "frissitve": "2026. november (lezárt hónap)",
-  "aktualis": "2026-11",
+  "frissitve": "2026. december (dagasztás), élelmiszer eltérés: november",
+  "aktualis": "2026-12",
   "gomboc_definicio": "A Gombóc szám nagy gombóc egyenérték: a 32-es gombóc 0,5-tel, a 22-es 0,25-tel számít bele.",
   "egyenertek": {
    "nagy gombóc": 1,
@@ -2008,6 +2008,25 @@
    "liszt": 10394.0,
    "tk_liszt": 2730.0,
    "tk_arany": 26.27,
+   "korszak": "normal"
+  },
+  {
+   "id": "2026-12",
+   "ev": 2026,
+   "ho": 12,
+   "cimke": "2026. december",
+   "gomboc": 44931,
+   "dagasztas": {
+    "nagy": 68.98,
+    "tk": 24.0,
+    "g32": 34.94,
+    "tk32": 2.0,
+    "g22": 0.08,
+    "ossz": 130.0
+   },
+   "liszt": 13026.0,
+   "tk_liszt": 3380.0,
+   "tk_arany": 25.95,
    "korszak": "normal"
   }
  ],

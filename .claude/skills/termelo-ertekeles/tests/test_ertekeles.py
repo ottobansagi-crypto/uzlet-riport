@@ -29,7 +29,9 @@ class Ertekeles(unittest.TestCase):
         self.assertIn('TÉNYEK', self.ki)
 
     def test_gomboc_es_liszt_a_nyito_mondatban(self):
-        h = self.d['honapok'][-1]
+        # a dagasztás a V31 zárása előtt is bekerülhet: a levél az utolsó alapanyag-hónapé
+        hid = self.d['alapanyag']['idoszakok'][-1]['id']
+        h = next(x for x in self.d['honapok'] if x['id'] == hid)
         fej = self.ki.split('alapanyag eltérések:')[0]
         for v in (h['gomboc'], h['liszt'], h['tk_liszt']):
             self.assertIn('%.0f' % v, fej, '%r hiányzik a nyitó mondatból' % v)
