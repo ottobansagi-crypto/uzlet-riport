@@ -1,550 +1,550 @@
 {
   "orszag": "HU",
   "honap": "2026-12",
-  "datum": "2026-12-23",
+  "datum": "2026-12-30",
   "allapot": "reszeredmeny",
   "penznem": "HUF",
   "uzletek": [
     {
       "nev": "Király utca",
-      "leltar_pct": 100.06,
-      "osszes": 10435,
-      "gomboc": 2016,
-      "ital": 12610,
-      "desseg": 1990,
-      "doboz": -10650,
+      "leltar_pct": 99.89,
+      "osszes": -25936,
+      "gomboc": -10826,
+      "ital": 1650,
+      "desseg": -3980,
+      "doboz": -16350,
       "ajandek": 0,
-      "snack": 4469,
+      "snack": 3570,
       "pasta": null,
-      "selejt_ft": 1403134,
-      "selejt_pct": 7.4,
+      "selejt_ft": 1829678,
+      "selejt_pct": 6.9,
       "ptg": {
-        "osszes": -34322,
-        "fiscat": 32863,
-        "cash": -1459
+        "osszes": -35849,
+        "fiscat": 35862,
+        "cash": 13
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Erzsébet krt. 30.",
-      "leltar_pct": 99.51,
-      "osszes": -30363,
-      "gomboc": -18925,
-      "ital": -5030,
+      "leltar_pct": 98.55,
+      "osszes": -115695,
+      "gomboc": -105467,
+      "ital": -6860,
       "desseg": -3289,
-      "doboz": -5400,
+      "doboz": -3550,
       "ajandek": 0,
-      "snack": 2281,
+      "snack": 3471,
       "pasta": null,
-      "selejt_ft": 1254465,
-      "selejt_pct": 16.4,
+      "selejt_ft": 1493742,
+      "selejt_pct": 15.3,
       "ptg": {
-        "osszes": 2900,
+        "osszes": 3295,
         "fiscat": null,
         "cash": null
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Fashion",
-      "leltar_pct": 99.7,
-      "osszes": -39875,
-      "gomboc": -28135,
-      "ital": -8090,
+      "leltar_pct": 99.77,
+      "osszes": -45537,
+      "gomboc": -32867,
+      "ital": -9520,
       "desseg": 0,
-      "doboz": -3650,
+      "doboz": -3150,
       "ajandek": 0,
       "snack": 0,
       "pasta": null,
-      "selejt_ft": 1335764,
-      "selejt_pct": 8.9,
+      "selejt_ft": 1690316,
+      "selejt_pct": 7.8,
       "ptg": {
-        "osszes": -15653,
-        "fiscat": 34112,
-        "cash": 6069
+        "osszes": -12928,
+        "fiscat": 36710,
+        "cash": 6196
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Bazilika",
-      "leltar_pct": 99.66,
-      "osszes": -49302,
-      "gomboc": -22984,
-      "ital": -17910,
-      "desseg": -5196,
-      "doboz": -250,
-      "ajandek": 0,
-      "snack": -2962,
+      "leltar_pct": 99.82,
+      "osszes": -36205,
+      "gomboc": -8141,
+      "ital": -23190,
+      "desseg": 0,
+      "doboz": -7700,
+      "ajandek": 3990,
+      "snack": -1164,
       "pasta": null,
-      "selejt_ft": 783809,
-      "selejt_pct": 5.0,
+      "selejt_ft": 991771,
+      "selejt_pct": 4.5,
       "ptg": {
-        "osszes": 800,
+        "osszes": 631,
         "fiscat": 2598,
-        "cash": 3398
+        "cash": 3229
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Széll Kálmán",
-      "leltar_pct": 99.62,
-      "osszes": -41187,
-      "gomboc": -36178,
+      "leltar_pct": 100.07,
+      "osszes": 8887,
+      "gomboc": 14746,
       "ital": 3460,
       "desseg": 0,
-      "doboz": -9950,
+      "doboz": -10800,
       "ajandek": 0,
       "snack": 1481,
       "pasta": null,
-      "selejt_ft": 1116231,
-      "selejt_pct": 9.0,
+      "selejt_ft": 1320638,
+      "selejt_pct": 8.7,
       "ptg": {
-        "osszes": 4430,
+        "osszes": 4563,
         "fiscat": 0,
-        "cash": 4430
+        "cash": 4563
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23 | PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-01, #16725517, 122 904 Ft"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30 | PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-01, #16725517, 122 904 Ft"
       }
     },
     {
       "nev": "Corvin",
-      "leltar_pct": 99.92,
-      "osszes": -6099,
-      "gomboc": 9518,
-      "ital": -5390,
+      "leltar_pct": 99.79,
+      "osszes": -21274,
+      "gomboc": -5127,
+      "ital": -7070,
       "desseg": 0,
-      "doboz": -3100,
+      "doboz": -1950,
       "ajandek": -450,
       "snack": -6677,
       "pasta": null,
-      "selejt_ft": 1298278,
-      "selejt_pct": 13.6,
+      "selejt_ft": 1572589,
+      "selejt_pct": 13.3,
       "ptg": {
-        "osszes": 9516,
-        "fiscat": 690,
-        "cash": 8826
+        "osszes": 12021,
+        "fiscat": 4287,
+        "cash": 7734
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Károly krt",
-      "leltar_pct": 99.84,
-      "osszes": -18030,
-      "gomboc": -27489,
-      "ital": -17000,
-      "desseg": -1299,
-      "doboz": 29950,
+      "leltar_pct": 99.56,
+      "osszes": -73822,
+      "gomboc": -39351,
+      "ital": -17480,
+      "desseg": 0,
+      "doboz": -13900,
       "ajandek": -3990,
-      "snack": 1798,
+      "snack": 899,
       "pasta": null,
-      "selejt_ft": 1053809,
-      "selejt_pct": 8.0,
+      "selejt_ft": 1222339,
+      "selejt_pct": 6.5,
       "ptg": {
-        "osszes": 7635,
+        "osszes": 8221,
         "fiscat": 1349,
-        "cash": 6286
+        "cash": 6872
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23 | PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-08, #16757056, 118 104 Ft"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30 | PizzaMe Go rendelés pótolva az all-in forgalomhoz: 2026-12-08, #16757056, 118 104 Ft"
       }
     },
     {
       "nev": "Dob",
-      "leltar_pct": 99.27,
-      "osszes": -47193,
-      "gomboc": 4459,
-      "ital": -46150,
+      "leltar_pct": 99.4,
+      "osszes": -49592,
+      "gomboc": -750,
+      "ital": -42690,
       "desseg": -1299,
-      "doboz": -6900,
+      "doboz": -7550,
       "ajandek": 0,
       "snack": 2697,
       "pasta": null,
-      "selejt_ft": 1065666,
-      "selejt_pct": 13.4,
+      "selejt_ft": 1231690,
+      "selejt_pct": 12.3,
       "ptg": {
-        "osszes": 17106,
+        "osszes": 17050,
         "fiscat": 4748,
-        "cash": 21854
+        "cash": 21798
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Blaha",
-      "leltar_pct": 99.37,
-      "osszes": -94005,
-      "gomboc": -76944,
-      "ital": -7340,
+      "leltar_pct": 99.51,
+      "osszes": -97828,
+      "gomboc": -71753,
+      "ital": -16700,
       "desseg": -1299,
-      "doboz": -10650,
+      "doboz": -13900,
       "ajandek": 5990,
-      "snack": -3762,
+      "snack": -166,
       "pasta": null,
-      "selejt_ft": 475828,
-      "selejt_pct": 3.0,
+      "selejt_ft": 612581,
+      "selejt_pct": 2.9,
       "ptg": {
-        "osszes": -2117,
+        "osszes": 15424,
         "fiscat": 5196,
-        "cash": -8713
+        "cash": 8828
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Oktogon",
-      "leltar_pct": 100.07,
-      "osszes": 14249,
-      "gomboc": 48774,
-      "ital": 2930,
-      "desseg": 8485,
-      "doboz": -18950,
-      "ajandek": 9940,
-      "snack": -36930,
-      "pasta": -18357,
-      "selejt_ft": 1404509,
-      "selejt_pct": 5.9,
+      "leltar_pct": 100.23,
+      "osszes": 66836,
+      "gomboc": 109061,
+      "ital": 5660,
+      "desseg": 10475,
+      "doboz": -24200,
+      "ajandek": 3960,
+      "snack": -38120,
+      "pasta": -20520,
+      "selejt_ft": 1733569,
+      "selejt_pct": 5.4,
       "ptg": {
-        "osszes": 52215,
-        "fiscat": 44098,
-        "cash": 8117
+        "osszes": 72777,
+        "fiscat": 64764,
+        "cash": 8013
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Wesselényi utca",
-      "leltar_pct": 99.52,
-      "osszes": -46673,
-      "gomboc": -26313,
-      "ital": 4190,
+      "leltar_pct": 99.34,
+      "osszes": -85615,
+      "gomboc": -59135,
+      "ital": 1820,
       "desseg": 0,
-      "doboz": -24550,
+      "doboz": -28300,
       "ajandek": 0,
       "snack": 0,
       "pasta": null,
-      "selejt_ft": 1001072,
-      "selejt_pct": 9.1,
+      "selejt_ft": 1208257,
+      "selejt_pct": 8.3,
       "ptg": {
-        "osszes": -11237,
+        "osszes": -11236,
         "fiscat": 14570,
-        "cash": 635
+        "cash": 636
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Astoria",
-      "leltar_pct": 100.11,
-      "osszes": 9979,
-      "gomboc": 11978,
-      "ital": 6520,
+      "leltar_pct": 99.01,
+      "osszes": -119564,
+      "gomboc": -112853,
+      "ital": 2920,
       "desseg": -1299,
-      "doboz": -2850,
+      "doboz": -6950,
       "ajandek": 0,
-      "snack": -4370,
+      "snack": -1382,
       "pasta": null,
-      "selejt_ft": 1047820,
-      "selejt_pct": 10.5,
+      "selejt_ft": 1375542,
+      "selejt_pct": 10.0,
       "ptg": {
-        "osszes": 2605,
+        "osszes": -87578,
         "fiscat": 3299,
-        "cash": -694
+        "cash": -90877
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Gomba Móricz",
-      "leltar_pct": 100.33,
-      "osszes": 38023,
-      "gomboc": 57375,
-      "ital": -14410,
-      "desseg": 3289,
-      "doboz": -8150,
+      "leltar_pct": 100.4,
+      "osszes": 57207,
+      "gomboc": 33489,
+      "ital": -9720,
+      "desseg": 5279,
+      "doboz": 26250,
       "ajandek": -2970,
-      "snack": 2889,
-      "pasta": -26950,
-      "selejt_ft": 1624787,
-      "selejt_pct": 12.0,
+      "snack": 4879,
+      "pasta": -67599,
+      "selejt_ft": 2007113,
+      "selejt_pct": 11.9,
       "ptg": {
-        "osszes": 29337,
+        "osszes": 29001,
         "fiscat": 28128,
-        "cash": 1209
+        "cash": 873
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Keleti",
-      "leltar_pct": 100.08,
-      "osszes": 7404,
-      "gomboc": 11745,
-      "ital": -5040,
+      "leltar_pct": 100.09,
+      "osszes": 10912,
+      "gomboc": 12182,
+      "ital": 2330,
       "desseg": -1299,
-      "doboz": 200,
+      "doboz": -3200,
       "ajandek": 0,
-      "snack": 1798,
-      "pasta": 4216,
-      "selejt_ft": 688382,
-      "selejt_pct": 6.4,
+      "snack": 899,
+      "pasta": -2778,
+      "selejt_ft": 867317,
+      "selejt_pct": 6.3,
       "ptg": {
-        "osszes": -8478,
+        "osszes": -8630,
         "fiscat": 0,
-        "cash": -8478
+        "cash": -8630
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Fővám tér",
-      "leltar_pct": 99.58,
-      "osszes": -34199,
-      "gomboc": -41038,
-      "ital": 4550,
+      "leltar_pct": 99.71,
+      "osszes": -31442,
+      "gomboc": -40302,
+      "ital": 2870,
       "desseg": 4588,
-      "doboz": -1400,
+      "doboz": -2750,
       "ajandek": 0,
-      "snack": -899,
+      "snack": 4152,
       "pasta": null,
-      "selejt_ft": 610481,
-      "selejt_pct": 6.8,
+      "selejt_ft": 724588,
+      "selejt_pct": 6.1,
       "ptg": {
-        "osszes": 1029,
+        "osszes": 401,
         "fiscat": 0,
-        "cash": 1029
+        "cash": 401
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Ferenciek tere",
-      "leltar_pct": 100.34,
-      "osszes": 29151,
-      "gomboc": 17300,
-      "ital": 21600,
+      "leltar_pct": 100.29,
+      "osszes": 31002,
+      "gomboc": 9652,
+      "ital": 29850,
       "desseg": 0,
-      "doboz": -8850,
+      "doboz": -8500,
       "ajandek": 0,
-      "snack": -899,
+      "snack": 0,
       "pasta": null,
-      "selejt_ft": 706825,
-      "selejt_pct": 7.4,
+      "selejt_ft": 860414,
+      "selejt_pct": 7.3,
       "ptg": {
-        "osszes": 4770,
+        "osszes": 4648,
         "fiscat": 3401,
-        "cash": 1369
+        "cash": 1247
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Jászai Mari tér",
-      "leltar_pct": 99.3,
-      "osszes": -56407,
-      "gomboc": -53748,
-      "ital": 2590,
+      "leltar_pct": 99.19,
+      "osszes": -82058,
+      "gomboc": -76779,
+      "ital": 7040,
       "desseg": -1299,
-      "doboz": -3950,
+      "doboz": -6650,
       "ajandek": 0,
-      "snack": 0,
+      "snack": -4370,
       "pasta": null,
-      "selejt_ft": 1273001,
-      "selejt_pct": 13.2,
+      "selejt_ft": 1583161,
+      "selejt_pct": 13.0,
       "ptg": {
-        "osszes": -530,
+        "osszes": -2702,
         "fiscat": 0,
-        "cash": -530
+        "cash": -2702
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Etele",
-      "leltar_pct": 100.51,
-      "osszes": 53858,
-      "gomboc": 54198,
-      "ital": 3700,
-      "desseg": 0,
-      "doboz": -700,
+      "leltar_pct": 100.44,
+      "osszes": 59487,
+      "gomboc": 59510,
+      "ital": 2320,
+      "desseg": -1299,
+      "doboz": -1300,
       "ajandek": -1350,
-      "snack": -1990,
+      "snack": 1606,
       "pasta": null,
-      "selejt_ft": 1029058,
-      "selejt_pct": 8.6,
+      "selejt_ft": 1252008,
+      "selejt_pct": 8.2,
       "ptg": {
-        "osszes": 3240,
+        "osszes": 3237,
         "fiscat": 2920,
-        "cash": 320
+        "cash": 317
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Kispest",
-      "leltar_pct": 100.08,
-      "osszes": 3617,
-      "gomboc": 919,
-      "ital": 100,
+      "leltar_pct": 100.41,
+      "osszes": 27481,
+      "gomboc": 23003,
+      "ital": 1980,
       "desseg": 2598,
-      "doboz": 0,
+      "doboz": -100,
       "ajandek": 0,
       "snack": 0,
-      "pasta": -46295,
-      "selejt_ft": 309818,
-      "selejt_pct": 5.9,
+      "pasta": -57972,
+      "selejt_ft": 395817,
+      "selejt_pct": 5.3,
       "ptg": {
-        "osszes": -1,
+        "osszes": -11,
         "fiscat": 0,
-        "cash": -1
+        "cash": -11
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Bosnyák tér",
-      "leltar_pct": 99.61,
-      "osszes": -33416,
-      "gomboc": -7079,
-      "ital": -22270,
+      "leltar_pct": 100.31,
+      "osszes": 33955,
+      "gomboc": 59012,
+      "ital": -20540,
       "desseg": 0,
-      "doboz": -3050,
+      "doboz": -3500,
       "ajandek": 9870,
       "snack": -10887,
       "pasta": null,
-      "selejt_ft": 574273,
-      "selejt_pct": 6.2,
+      "selejt_ft": 758608,
+      "selejt_pct": 6.4,
       "ptg": {
-        "osszes": 10668,
+        "osszes": 8650,
         "fiscat": 7466,
-        "cash": 3202
+        "cash": 1184
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Árkád",
-      "leltar_pct": 100.09,
-      "osszes": 10468,
-      "gomboc": 8430,
-      "ital": 1290,
+      "leltar_pct": 100.04,
+      "osszes": 5146,
+      "gomboc": 3468,
+      "ital": 2230,
       "desseg": 1299,
-      "doboz": -1450,
+      "doboz": -2750,
       "ajandek": 0,
       "snack": 899,
-      "pasta": -29420,
-      "selejt_ft": 1270067,
-      "selejt_pct": 9.3,
+      "pasta": -35172,
+      "selejt_ft": 1528343,
+      "selejt_pct": 9.4,
       "ptg": {
-        "osszes": 2998,
+        "osszes": 3099,
         "fiscat": 0,
-        "cash": 2998
+        "cash": 3099
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Kazinczy",
-      "leltar_pct": 100.56,
-      "osszes": 38796,
-      "gomboc": 29352,
-      "ital": 3650,
+      "leltar_pct": 100.41,
+      "osszes": 37625,
+      "gomboc": 26831,
+      "ital": 3110,
       "desseg": 0,
-      "doboz": 400,
+      "doboz": 1100,
       "ajandek": 0,
-      "snack": 5394,
+      "snack": 6584,
       "pasta": null,
-      "selejt_ft": 535390,
-      "selejt_pct": 7.0,
+      "selejt_ft": 580284,
+      "selejt_pct": 5.8,
       "ptg": {
-        "osszes": 1679,
+        "osszes": 1671,
         "fiscat": 0,
-        "cash": 1679
+        "cash": 1671
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Törökvész",
-      "leltar_pct": 99.94,
-      "osszes": -7647,
-      "gomboc": 5859,
-      "ital": -3510,
-      "desseg": 774,
-      "doboz": -7650,
+      "leltar_pct": 100.15,
+      "osszes": 24032,
+      "gomboc": 30778,
+      "ital": 3700,
+      "desseg": 2764,
+      "doboz": -8900,
       "ajandek": 450,
-      "snack": -3570,
-      "pasta": 61958,
-      "selejt_ft": 1397470,
-      "selejt_pct": 9.4,
+      "snack": -4760,
+      "pasta": -1069,
+      "selejt_ft": 1850310,
+      "selejt_pct": 10.1,
       "ptg": {
-        "osszes": 35019,
+        "osszes": 35177,
         "fiscat": 48962,
-        "cash": -13943
+        "cash": -13785
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "GO Buda",
-      "leltar_pct": 99.69,
-      "osszes": -33104,
-      "gomboc": -23743,
-      "ital": -1570,
+      "leltar_pct": 100.28,
+      "osszes": 37527,
+      "gomboc": 48088,
+      "ital": -2660,
       "desseg": 1299,
-      "doboz": -7900,
+      "doboz": -9200,
       "ajandek": 0,
-      "snack": -1190,
-      "pasta": -9548,
-      "selejt_ft": 794789,
+      "snack": 0,
+      "pasta": -9154,
+      "selejt_ft": 1006719,
       "selejt_pct": 6.7,
       "ptg": {
-        "osszes": -4183,
+        "osszes": -354,
         "fiscat": 0,
-        "cash": -4183
+        "cash": -354
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "D1 Buda",
       "leltar_pct": 100.23,
-      "osszes": 29561,
-      "gomboc": 20840,
-      "ital": 12560,
+      "osszes": 37004,
+      "gomboc": 17603,
+      "ital": 23240,
       "desseg": -1299,
       "doboz": 0,
       "ajandek": -1350,
       "snack": -1190,
-      "pasta": -36715,
-      "selejt_ft": 463495,
+      "pasta": 553,
+      "selejt_ft": 584465,
       "selejt_pct": 3.4,
       "ptg": {
         "osszes": 0,
@@ -552,141 +552,141 @@
         "cash": 0
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "D2 Baross",
-      "leltar_pct": 99.43,
-      "osszes": -62140,
-      "gomboc": -61077,
-      "ital": 9590,
-      "desseg": 3897,
+      "leltar_pct": 99.48,
+      "osszes": -72651,
+      "gomboc": -67470,
+      "ital": 5690,
+      "desseg": 1299,
       "doboz": -400,
       "ajandek": -8980,
-      "snack": -5170,
-      "pasta": 73740,
-      "selejt_ft": 207415,
-      "selejt_pct": 1.8,
+      "snack": -2790,
+      "pasta": 91641,
+      "selejt_ft": 307020,
+      "selejt_pct": 2.1,
       "ptg": {
-        "osszes": 5,
+        "osszes": -1237,
         "fiscat": 0,
-        "cash": 5
+        "cash": -1237
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Újpest",
-      "leltar_pct": 100.2,
-      "osszes": 12574,
-      "gomboc": 15153,
-      "ital": -10180,
-      "desseg": 11691,
+      "leltar_pct": 100.66,
+      "osszes": 53143,
+      "gomboc": 50092,
+      "ital": 10840,
+      "desseg": -9093,
       "doboz": -100,
       "ajandek": -3990,
-      "snack": 0,
-      "pasta": -3077,
-      "selejt_ft": 210264,
-      "selejt_pct": 2.8,
+      "snack": 5394,
+      "pasta": -7478,
+      "selejt_ft": 309404,
+      "selejt_pct": 3.2,
       "ptg": {
-        "osszes": 876,
+        "osszes": 23888,
         "fiscat": 0,
-        "cash": 876
+        "cash": 23888
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "K1 Westend",
-      "leltar_pct": 99.68,
-      "osszes": -7546,
-      "gomboc": -7334,
-      "ital": -2310,
+      "leltar_pct": 99.23,
+      "osszes": -21860,
+      "gomboc": -20968,
+      "ital": -3190,
       "desseg": 2598,
-      "doboz": -500,
+      "doboz": -300,
       "ajandek": 0,
       "snack": 0,
       "pasta": null,
-      "selejt_ft": 767186,
-      "selejt_pct": 23.5,
+      "selejt_ft": 1247187,
+      "selejt_pct": 29.3,
       "ptg": {
-        "osszes": 2146,
-        "fiscat": 1249,
-        "cash": 897
+        "osszes": 3607,
+        "fiscat": 2598,
+        "cash": 1009
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Szeged",
-      "leltar_pct": 101.15,
-      "osszes": 99991,
-      "gomboc": 87614,
-      "ital": 14140,
+      "leltar_pct": 100.74,
+      "osszes": 86598,
+      "gomboc": 105621,
+      "ital": -20860,
       "desseg": 4588,
-      "doboz": -4900,
+      "doboz": -500,
       "ajandek": -3540,
-      "snack": 2089,
-      "pasta": 55928,
-      "selejt_ft": 789143,
-      "selejt_pct": 8.1,
+      "snack": 1289,
+      "pasta": 4854,
+      "selejt_ft": 1007386,
+      "selejt_pct": 7.7,
       "ptg": {
-        "osszes": 2249,
+        "osszes": 2371,
         "fiscat": 0,
-        "cash": 2249
+        "cash": 2371
       },
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Pécs",
-      "leltar_pct": 99.77,
-      "osszes": -27472,
-      "gomboc": -33252,
-      "ital": 4700,
-      "desseg": 1990,
-      "doboz": -3150,
+      "leltar_pct": 99.63,
+      "osszes": -57695,
+      "gomboc": -65626,
+      "ital": 8900,
+      "desseg": 691,
+      "doboz": -3900,
       "ajandek": 1440,
       "snack": 800,
-      "pasta": 14720,
-      "selejt_ft": 909482,
-      "selejt_pct": 7.0,
+      "pasta": -5932,
+      "selejt_ft": 1111860,
+      "selejt_pct": 6.4,
       "ptg": {
-        "osszes": 3607,
-        "fiscat": 0,
-        "cash": 3607
+        "osszes": 4646,
+        "fiscat": 890,
+        "cash": 3756
       },
       "franchise": true,
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     },
     {
       "nev": "Miskolc",
-      "leltar_pct": 99.6,
-      "osszes": -28851,
-      "gomboc": -8771,
-      "ital": 3010,
+      "leltar_pct": 99.24,
+      "osszes": -73484,
+      "gomboc": -49054,
+      "ital": 3110,
       "desseg": 0,
-      "doboz": -5950,
+      "doboz": -10400,
       "ajandek": -13960,
       "snack": -3180,
       "pasta": null,
-      "selejt_ft": 497690,
-      "selejt_pct": 6.3,
+      "selejt_ft": 618183,
+      "selejt_pct": 5.9,
       "ptg": {
-        "osszes": 310,
+        "osszes": 439,
         "fiscat": 0,
-        "cash": 310
+        "cash": 439
       },
       "franchise": true,
       "megjegyzesek": {
-        "gomboc": "becsült forgalom: 2026-12-22, 12-23"
+        "gomboc": "becsült forgalom: 2026-12-29, 12-30"
       }
     }
   ]
